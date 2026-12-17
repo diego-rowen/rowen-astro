@@ -3,34 +3,34 @@ import { asset } from "@/consts.ts";
 ---
 
 <div class="w-embed w-script"><style is:inline>
-.rwl{--g:10px;--tw:clamp(148px,15.5vw,224px);position:relative;background:#efefef;color:#0a0a0a;padding:clamp(4rem,8vw,8rem) 0;overflow:hidden}
-.rwl-head{width:calc(100% - 2.5rem);max-width:1280px;margin:0 auto;padding:0 0 clamp(2.5rem,5vw,4.5rem)}
-.rwl-head h2{margin:0;font-weight:600;font-size:clamp(2rem,3.4vw,3rem);line-height:1.2;letter-spacing:-.02em;max-width:16ch;text-wrap:balance}
-.rwl-rows{display:flex;flex-direction:column;gap:var(--g)}
-.rwl-row{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.rwl-track{display:flex;flex:none;gap:var(--g);padding-right:var(--g);animation:rwl-m var(--d,200s) linear infinite;will-change:transform}
-.rwl-row.rev .rwl-track{animation-direction:reverse}
-.rwl-row:hover .rwl-track,.rwl.off .rwl-track{animation-play-state:paused}
+.logos_wrap{--g:10px;--tw:clamp(148px,15.5vw,224px);position:relative;background:#efefef;color:#0a0a0a;padding:clamp(4rem,8vw,8rem) 0;overflow:hidden}
+.logos_head{width:calc(100% - 2.5rem);max-width:1280px;margin:0 auto;padding:0 0 clamp(2.5rem,5vw,4.5rem)}
+.logos_head h2{margin:0;font-weight:600;font-size:clamp(2rem,3.4vw,3rem);line-height:1.2;letter-spacing:-.02em;max-width:16ch;text-wrap:balance}
+.logos_rows{display:flex;flex-direction:column;gap:var(--g)}
+.logos_row{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.logos_track{display:flex;flex:none;gap:var(--g);padding-right:var(--g);animation:rwl-m var(--d,200s) linear infinite;will-change:transform}
+.logos_row.is-reverse .logos_track{animation-direction:reverse}
+.logos_row:hover .logos_track,.logos_wrap.is-paused .logos_track{animation-play-state:paused}
 @keyframes rwl-m{to{transform:translate3d(-50%,0,0)}}
-.rwl-t{flex:none;width:var(--tw);aspect-ratio:422/267;border-radius:12px;background:#fff;overflow:hidden;transition:background .5s ease}
-.rwl-t img{display:block;width:100%;height:100%;object-fit:contain;transition:filter .5s ease}
-@media (hover:hover){.rwl-t:hover{background:#000}.rwl-t:hover img{filter:invert(1)}}
-.rwl-up{opacity:0;transform:translate3d(0,44px,0);transition:opacity 1.1s ease var(--dl,0s),transform 1.5s cubic-bezier(.16,1,.3,1) var(--dl,0s)}
-.rwl-up.v{opacity:1;transform:none}
-@media (max-width:640px){.rwl{--tw:136px}}
-@media (prefers-reduced-motion:reduce){.rwl-track{animation:none}.rwl-row{overflow-x:auto;scrollbar-width:none}.rwl-up{opacity:1;transform:none;transition:none}}
+.logos_tile{flex:none;width:var(--tw);aspect-ratio:422/267;border-radius:12px;background:#fff;overflow:hidden;transition:background .5s ease}
+.logos_tile img{display:block;width:100%;height:100%;object-fit:contain;transition:filter .5s ease}
+@media (hover:hover){.logos_tile:hover{background:#000}.logos_tile:hover img{filter:invert(1)}}
+.logos_reveal{opacity:0;transform:translate3d(0,44px,0);transition:opacity 1.1s ease var(--dl,0s),transform 1.5s cubic-bezier(.16,1,.3,1) var(--dl,0s)}
+.logos_reveal.is-visible{opacity:1;transform:none}
+@media (max-width:640px){.logos_wrap{--tw:136px}}
+@media (prefers-reduced-motion:reduce){.logos_track{animation:none}.logos_row{overflow-x:auto;scrollbar-width:none}.logos_reveal{opacity:1;transform:none;transition:none}}
 </style>
-<section class="rwl" id="rwl"><div class="rwl-head"><h2 class="rwl-up">Marcas que confiaron en nosotros</h2></div><div class="rwl-rows"><div class="rwl-row rwl-up" style="--dl:.15s"><div class="rwl-track"></div></div><div class="rwl-row rev rwl-up" style="--dl:.3s"><div class="rwl-track"></div></div></div></section>
+<section class="logos_wrap" id="rwl"><div class="logos_head"><h2 class="logos_reveal">Marcas que confiaron en nosotros</h2></div><div class="logos_rows"><div class="logos_row logos_reveal" style="--dl:.15s"><div class="logos_track"></div></div><div class="logos_row is-reverse logos_reveal" style="--dl:.3s"><div class="logos_track"></div></div></div></section>
 <script is:inline>
 (function(){try{
 var L=[["Globalimar","globalimar","5269bd461fb7a8736",1.08,-0.0,0.2],["ACA","aca","220236ca87e969118",1.0,0.3,-0.5],["Cinter","cinter","374f1c8aa4c3d145f",0.99,0.1,0.2],["Universo","universo","52344271c3f739f23",1.05,-0.0,0.8],["OYPA","oypa","40f18409604c55059",1.05,0.1,-0.2],["Arrillaga Parola","arrillaga-parola","3f581b32e56f87444",1.03,0.2,0.4],["Stockholm Precision Tools","stockholm-precision-tools","534e986a34e2b901f",1.06,-0.0,0.2],["Zonaprop","zonaprop","5780256341a77f2fe",1.01,-0.0,3.6],["Gamatec","gamatec","32344271c3f739814",1.04,0.3,0.4],["Siltus","siltus","5313bc0bd784e28e3",1.12,-0.1,0.5],["Paco Caballero","paco-caballero","4a3088a2b858dd1b7",0.99,0.1,0.6],["Onterra","onterra","4a3088a2b858dd19b",1.17,-0.1,-0.0],["For Media","for-media","36a816c2fbe4efb09",0.87,0.1,-0.0],["Retailys","retailys","4def63124b5d3017e",0.97,0.2,-0.2],["Wisehub","wisehub","5def63124b5d301cb",1.05,0.1,-0.0],["wePAS","wepas","6f75f5f04322a1149",1.1,0.3,-0.0],["Hidrotécnica","hidrotecnica","3f5da2e93574c6147",0.98,0.1,-0.0],["Núcleos","nucleos","42626c0418a2069b9",1.12,-0.1,-0.0],["SIA Academy","sia-academy","4eacfe12508757473",1.03,-0.0,0.4],["Bilke","bilke","2add0d1d71ac064be",0.87,-0.0,0.3],["Ruters","ruters","4149ef57414025b4a",0.8,0.2,0.4],["Beauty Protocols","beauty-protocols","219bd1f4869b03e40",1.02,-0.0,0.4],["KeyHunters","keyhunters","32626c0418a206990",1.11,-0.0,0.4],["SUR","sur","567919cb5227faafc",1.02,-0.0,0.6],["Tappea","tappea","5a3088a2b858dd1d1",0.94,0.1,0.4],["Element","element","3a7f48e4ab298599a",1.02,0.2,0.2],["Fenie Energía","fenie-energia","39c31ec0674274a41",0.9,0.2,3.1],["Umami","umami","5b5c1a80029659d75",1.09,0.1,0.2],["Datavet","datavet","3780256341a77f2c6",1.04,-0.0,0.4],["GoTecno","gotecno","3149ef57414025ae5",1.15,-0.0,0.2],["Wolivin","wolivin","5088886e29f566ee0",1.03,0.1,0.2],["Dambolena","dambolena","3303b1588991bed51",1.12,0.1,-0.0],["Jackmovil","jackmovil","3a7f48e4ab29859d8",1.02,0.1,0.2],["CIMA","cima","3561ff07c273fc17b",0.84,-0.0,-0.0],["Qloudy","qloudy","49c31ec0674274d96",0.97,0.1,-0.0],["Vértice","vertice","5def63124b5d301a8",1.22,-0.1,0.2],["Appreciálo","apprecialo","26b43efeb04589c8e",1.14,0.1,-0.0],["Santa María","santa-maria","4cedf5d49492cec56",1.06,0.1,-0.0],["Invercampo","invercampo","38c43fc84f6f76230",1.22,0.3,0.2],["Egin","egin","323192c2db8ff848e",0.86,0.1,-2.9],["Antonio Díaz","antonio-diaz","4d809851bdc28d29f",1.01,0.3,3.1],["Aphiniti","aphiniti","2088886e29f566aed",1.07,0.1,0.2],["Cryofit","cryofit","32344271c3f7397d4",1.11,0.1,-0.0],["Wevents","wevents","5add0d1d71ac06533",1.05,-0.0,0.2],["Dimasa","dimasa","3bc88c83c6ddf6840",0.89,-0.1,0.3],["Anesfe","anesfe","2489e4c7855ee78b9",1.01,3.6,4.1],["Coronda","coronda","5269bd461fb7a8724",0.97,-0.0,0.4],["Späzen","spazen","4d809851bdc28d2e5",1.16,0.1,-0.0],["Club Marinas","club-marinas","31ca59274ee33698e",0.92,-0.0,0.2],["Agrogestia","agrogestia","20f18409604c549a4",1.14,-0.1,0.2],["Mundo","mundo","4b3fef339929b5e1f",1.04,-1.4,2.9],["Verdicchio & Ghietto","verdicchio-ghietto","50f18409604c55086",1.07,-0.0,0.4],["Mundoled","mundoled","46d50154b21331b7e",1.27,-0.0,0.5],["Arcam","arcam","26d50154b21331b41",1.17,-0.0,0.4],["Trendy","trendy","5ce94ecd10961f2ee",0.92,-0.0,0.1],["Pepe Peñalver","pepe-penalver","4dfc1bfe34f480367",1.14,-0.0,0.2],["Aval Madrid","aval-madrid","38c43fc84f6f761e2",1.22,0.1,0.2],["YES!","yes","5dfc1bfe34f480393",1.1,-0.0,0.2],["Landor","landor","3250670177c80717c",1.15,-0.0,-0.0],["LBT","lbt","32344271c3f739b66",0.93,-0.2,0.3],["deConcesionarias","deconcesionarias","392a212ad1546b684",1.12,-0.0,0.2],["D'Odorico","d-odorico","3825ac60ee0b2050f",1.18,-0.0,0.2],["A36","a36","2807078a63011cdce",1.14,-0.0,0.2],["Bertone & Nieva","bertone-nieva","23d3aa2965c79b321",1.18,0.1,0.2],["Encinas Quinzano","encinas-quinzano","3088886e29f566b2d",1.01,0.1,-0.0],["Alem Park","alem-park","2bc88c83c6ddf6821",1.15,0.1,-0.0],["Propia","propia","42ba7b40402a3bb47",1.0,1.9,0.2],["Brokian","brokian","29c31ec0674274a03",1.07,-0.0,-0.0],["Pirámide","piramide","4add0d1d71ac064f2",1.02,0.1,0.4]],B=window.__A,d=document,sec=d.getElementById("rwl");if(!sec)return;
-var tr=[].slice.call(sec.querySelectorAll(".rwl-track")),IO=window.IntersectionObserver,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-function tile(l,h){var t=d.createElement("div");t.className="rwl-t";var i=d.createElement("img");i.src=B+"6afe0ae"+l[2]+"_rowen-cliente-"+l[1]+".webp";i.alt="Logo de "+l[0];i.style.transform="translate("+l[4]+"%,"+l[5]+"%) scale("+l[3]+")";i.loading="lazy";i.decoding="async";if(h)t.setAttribute("aria-hidden","true");t.appendChild(i);return t}
+var tr=[].slice.call(sec.querySelectorAll(".logos_track")),IO=window.IntersectionObserver,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function tile(l,h){var t=d.createElement("div");t.className="logos_tile";var i=d.createElement("img");i.src=B+"6afe0ae"+l[2]+"_rowen-cliente-"+l[1]+".webp";i.alt="Logo de "+l[0];i.style.transform="translate("+l[4]+"%,"+l[5]+"%) scale("+l[3]+")";i.loading="lazy";i.decoding="async";if(h)t.setAttribute("aria-hidden","true");t.appendChild(i);return t}
 tr.forEach(function(t,k){var f=d.createDocumentFragment();for(var c=0;c<2;c++)L.filter(function(_,i){return i%2===k}).forEach(function(l){f.appendChild(tile(l,c))});t.appendChild(f)});
 function speed(){tr.forEach(function(t,k){t.style.setProperty("--d",((t.scrollWidth/2)/(k?44:38)).toFixed(1)+"s")})}
 speed();addEventListener("resize",speed);addEventListener("load",speed);
-if(IO)new IO(function(e){sec.classList.toggle("off",!e[0].isIntersecting)},{rootMargin:"100px"}).observe(sec);
-var up=[].slice.call(sec.querySelectorAll(".rwl-up"));
-if(IO&&!rm){var io=new IO(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -6% 0px"});up.forEach(function(e){io.observe(e)})}else up.forEach(function(e){e.classList.add("v")});
+if(IO)new IO(function(e){sec.classList.toggle("is-paused",!e[0].isIntersecting)},{rootMargin:"100px"}).observe(sec);
+var up=[].slice.call(sec.querySelectorAll(".logos_reveal"));
+if(IO&&!rm){var io=new IO(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("is-visible");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -6% 0px"});up.forEach(function(e){io.observe(e)})}else up.forEach(function(e){e.classList.add("is-visible")});
 }catch(e){console.error(e)}})();
 </script></div>

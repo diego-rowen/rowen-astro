@@ -7,37 +7,37 @@ import { asset } from "@/consts.ts";
 section:has(#hn){padding:0!important;margin:0!important;background:#000}
 #hn{display:none}
 @media (max-width:767px){
-.section_header82{display:none!important}
+.hero-design_wrap{display:none!important}
 #hn{display:block;position:relative;height:300svh;background:#000;color:#fff}
-#hn .hn-pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
-#hn .hn-words{position:absolute;left:0;right:0;top:26svh;text-align:center;padding:0 2vw}
-#hn .hn-eb{font-size:1.125rem;color:#9a9a9a;margin:0 0 .75rem;line-height:1.4}
-#hn .hn-stack{display:grid;justify-items:center}
-#hn .hn-l{grid-area:1/1;font-family:Suisseintl,Arial,sans-serif;font-size:3rem;font-weight:600;letter-spacing:-.1rem;line-height:1.1;white-space:nowrap;margin:0;color:#fff;opacity:0;will-change:opacity,transform,filter}
-#hn .hn-tm{font-size:.38em;letter-spacing:0;font-weight:500;vertical-align:top;position:relative;top:.15em;margin-left:.08em;line-height:1}
-#hn .hn-vid{position:absolute;left:9vw;top:52svh;width:82vw;height:46vw;overflow:hidden;border-radius:10px;background:#0a0a0a}
-#hn .hn-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#hn .hero-slogan_pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
+#hn .hero-slogan_words{position:absolute;left:0;right:0;top:26svh;text-align:center;padding:0 2vw}
+#hn .hero-slogan_eyebrow{font-size:1.125rem;color:#9a9a9a;margin:0 0 .75rem;line-height:1.4}
+#hn .hero-slogan_stack{display:grid;justify-items:center}
+#hn .hero-slogan_line{grid-area:1/1;font-family:Suisseintl,Arial,sans-serif;font-size:3rem;font-weight:600;letter-spacing:-.1rem;line-height:1.1;white-space:nowrap;margin:0;color:#fff;opacity:0;will-change:opacity,transform,filter}
+#hn .hero-slogan_tm{font-size:.38em;letter-spacing:0;font-weight:500;vertical-align:top;position:relative;top:.15em;margin-left:.08em;line-height:1}
+#hn .hero-slogan_video{position:absolute;left:9vw;top:52svh;width:82vw;height:46vw;overflow:hidden;border-radius:10px;background:#0a0a0a}
+#hn .hero-slogan_video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 }
-@media (max-width:478px){#hn .hn-l{font-size:2.7rem;letter-spacing:-.15rem}}
+@media (max-width:478px){#hn .hero-slogan_line{font-size:2.7rem;letter-spacing:-.15rem}}
 </style>
 <div aria-label="Rowen Brand Agency" id="hn">
-<div class="hn-pin">
-<div class="hn-words">
-<p class="hn-eb">Rowen® Brand Agency</p>
-<div class="hn-stack">
-<h1 class="hn-l">Design Solutions<span class="hn-tm">TM</span></h1>
-<h2 class="hn-l">Powerful Brands</h2>
-<h2 class="hn-l">Magical Websites</h2>
+<div class="hero-slogan_pin">
+<div class="hero-slogan_words">
+<p class="hero-slogan_eyebrow">Rowen® Brand Agency</p>
+<div class="hero-slogan_stack">
+<h1 class="hero-slogan_line">Design Solutions<span class="hero-slogan_tm">TM</span></h1>
+<h2 class="hero-slogan_line">Powerful Brands</h2>
+<h2 class="hero-slogan_line">Magical Websites</h2>
 </div>
 </div>
-<div class="hn-vid"><video aria-hidden="true" autoplay="" loop="" muted="" playsinline="" preload="auto"></video></div>
+<div class="hero-slogan_video"><video aria-hidden="true" autoplay="" loop="" muted="" playsinline="" preload="auto"></video></div>
 </div>
 </div>
 <script is:inline>
 (function(){try{
 var mq=matchMedia('(max-width:767px)');
 var root=document.getElementById('hn');if(!root)return;
-var vid=root.querySelector('.hn-vid'),v=vid.querySelector('video'),ls=[].slice.call(root.querySelectorAll('.hn-l'));
+var vid=root.querySelector('.hero-slogan_video'),v=vid.querySelector('video'),ls=[].slice.call(root.querySelectorAll('.hero-slogan_line'));
 /* AJUSTES: PW = tramo del scroll (0-1) donde pasan las palabras; ZE = donde termina de agrandarse el video;
    W0 = ancho inicial del video (fraccion del ancho); T0 = alto donde arranca (fraccion de la pantalla); R0 = radio inicial en px;
    FM = alto final: 1 = pantalla completa, 0 = full width con la proporcion del video (sin recorte, con barras negras) */
