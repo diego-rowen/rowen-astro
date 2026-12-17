@@ -2,14 +2,14 @@
 import { asset, withBase } from "@/consts.ts";
 ---
 
-<section class="background-color-white"><div class="padding-global"><div class="container-large"><div class="padding-section-large"><div class="w-embed w-script"><!-- SERVICIOS PILLS: titular (mismo estilo que la pagina de servicios) + espaciado de la seccion -->
+<section class="background-color-white"><div class="padding-global"><div class="container-large"><div class="padding-section-large"><div class="embed"><!-- SERVICIOS PILLS: titular (mismo estilo que la pagina de servicios) + espaciado de la seccion -->
 <style is:inline>
 .padding-section-large:has(#sp-head){padding-top:1.5rem;padding-bottom:1rem}
 @media screen and (max-width:991px){.padding-section-large:has(#sp-head){padding-top:1rem;padding-bottom:.5rem}}
 .services_head{text-align:center;margin:0 0 3rem}
 .services_head h2{margin:0 0 1rem}
 .services_head p{margin:0}
-.services_head>*{opacity:0;translate:0 28px;filter:blur(6px);transition:opacity 1s ease,translate 1.2s cubic-bezier(.16,1,.3,1),filter 1s ease}
+.services_head>*{opacity:0;translate:0 1.75rem;filter:blur(0.375rem);transition:opacity 1s ease,translate 1.2s cubic-bezier(.16,1,.3,1),filter 1s ease}
 .services_head.is-in>*{opacity:1;translate:0 0;filter:none}
 .services_head.is-in>p{transition-delay:.15s}
 @media screen and (max-width:991px){.services_head{margin-bottom:2.25rem}}
@@ -21,20 +21,20 @@ import { asset, withBase } from "@/consts.ts";
 </div>
 <script is:inline>
 (function(){try{var h=document.getElementById('sp-head');if(!h)return;if(!('IntersectionObserver' in window)){h.classList.add('is-in');return}var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){h.classList.add('is-in');io.disconnect()}},{threshold:.3});io.observe(h)}catch(e){}})();
-</script></div><div class="w-embed w-script"><!-- SERVICIOS PILLS (test) v9: Branding / Websites en pills; imagenes sueltas que flotan, se reunen con el scroll, parallax de profundidad con el mouse y transicion de salida/entrada entre pills. Sin lupa. Borrar la seccion para quitarla -->
+</script></div><div class="embed"><!-- SERVICIOS PILLS (test) v9: Branding / Websites en pills; imagenes sueltas que flotan, se reunen con el scroll, parallax de profundidad con el mouse y transicion de salida/entrada entre pills. Sin lupa. Borrar la seccion para quitarla -->
 <style is:inline>
 section:has(#sp){background:#fff!important}
 .services_wrap{color:#0a0a0a;font-family:inherit}
 .services_wrap *{box-sizing:border-box}
 .services_pills{display:flex;justify-content:center;gap:.5rem;margin:0 0 3.5rem}
-.services_pill{border:1px solid rgba(10,10,10,.22);border-radius:50px;height:3rem;padding:0 1.75rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:rgba(10,10,10,.62);background:none;font:inherit;font-size:.9375rem;line-height:1.2;white-space:nowrap;transition:background .4s,color .4s,border-color .4s;-webkit-tap-highlight-color:transparent}
+.services_pill{border:1px solid rgba(10,10,10,.22);border-radius:3.125rem;height:3rem;padding:0 1.75rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:rgba(10,10,10,.62);background:none;font:inherit;font-size:.9375rem;line-height:1.2;white-space:nowrap;transition:background .4s,color .4s,border-color .4s;-webkit-tap-highlight-color:transparent}
 .services_pill:hover{border-color:rgba(10,10,10,.55);color:#0a0a0a}
 .services_pill.is-active{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
-.services_pill:focus-visible{outline:2px solid #3b73ff;outline-offset:3px}
+.services_pill:focus-visible{outline:0.125rem solid #3b73ff;outline-offset:0.1875rem}
 .services_body{display:grid}
 .services_panel{grid-area:1/1;display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(2rem,6vw,6rem);align-items:center;visibility:hidden;pointer-events:none;transition:visibility 0s 1s}
 .services_panel.is-active{visibility:visible;pointer-events:auto;transition-delay:0s}
-.services_text>*{opacity:0;translate:0 24px;transition:opacity .45s ease,translate .45s ease}
+.services_text>*{opacity:0;translate:0 1.5rem;transition:opacity .45s ease,translate .45s ease}
 .services_panel.is-active.is-playing .services_text>*{opacity:1;translate:0 0;transition:opacity .9s ease calc(var(--i)*90ms + 320ms),translate 1s cubic-bezier(.16,1,.3,1) calc(var(--i)*90ms + 320ms)}
 .services_eyebrow{font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 1rem}
 .services_title{margin:0 0 1.25rem}
@@ -42,16 +42,16 @@ section:has(#sp){background:#fff!important}
 .services_actions{display:flex;align-items:center;flex-wrap:wrap;gap:1.5rem;margin-top:2rem}
 .services_actions a.button,.services_actions a.button:hover{text-decoration:none!important}
 .services_link{display:inline-flex;align-items:center;gap:.5rem;color:inherit;text-decoration:none!important}
-.services_link-text{background:linear-gradient(currentColor,currentColor) 100% 100%/0 1px no-repeat;padding-bottom:3px;transition:background-size .55s cubic-bezier(.22,1,.36,1)}
+.services_link-text{background:linear-gradient(currentColor,currentColor) 100% 100%/0 1px no-repeat;padding-bottom:0.1875rem;transition:background-size .55s cubic-bezier(.22,1,.36,1)}
 .services_link:hover .services_link-text,.services_link:focus-visible .services_link-text{background-position:0 100%;background-size:100% 1px}
 .services_link svg{width:.75rem;height:.75rem;flex:none;transition:translate .5s cubic-bezier(.22,1,.36,1)}
-.services_link:hover svg{translate:4px 0}
+.services_link:hover svg{translate:0.25rem 0}
 .services_stage{position:relative;width:100%;aspect-ratio:var(--ar)}
 .services_piece{position:absolute;left:var(--x);top:var(--y);width:var(--w);z-index:var(--z);opacity:0;will-change:transform,opacity}
 .services_piece-inner{position:relative;transform-origin:center;will-change:transform;animation:spf var(--fd,7s) ease-in-out var(--fl,0s) infinite alternate}
 .services_piece-inner img{display:block;width:100%;height:auto;border-radius:3%;-webkit-user-drag:none;user-select:none;pointer-events:none}
 .services_stage.is-paused .services_piece-inner{animation-play-state:paused}
-@keyframes spf{from{transform:translate3d(0,-6px,0) rotate(-.3deg)}to{transform:translate3d(0,7px,0) rotate(.3deg)}}
+@keyframes spf{from{transform:translate3d(0,-0.375rem,0) rotate(-.3deg)}to{transform:translate3d(0,0.4375rem,0) rotate(.3deg)}}
 @media screen and (max-width:991px){.services_panel{grid-template-columns:1fr;gap:2.5rem}.services_pills{margin-bottom:2.5rem}.services_stage{order:2}}
 @media (prefers-reduced-motion:reduce){.services_wrap *{transition:none!important}.services_piece-inner{animation:none!important}.services_text>*{opacity:1!important;translate:0 0!important}}
 </style>
@@ -133,7 +133,7 @@ addEventListener('scroll',run,{passive:true});addEventListener('resize',run);
 if('IntersectionObserver' in window){var pre=new IntersectionObserver(function(es){if(es[0].isIntersecting){loadImg(0);loadImg(1);pre.disconnect()}},{rootMargin:'900px 0px'});pre.observe(root);var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){reveal();pause(false)}else pause(true)},{threshold:.1});io.observe(root)}else{loadImg(0);loadImg(1);reveal()}
 run();
 }catch(e){}})();
-</script></div><div class="w-embed w-script"><style is:inline>
+</script></div><div class="embed"><style is:inline>
 /* HOME SERVICIOS: dos cards (Branding: carrusel cilindrico 3D / Websites: pantallas que rotan con la del medio mas grande) en lugar del sistema de pills. Se insertan debajo del encabezado "Bold Services". Para volver: borrar este bloque (las pills originales siguen en la pagina, solo ocultas). */
 .services_pills,.services_body{display:none!important}
 .services-showcase_wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;margin-bottom:5rem}
@@ -169,7 +169,7 @@ var B=window.__A;
 var BR=[['658f11dc573b9b2d74470dd3_Frame%2044087.webp','Catálogo editorial impreso con tapas en tonos cálidos'],['658f122d04fe572609f776d0_Frame%2044080.webp','Tres retratos de profesionales sobre fondos de color'],['658f126e582e5f01dccbf458_Frame%2044089.webp','Afiches de marca en una pared de la ciudad'],['658f11bf64761a9ccc6e4f70_Vestimenta.webp','Papelería y piezas rojas de la identidad de marca'],['658f124a3bf50096ab7edf0f_Frame%2044081.webp','Tarjetas de la identidad de marca sobre fondo oscuro'],['658f1dc1ddddc688315c991e_Frame%2044090.png','Pantallas de una app móvil sobre fondo oscuro'],['658f11aa04fe572609f729e1_Vestimenta-1.webp','Mujer sonriendo con un polo bordó con el isotipo de Universo'],['658f11ff237aa7cdada56efd_Frame%2044088.webp','Sitio web de La fuerza del campo']];
 var WB=[['a','6ae364b27f3d895aec337795_web-anesfe.webp','Sitio web de Anesfe en un iMac rosa'],['c','6ae371f74d96453b6c61c62f_web-cinter-v2.webp','Sitio web de Cinter en un monitor de estudio'],['b','6ae364b3825eda7600a799a2_web-stockholm.webp','Sitio web de Stockholm Precision Tools en un iMac plateado']];
 var AR='<svg viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M1.5 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
-function foot(href,lh,lt){return '<div class="services-showcase_footer"><a class="button is-secondary is-small is-more w-button" href="'+href+'">Saber m&aacute;s</a><a class="services_link text-size-regular" href="'+lh+'"><span class="services_link-text">'+lt+'</span>'+AR+'</a></div>'}
+function foot(href,lh,lt){return '<div class="services-showcase_footer"><a class="button is-secondary is-small is-more button-base" href="'+href+'">Saber m&aacute;s</a><a class="services_link text-size-regular" href="'+lh+'"><span class="services_link-text">'+lt+'</span>'+AR+'</a></div>'}
 function boot(){var h=document.getElementById('sp-head');if(!h||document.querySelector('.services-showcase_wrap'))return;
 var w=document.createElement('div');w.className='services-showcase_wrap';
 w.innerHTML='<article class="services-showcase_card"><div class="services-showcase_inner"><h3 class="services-showcase_title">Branding</h3><p class="services-showcase_text">Creamos y transformamos marcas.</p><div class="services-showcase_media"><div class="services-showcase_marquee"><div class="services-showcase_track"></div></div></div>'+foot('/branding','/proyectos?categoria=identidad','Ver proyectos de branding')+'</div></article>'+

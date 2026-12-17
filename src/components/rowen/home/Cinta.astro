@@ -2,32 +2,32 @@
 import { asset, withBase } from "@/consts.ts";
 ---
 
-<div class="w-embed w-script"><style is:inline>
+<div class="embed"><style is:inline>
 /* HOME CINTA DE PROYECTOS (estilo "Shipped with Framer"): dos filas en movimiento continuo, en sentidos opuestos. Se pueden arrastrar (mouse o dedo, con inercia). Hover = pausa la fila + categorias y flechita. Reemplaza a la seccion "Proyectos Recientes" (ahora "Proyectos destacados") (queda oculta). Los videos los maneja el sistema de videos del sitio (fx-pv). Para volver: borrar este bloque. */
 .gallery_wrap{display:none!important}
 .projects-ribbon_wrap{background:#000;color:#fff;overflow:hidden;padding:5rem 0}
 .projects-ribbon_head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 max(1.25rem,calc((100vw - 80rem)/2));margin-bottom:2.25rem}
 .projects-ribbon_head h2{margin:0;color:#fff;flex:1 1 auto;min-width:0}
 .projects-ribbon_head .button{flex:none;white-space:nowrap;width:auto;margin:0}
-.projects-ribbon_rows{display:flex;flex-direction:column;gap:12px}
+.projects-ribbon_rows{display:flex;flex-direction:column;gap:0.75rem}
 .projects-ribbon_row{overflow:hidden;--h:26rem;touch-action:pan-y}
 .projects-ribbon_track{display:flex;width:max-content;gap:0;will-change:transform}
 @media (hover:hover) and (pointer:fine){.projects-ribbon_row{cursor:grab}.projects-ribbon_row.is-dragging{cursor:grabbing}.projects-ribbon_row{user-select:none;-webkit-user-select:none}}
 .projects-ribbon_row.is-dragging .projects-ribbon_card{pointer-events:none}
 .projects-ribbon_row{-webkit-user-select:none;-webkit-touch-callout:none}
-.projects-ribbon_group{display:flex;gap:12px;padding-right:12px}
-.projects-ribbon_card{position:relative;flex:none;height:var(--h);border-radius:14px;overflow:hidden;-webkit-clip-path:inset(0 round 14px);clip-path:inset(0 round 14px);background:#000;display:block;color:#fff;text-decoration:none;isolation:isolate;-webkit-user-drag:none}
+.projects-ribbon_group{display:flex;gap:0.75rem;padding-right:0.75rem}
+.projects-ribbon_card{position:relative;flex:none;height:var(--h);border-radius:0.875rem;overflow:hidden;-webkit-clip-path:inset(0 round 0.875rem);clip-path:inset(0 round 0.875rem);background:#000;display:block;color:#fff;text-decoration:none;isolation:isolate;-webkit-user-drag:none}
 .projects-ribbon_card.is-wide{aspect-ratio:1.6/1}.projects-ribbon_card.is-square{aspect-ratio:1/1}
-.projects-ribbon_card img{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);max-width:none;object-fit:cover;display:block;transition:scale 1s cubic-bezier(.16,1,.3,1)}
+.projects-ribbon_card img{position:absolute;inset:-0.125rem;width:calc(100% + 0.25rem);height:calc(100% + 0.25rem);max-width:none;object-fit:cover;display:block;transition:scale 1s cubic-bezier(.16,1,.3,1)}
 .projects-ribbon_card .project-video_wrap{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:1;object-fit:cover;transform-origin:center;transition:opacity .6s ease,scale 1s cubic-bezier(.16,1,.3,1)!important}
-.projects-ribbon_overlay{z-index:5;position:absolute;inset:-3px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;padding:23px 25px;background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.5) 34%,rgba(0,0,0,0) 72%);pointer-events:none}
+.projects-ribbon_overlay{z-index:5;position:absolute;inset:-0.1875rem;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;padding:1.4375rem 1.5625rem;background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.5) 34%,rgba(0,0,0,0) 72%);pointer-events:none}
 .projects-ribbon_card:has(.project-video_wrap) .projects-ribbon_overlay{-webkit-transform:translate3d(0,0,1px);transform:translate3d(0,0,1px)}
-.projects-ribbon_card-title{text-shadow:0 1px 12px rgba(0,0,0,.45);margin:0;padding-right:56px;color:#fff;font-size:1.25rem;line-height:1.15;font-weight:500;text-wrap:balance}
+.projects-ribbon_card-title{text-shadow:0 1px 0.75rem rgba(0,0,0,.45);margin:0;padding-right:3.5rem;color:#fff;font-size:1.25rem;line-height:1.15;font-weight:500;text-wrap:balance}
 .projects-ribbon_tags-wrap{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .6s cubic-bezier(.16,1,.3,1),opacity .45s ease}
-.projects-ribbon_tags{min-height:0;overflow:hidden;display:flex;flex-wrap:wrap;gap:6px;padding-top:10px;padding-right:56px}
-.projects-ribbon_tags span{white-space:nowrap;font-size:.75rem;line-height:1;color:#fff;padding:.4rem .7rem;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.projects-ribbon_arrow{position:absolute;right:23px;bottom:23px;width:42px;height:42px;border-radius:50%;background:#fff;color:#0a0a0a;display:flex;align-items:center;justify-content:center;opacity:0;scale:.6;transition:scale .6s cubic-bezier(.16,1,.3,1),opacity .4s ease}
-.projects-ribbon_arrow svg{display:block;width:16px;height:16px;rotate:-45deg;transition:rotate .6s cubic-bezier(.16,1,.3,1)}
+.projects-ribbon_tags{min-height:0;overflow:hidden;display:flex;flex-wrap:wrap;gap:0.375rem;padding-top:0.625rem;padding-right:3.5rem}
+.projects-ribbon_tags span{white-space:nowrap;font-size:.75rem;line-height:1;color:#fff;padding:.4rem .7rem;border-radius:62.4375rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(0.375rem);backdrop-filter:blur(0.375rem)}
+.projects-ribbon_arrow{position:absolute;right:1.4375rem;bottom:1.4375rem;width:2.625rem;height:2.625rem;border-radius:50%;background:#fff;color:#0a0a0a;display:flex;align-items:center;justify-content:center;opacity:0;scale:.6;transition:scale .6s cubic-bezier(.16,1,.3,1),opacity .4s ease}
+.projects-ribbon_arrow svg{display:block;width:1rem;height:1rem;rotate:-45deg;transition:rotate .6s cubic-bezier(.16,1,.3,1)}
 @media (hover:hover){
 .projects-ribbon_card:hover img,.projects-ribbon_card:hover .project-video_wrap{scale:1.06}
 .projects-ribbon_card:hover .projects-ribbon_tags-wrap{grid-template-rows:1fr;opacity:1}
@@ -35,12 +35,12 @@ import { asset, withBase } from "@/consts.ts";
 .projects-ribbon_card:hover .projects-ribbon_arrow svg{rotate:0deg}
 }
 @media (max-width:991px){.projects-ribbon_row{--h:19rem}.projects-ribbon_wrap{padding:4rem 0}}
-@media (max-width:767px){.projects-ribbon_row{--h:14rem}.projects-ribbon_wrap{padding:3.5rem 0}.projects-ribbon_head{margin-bottom:1.5rem}.projects-ribbon_overlay{padding:17px 19px}.projects-ribbon_card-title{font-size:1.05rem;padding-right:0}.projects-ribbon_tags-wrap,.projects-ribbon_arrow{display:none}.projects-ribbon_card:active img{scale:1.04}}
+@media (max-width:767px){.projects-ribbon_row{--h:14rem}.projects-ribbon_wrap{padding:3.5rem 0}.projects-ribbon_head{margin-bottom:1.5rem}.projects-ribbon_overlay{padding:1.0625rem 1.1875rem}.projects-ribbon_card-title{font-size:1.05rem;padding-right:0}.projects-ribbon_tags-wrap,.projects-ribbon_arrow{display:none}.projects-ribbon_card:active img{scale:1.04}}
 @media (prefers-reduced-motion:reduce){.projects-ribbon_track{transform:none!important}.projects-ribbon_row{overflow-x:auto;scrollbar-width:none}.projects-ribbon_group[aria-hidden]{display:none}}
 .padding-section-large:has(#sp-head){padding-top:7rem!important}@media (max-width:991px){.padding-section-large:has(#sp-head){padding-top:6rem!important}}@media (max-width:767px){.padding-section-large:has(#sp-head){padding-top:4rem!important}}
 </style>
 <section class="projects-ribbon_wrap" id="proyectos-cinta">
-<div class="projects-ribbon_head"><h2 class="heading-style-h2">Proyectos destacados</h2><a class="button is-secondary is-small is-more w-button" href="https://www.rowen.es/proyectos">Ver más</a></div>
+<div class="projects-ribbon_head"><h2 class="heading-style-h2">Proyectos destacados</h2><a class="button is-secondary is-small is-more button-base" href="https://www.rowen.es/proyectos">Ver más</a></div>
 <div class="projects-ribbon_rows">
 <div class="projects-ribbon_row" data-p="1"></div>
 <div class="projects-ribbon_row is-second" data-p="2"></div>
