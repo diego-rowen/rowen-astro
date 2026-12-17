@@ -1,0 +1,82 @@
+---
+// Bloque negro con título a la izquierda, texto a la derecha y, si hay cifras, una fila de estadísticas.
+interface Props {
+  title: string;
+  text: string;
+  stats?: { value: string; label: string }[];
+  headingLevel?: "h1" | "h2";
+}
+const { title, text, stats = [], headingLevel: Heading = "h2" } = Astro.props;
+---
+
+<section class="focus_wrap bg-black text-white">
+  <div class="site-padding"><div class="container-wide"><div class="section-pad-l">
+    <div class="focus_grid">
+      <Heading class="focus_title" data-reveal>{title}</Heading>
+      <p class="focus_text" data-reveal>{text}</p>
+    </div>
+    {stats.length > 0 && (
+      <ul class="focus_stats" data-counters>
+        {stats.map((s) => (
+          <li class="focus_stat" data-reveal>
+            <p class="type-display focus_value" data-count={s.value}>{s.value}</p>
+            <p class="focus_label">{s.label}</p>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div></div></div>
+</section>
+
+<style is:global>
+.focus_grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem 5rem;align-items:start}
+.focus_title{margin:-.6rem 0 0;font-family:Suisseintl,sans-serif;font-size:3rem;font-weight:600;line-height:1.2;letter-spacing:-.06rem}
+.focus_text{margin:0;font-family:Suisseintl,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--gray-4)}
+.focus_stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4rem 3rem;margin:var(--space-xxl) 0 0;padding:0;list-style:none}
+.focus_stat{display:flex;flex-direction:column;align-items:center;padding-left:2rem;text-align:center}
+.focus_value{margin:0 0 .25rem;font-variant-numeric:tabular-nums}
+.focus_label{margin:0;font-family:Suisseintl,sans-serif;font-size:1.25rem;line-height:1.2;color:var(--gray-4)}
+@media screen and (max-width:991px){
+.focus_grid{gap:2rem 3rem}
+.focus_title{font-size:2.75rem}
+.focus_stats{column-gap:0;row-gap:4rem}
+.focus_stat{align-items:flex-start;text-align:left}
+}
+@media screen and (max-width:767px){
+.focus_grid{grid-template-columns:1fr;gap:2rem}
+.focus_title{font-size:2rem;line-height:1.2}
+.focus_text{font-size:1rem}
+.focus_stats{grid-template-columns:1fr;row-gap:2rem}
+.focus_label{font-size:1.125rem}
+}
+</style>
+
+<script>
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const bot = /bot|crawl|spider|lighthouse|headless/i.test(navigator.userAgent);
+  if (!reduce && !bot && "IntersectionObserver" in window) {
+    document.querySelectorAll<HTMLElement>("[data-count]").forEach((el) => {
+      const m = (el.dataset.count ?? "").match(/^(\+?)(\d+)$/);
+      if (!m) return;
+      const [, prefix, digits] = m;
+      const target = Number(digits);
+      el.setAttribute("aria-label", el.dataset.count!);
+      el.textContent = `${prefix}0`;
+      const io = new IntersectionObserver((entries) => {
+        if (!entries[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(() => {
+          const start = performance.now();
+          const step = (now: number) => {
+            const p = Math.min(1, (now - start) / 2200);
+            const e = p === 1 ? 1 : 1 - Math.pow(2, -8 * p);
+            el.textContent = `${prefix}${Math.round(target * e)}`;
+            if (p < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        }, 250);
+      }, { threshold: 0.35 });
+      io.observe(el);
+    });
+  }
+</script>

@@ -1,6 +1,6 @@
 ---
 import Layout from "@/layouts/RowenLayout.astro";
-import ProyectosPortada from "@/components/rowen/proyectos/ProyectosPortada.astro";
+import Portada from "@/components/rowen/Portada.astro";
 import ProyectosListado from "@/components/rowen/proyectos/ProyectosListado.astro";
 import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
 ---
@@ -12,7 +12,7 @@ import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
   schemaType="CollectionPage"
   breadcrumbs={[{ name: "Proyectos", path: "/proyectos" }]}
 >
-  <ProyectosPortada />
+  <Portada title="Design in Action" text="Proyectos reales que reflejan nuestra visión y enfoque." button="Ver proyectos" href="#proyectos" />
   <ProyectosListado />
   <CtaFinal level="h2" />
 </Layout>

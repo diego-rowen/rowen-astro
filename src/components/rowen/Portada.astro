@@ -1,7 +1,8 @@
 ---
 import { getCollection } from "astro:content";
-import Media from "../Media.astro";
-import { withBase } from "@/consts.ts";
+import Media from "./Media.astro";
+interface Props { title: string; text: string; button: string; href: string }
+const { title, text, button, href } = Astro.props;
 const all = (await getCollection("proyectos")).sort((a, b) => a.data.order - b.data.order);
 const rows: (typeof all)[] = [[], [], []];
 all.forEach((p, i) => rows[i % 3].push(p));
@@ -24,9 +25,9 @@ all.forEach((p, i) => rows[i % 3].push(p));
   <div class="pj-hero_veil"></div>
   <div class="pj-hero_content">
     <div class="pj-hero_card">
-      <h1 class="type-display text-white pj-hero_title" id="pj-hero-title">Design in Action</h1>
-      <p class="text-md text-white pj-hero_text">Proyectos reales que reflejan nuestra visión y enfoque.</p>
-      <a class="btn is-small btn-base pj-hero_btn" href="#proyectos">Ver proyectos</a>
+      <h1 class="type-display text-white pj-hero_title" id="pj-hero-title">{title}</h1>
+      <p class="text-md text-white pj-hero_text">{text}</p>
+      <a class="btn is-small btn-base pj-hero_btn" href={href}>{button}</a>
     </div>
   </div>
 </section>

@@ -1,0 +1,50 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+import Portada from "@/components/rowen/Portada.astro";
+import Enfoque from "@/components/rowen/nosotros/Enfoque.astro";
+import Pilares from "@/components/rowen/nosotros/Pilares.astro";
+import Equipo from "@/components/rowen/nosotros/Equipo.astro";
+import Globo from "@/components/rowen/nosotros/Globo.astro";
+import Logos from "@/components/rowen/home/Logos.astro";
+import Testimonios from "@/components/rowen/home/Testimonios.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+---
+
+<Layout
+  bodyClass="page-about"
+  title="Nosotros | Rowen Brand Agency"
+  description="Somos Rowen, una agencia boutique de branding y diseño web con más de 15 años de experiencia y más de 300 proyectos en más de 20 industrias."
+  schemaType="AboutPage"
+  breadcrumbs={[{ name: "Nosotros", path: "/nosotros" }]}
+>
+  <Portada title="The Agency" text="Diseñando hoy, las marcas del mañana." button="Conocénos" href="#conocenos" />
+  <Enfoque
+    title="Un enfoque distintivo, con resultados de alto impacto."
+    text="Llevamos más de 15 años ayudando a empresas pequeñas, medianas y grandes de todo el mundo a crear e impulsar sus negocios mediante el aporte de soluciones que combinan estrategia, diseño e innovación."
+    stats={[
+      { value: "+15", label: "Años de experiencia" },
+      { value: "+300", label: "Proyectos realizados" },
+      { value: "+20", label: "Industrias y sectores a nivel global" },
+    ]}
+  />
+  <Pilares
+    title="Descubre nuestro enfoque, quienes somos y cómo trabajamos."
+    text="Si buscas un trato personalizado, un equipo comprometido, que te acompañe y que se sumerja en el proyecto con la misma pasión que tu, entonces estas en el lugar correcto."
+    items={[
+      { icon: "icono-estrategia", title: "La estrategia como base", text: "La estrategia no es solo un plan, es la brújula que asegura que cada decisión esté alineada con el éxito a largo plazo. En Rowen, convertimos ideas en estrategias sólidas que allanan el camino hacia el logro de tus objetivos." },
+      { icon: "icono-diseno", title: "El poder del diseño", text: "El diseño expresa tu identidad. Cada detalle se elige meticulosamente para crear experiencias cautivadoras y conectivas, desde el boceto hasta la implementación final." },
+      { icon: "icono-innovacion", title: "Innovación constante", text: "Integramos tecnologías de vanguardia para llevar negocios al mundo digital. La innovación es clave en cada proyecto para transformar ideas en realidades digitales emocionantes." },
+    ]}
+  />
+  <Equipo />
+  <Logos />
+  <Globo />
+  <Testimonios />
+  <CtaFinal level="h2" />
+</Layout>
+
+<style is:global>
+/* En Nosotros los logos van sobre fondo blanco con fichas grises. */
+.page-about .logos_wrap{background:var(--white)}
+.page-about .logos_tile{background:var(--light-grey)}
+</style>
