@@ -3,7 +3,7 @@ import { asset, withBase } from "@/consts.ts";
 ---
 
 <section class="background-color-white"><div class="padding-global"><div class="container-large"><div class="padding-section-large"><div class="embed"><!-- SERVICIOS PILLS: titular (mismo estilo que la pagina de servicios) + espaciado de la seccion -->
-<style is:inline>
+<style is:global>
 .padding-section-large:has(#sp-head){padding-top:1.5rem;padding-bottom:1rem}
 @media screen and (max-width:991px){.padding-section-large:has(#sp-head){padding-top:1rem;padding-bottom:.5rem}}
 .services_head{text-align:center;margin:0 0 3rem}
@@ -22,7 +22,7 @@ import { asset, withBase } from "@/consts.ts";
 <script is:inline>
 (function(){try{var h=document.getElementById('sp-head');if(!h)return;if(!('IntersectionObserver' in window)){h.classList.add('is-in');return}var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){h.classList.add('is-in');io.disconnect()}},{threshold:.3});io.observe(h)}catch(e){}})();
 </script></div><div class="embed"><!-- SERVICIOS PILLS (test) v9: Branding / Websites en pills; imagenes sueltas que flotan, se reunen con el scroll, parallax de profundidad con el mouse y transicion de salida/entrada entre pills. Sin lupa. Borrar la seccion para quitarla -->
-<style is:inline>
+<style is:global>
 section:has(#sp){background:#fff!important}
 .services_wrap{color:#0a0a0a;font-family:inherit}
 .services_wrap *{box-sizing:border-box}
@@ -133,7 +133,7 @@ addEventListener('scroll',run,{passive:true});addEventListener('resize',run);
 if('IntersectionObserver' in window){var pre=new IntersectionObserver(function(es){if(es[0].isIntersecting){loadImg(0);loadImg(1);pre.disconnect()}},{rootMargin:'900px 0px'});pre.observe(root);var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){reveal();pause(false)}else pause(true)},{threshold:.1});io.observe(root)}else{loadImg(0);loadImg(1);reveal()}
 run();
 }catch(e){}})();
-</script></div><div class="embed"><style is:inline>
+</script></div><div class="embed"><style is:global>
 /* HOME SERVICIOS: dos cards (Branding: carrusel cilindrico 3D / Websites: pantallas que rotan con la del medio mas grande) en lugar del sistema de pills. Se insertan debajo del encabezado "Bold Services". Para volver: borrar este bloque (las pills originales siguen en la pagina, solo ocultas). */
 .services_pills,.services_body{display:none!important}
 .services-showcase_wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;margin-bottom:5rem}
