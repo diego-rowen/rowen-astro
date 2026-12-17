@@ -1,0 +1,54 @@
+---
+import "@/styles/rowen.css";
+import BaseHead from "@/components/utility/BaseHead.astro";
+import HeadStyles from "@/components/rowen/HeadStyles.astro";
+import HeadScripts from "@/components/rowen/HeadScripts.astro";
+import Navbar from "@/components/rowen/Navbar.astro";
+import GlobalStyles from "@/components/rowen/GlobalStyles.astro";
+import Footer from "@/components/rowen/Footer.astro";
+import Widgets from "@/components/rowen/Widgets.astro";
+import { asset } from "@/consts.ts";
+import type { SeoProps } from "@/types.ts";
+
+type Props = SeoProps & { bodyClass?: string };
+const { bodyClass = "body", ...seo } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <BaseHead {...seo} />
+    <script is:inline set:html={`window.__A=${JSON.stringify(asset(""))};`}></script>
+    <HeadStyles />
+    <HeadScripts />
+    <slot name="head" />
+  </head>
+  <body class={bodyClass || undefined}>
+    <div class="page-wrapper">
+      <Navbar />
+      <slot name="before-main" />
+      <GlobalStyles />
+      <main class="main-wrapper" id="main">
+        <slot />
+      </main>
+      <Footer />
+    </div>
+    <slot name="after" />
+    <Widgets />
+<script is:inline>
+(function(){
+  // Sustituye las interacciones IX2 de Webflow: revela los elementos con estado inicial oculto al entrar en pantalla.
+  var els=[].slice.call(document.querySelectorAll('[data-w-id]')).filter(function(e){return /opacity:\s*0/.test(e.getAttribute('style')||'');});
+  if(!els.length)return;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var show=function(e){
+    e.style.transition=reduce?'none':'opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1)';
+    e.style.opacity='1';e.style.transform='none';e.style.willChange='auto';
+  };
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){show(x.target);io.unobserve(x.target);}});},{threshold:0.01,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e,i){e.style.transitionDelay='0s';io.observe(e);});
+})();
+</script>
+
+  </body>
+</html>

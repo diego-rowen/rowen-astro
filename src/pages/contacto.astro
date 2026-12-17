@@ -1,117 +1,14 @@
 ---
-import Layout from "@/layouts/BaseLayout.astro";
-import Section from "@/components/wrapper/Section.astro";
-import Grid from "@/components/wrapper/Grid.astro";
-import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
-import ButtonWrapper from "@/components/wrapper/ButtonWrapper.astro";
-import Eyebrow from "@/components/typography/Eyebrow.astro";
-import Heading from "@/components/typography/Heading.astro";
-import Paragraph from "@/components/typography/Paragraph.astro";
-import Button from "@/components/Button.astro";
-import Form from "@/components/form/Form.astro";
-import Fieldset from "@/components/form/Fieldset.astro";
-import Input from "@/components/form/Input.astro";
-import Select from "@/components/form/Select.astro";
-import Choice from "@/components/form/Choice.astro";
-import Textarea from "@/components/form/Textarea.astro";
-import { CONTACT_EMAIL, WHATSAPP_NUMBER, WHATSAPP_TEXT } from "@/consts.ts";
-
-const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT;
-const whatsapp = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_TEXT)}`;
-const pasos = ["Completa el formulario", "Reunión de asesoría gratuita", "Envío de propuesta"];
+import Layout from "@/layouts/RowenLayout.astro";
+import Contacto from "@/components/rowen/contacto/Contacto.astro";
+import ContactoScripts from "@/components/rowen/contacto/ContactoScripts.astro";
 ---
 
-<Layout
+<Layout bodyClass=""
   title="Contacto | Rowen Brand Agency"
   description="Hagamos realidad tu idea y transformemos tu negocio. Cuéntanos sobre tu proyecto de branding o diseño web y te respondemos a la brevedad."
   schemaType="ContactPage"
 >
-  <Section paddingTop="large" paddingBottom="small">
-    <ContentWrapper>
-      <Eyebrow>Contacto</Eyebrow>
-      <Heading tag="h1" variant="h1" maxWidth={18}>Cuéntanos sobre tu proyecto</Heading>
-      <Paragraph variant="large" maxWidth={60}>
-        Completa el formulario y te responderemos a la brevedad, analizaremos tu
-        caso, coordinaremos una reunión y te enviaremos una propuesta de trabajo
-        personalizada cuanto antes.
-      </Paragraph>
-      <ol class="steps_list text-style-main">
-        {pasos.map((paso, i) => <li><span class="steps_number">{i + 1}</span> {paso}</li>)}
-      </ol>
-    </ContentWrapper>
-  </Section>
-
-  <Section paddingTop="none">
-    <Grid medium={3}>
-      <div style="grid-column: span 2;" class="contact_form">
-        <Form
-          name="contacto"
-          action={endpoint}
-          successMessage="¡Gracias! Recibimos tu consulta y te responderemos a la brevedad."
-          errorMessage="No pudimos enviar el formulario. Escríbenos a hola@rowen.es o por WhatsApp."
-        >
-          <Fieldset legend="Tus datos" variant="columns">
-            <Input label="Nombre y apellido" name="nombre" variant="text" autocomplete="name" required />
-            <Input label="Email" name="email" variant="email" required />
-            <Input label="Ubicación" name="ubicacion" variant="text" autocomplete="address-level2" required />
-            <Input label="Empresa" name="empresa" variant="text" autocomplete="organization" required />
-            <Input label="Teléfono" name="telefono" variant="phone" required />
-            <Input label="Sitio web" name="sitio_web" variant="url" placeholder="https://" />
-          </Fieldset>
-          <Fieldset legend="Tu proyecto">
-            <Select
-              label="¿Cuál es el presupuesto para el proyecto?"
-              name="presupuesto"
-              variant="list"
-              placeholder="Selecciona una opción"
-              options={["Entre 2k y 3k", "Entre 3k y 5k", "Entre 5k y 10k", "Más de 10k"]}
-              required
-            />
-            <Fieldset legend="¿En qué servicios está interesado?" legendStyle="label" variant="inline">
-              <Choice label="Branding" name="servicio_branding" variant="chip" />
-              <Choice label="Sitio web" name="servicio_web" variant="chip" />
-            </Fieldset>
-            <Textarea label="Cuéntanos sobre el proyecto" name="mensaje" minLines={5} required />
-          </Fieldset>
-          <p class="sr-only" aria-hidden="true">
-            <label>No completar <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
-          </p>
-          <ButtonWrapper>
-            <Button element="button" type="submit">Enviar consulta</Button>
-          </ButtonWrapper>
-        </Form>
-      </div>
-      <ContentWrapper>
-        <Heading tag="h2" variant="h4">¿Prefieres contacto directo?</Heading>
-        <Paragraph>Mándanos un mail o mensaje y te responderemos a la brevedad.</Paragraph>
-        <ButtonWrapper>
-          <Button href={`mailto:${CONTACT_EMAIL}`} emphasis="secondary">{CONTACT_EMAIL}</Button>
-          <Button href={whatsapp} target="_blank" rel="noopener">WhatsApp</Button>
-        </ButtonWrapper>
-      </ContentWrapper>
-    </Grid>
-  </Section>
+  <Contacto />
+  <ContactoScripts slot="after" />
 </Layout>
-
-<style is:global>
-  @layer components {
-    .steps_list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-3) var(--space-6);
-      margin-block-start: var(--space-5);
-      padding: 0;
-      list-style: none;
-    }
-
-    .steps_number {
-      display: inline-grid;
-      place-items: center;
-      width: 1.75rem;
-      height: 1.75rem;
-      margin-inline-end: 0.5rem;
-      border: var(--border-width) solid var(--border);
-      border-radius: var(--radius-round);
-    }
-  }
-</style>

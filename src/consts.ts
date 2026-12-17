@@ -32,3 +32,6 @@ export const SOCIAL = {
   instagram: "https://www.instagram.com/rowenagency/",
   linkedin: "https://www.linkedin.com/company/rowenagency/",
 };
+
+/** URL de un archivo de `public/assets`, con el prefijo de despliegue. */
+export const asset = (name: string) => withBase(`/assets/${name}`);

@@ -1,0 +1,94 @@
+---
+import { asset, withBase } from "@/consts.ts";
+---
+
+<div class="w-embed w-script"><style is:inline>
+/* HOME CINTA DE PROYECTOS (estilo "Shipped with Framer"): dos filas en movimiento continuo, en sentidos opuestos. Se pueden arrastrar (mouse o dedo, con inercia). Hover = pausa la fila + categorias y flechita. Reemplaza a la seccion "Proyectos Recientes" (ahora "Proyectos destacados") (queda oculta). Los videos los maneja el sistema de videos del sitio (fx-pv). Para volver: borrar este bloque. */
+.section_gallery8{display:none!important}
+.pc-sec{background:#000;color:#fff;overflow:hidden;padding:5rem 0}
+.pc-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 max(1.25rem,calc((100vw - 80rem)/2));margin-bottom:2.25rem}
+.pc-head h2{margin:0;color:#fff;flex:1 1 auto;min-width:0}
+.pc-head .button{flex:none;white-space:nowrap;width:auto;margin:0}
+.pc-rows{display:flex;flex-direction:column;gap:12px}
+.pc-row{overflow:hidden;--h:26rem;touch-action:pan-y}
+.pc-track{display:flex;width:max-content;gap:0;will-change:transform}
+@media (hover:hover) and (pointer:fine){.pc-row{cursor:grab}.pc-row.drag{cursor:grabbing}.pc-row{user-select:none;-webkit-user-select:none}}
+.pc-row.drag .pc-card{pointer-events:none}
+.pc-row{-webkit-user-select:none;-webkit-touch-callout:none}
+.pc-grp{display:flex;gap:12px;padding-right:12px}
+.pc-card{position:relative;flex:none;height:var(--h);border-radius:14px;overflow:hidden;-webkit-clip-path:inset(0 round 14px);clip-path:inset(0 round 14px);background:#000;display:block;color:#fff;text-decoration:none;isolation:isolate;-webkit-user-drag:none}
+.pc-card.w{aspect-ratio:1.6/1}.pc-card.m{aspect-ratio:1/1}
+.pc-card img{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);max-width:none;object-fit:cover;display:block;transition:scale 1s cubic-bezier(.16,1,.3,1)}
+.pc-card .fx-pv{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:1;object-fit:cover;transform-origin:center;transition:opacity .6s ease,scale 1s cubic-bezier(.16,1,.3,1)!important}
+.pc-ov{z-index:5;position:absolute;inset:-3px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;padding:23px 25px;background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.5) 34%,rgba(0,0,0,0) 72%);pointer-events:none}
+.pc-card:has(.fx-pv) .pc-ov{-webkit-transform:translate3d(0,0,1px);transform:translate3d(0,0,1px)}
+.pc-tt{text-shadow:0 1px 12px rgba(0,0,0,.45);margin:0;padding-right:56px;color:#fff;font-size:1.25rem;line-height:1.15;font-weight:500;text-wrap:balance}
+.pc-tgw{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .6s cubic-bezier(.16,1,.3,1),opacity .45s ease}
+.pc-tg{min-height:0;overflow:hidden;display:flex;flex-wrap:wrap;gap:6px;padding-top:10px;padding-right:56px}
+.pc-tg span{white-space:nowrap;font-size:.75rem;line-height:1;color:#fff;padding:.4rem .7rem;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.pc-ar{position:absolute;right:23px;bottom:23px;width:42px;height:42px;border-radius:50%;background:#fff;color:#0a0a0a;display:flex;align-items:center;justify-content:center;opacity:0;scale:.6;transition:scale .6s cubic-bezier(.16,1,.3,1),opacity .4s ease}
+.pc-ar svg{display:block;width:16px;height:16px;rotate:-45deg;transition:rotate .6s cubic-bezier(.16,1,.3,1)}
+@media (hover:hover){
+.pc-card:hover img,.pc-card:hover .fx-pv{scale:1.06}
+.pc-card:hover .pc-tgw{grid-template-rows:1fr;opacity:1}
+.pc-card:hover .pc-ar{opacity:1;scale:1}
+.pc-card:hover .pc-ar svg{rotate:0deg}
+}
+@media (max-width:991px){.pc-row{--h:19rem}.pc-sec{padding:4rem 0}}
+@media (max-width:767px){.pc-row{--h:14rem}.pc-sec{padding:3.5rem 0}.pc-head{margin-bottom:1.5rem}.pc-ov{padding:17px 19px}.pc-tt{font-size:1.05rem;padding-right:0}.pc-tgw,.pc-ar{display:none}.pc-card:active img{scale:1.04}}
+@media (prefers-reduced-motion:reduce){.pc-track{transform:none!important}.pc-row{overflow-x:auto;scrollbar-width:none}.pc-grp[aria-hidden]{display:none}}
+.padding-section-large:has(#sp-head){padding-top:7rem!important}@media (max-width:991px){.padding-section-large:has(#sp-head){padding-top:6rem!important}}@media (max-width:767px){.padding-section-large:has(#sp-head){padding-top:4rem!important}}
+</style>
+<section class="pc-sec" id="proyectos-cinta">
+<div class="pc-head"><h2 class="heading-style-h2">Proyectos destacados</h2><a class="button is-secondary is-small v2 w-button" href="https://www.rowen.es/proyectos">Ver más</a></div>
+<div class="pc-rows">
+<div class="pc-row" data-p="1"></div>
+<div class="pc-row r" data-p="2"></div>
+</div>
+</section>
+<script is:inline>
+(function(){try{
+var AR='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg>';
+var C=window.__A;
+var P=[
+['ruters','Ruters','6ada61108b3c366a948cba67_6ada60ec5aef49f964b265e9_ruters-portada-1200.webp','w',['Naming','Identidad','Desarrollo Web','Packaging']],
+['riberas-de-jose-ignacio','Riberas de José Ignacio','666b49d77dc21155f9b74f6e_01-p-1080.jpg','m',['Identidad','Diseño Web']],
+['waaay','Waaay','6ada61108b3c366a948cba64_6ada60ec8c36958702038194_waaay-portada-1200.webp','w',['Naming','Identidad']],
+['arcam','Arcam','6561bf2a2e6693df8402ea3a_Slide%2016_9%20-%2050-p-1080.jpg','m',['Identidad']],
+['universo','Universo','6560baef5c6377d72ad77b16_63496f2b8ca29583d882224b_Universo-4.jpeg','w',['Identidad','Diseño Web']],
+['wisehub','Wisehub','6ada610f8b3c366a948cba57_6ada60ec544bd41f7e0bdfa3_wisehub-portada-1200.webp','w',['Naming','Diseño Web','Identidad','Desarrollo Web']],
+['brokian','Brokian','6569f71bc6407c0ef40937c2_Slide%2016_9%20-%2085-p-1080.jpg','m',['Naming','Identidad','Diseño Web']],
+['encinas-quinzano','Encinas Quinzano','693b1eaeb221b46f39a431d0_01-p-1080.png','w',['Identidad']],
+['arrillaga-parola','Arrillaga Parola','656a14f40f77a09f60e6fd96_AP-01-p-1080.jpg','m',['Identidad','Diseño Web','Desarrollo Web']],
+['spt','Stockholm Precision Tools','656a1bca80033ec15721d538_000-p-1080.jpg','w',['Identidad']]];
+function card(p){var a=document.createElement('a');a.className='pc-card '+p[3];a.href='/proyectos/'+p[0];a.setAttribute('aria-label',p[1]);
+var im=document.createElement('img');im.src=C+p[2];im.alt=p[1];im.loading='lazy';im.decoding='async';a.appendChild(im);
+var o=document.createElement('div');o.className='pc-ov';o.innerHTML='<div class="pc-tt"></div><div class="pc-tgw"><div class="pc-tg"></div></div><span class="pc-ar">'+AR+'</span>';
+o.firstChild.textContent=p[1];var g=o.querySelector('.pc-tg');p[4].forEach(function(x){var s=document.createElement('span');s.textContent=x;g.appendChild(s)});a.appendChild(o);return a}
+function boot(){var rows=document.querySelectorAll('.pc-row');if(!rows.length)return;
+[[0,5],[5,10]].forEach(function(r,k){var row=rows[k];if(!row||row.firstChild)return;var t=document.createElement('div');t.className='pc-track';
+for(var c=0;c<2;c++){var g=document.createElement('div');g.className='pc-grp';if(c)g.setAttribute('aria-hidden','true');
+P.slice(r[0],r[1]).forEach(function(p){var a=card(p);if(c)a.tabIndex=-1;g.appendChild(a)});t.appendChild(g)}row.appendChild(t)});
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,hv=matchMedia('(hover:hover)').matches,eng=[];
+[].forEach.call(rows,function(row,k){var tr=row.firstChild,E={row:row,tr:tr,x:0,v:0,dir:k?-1:1,dur:k?110:95,on:true,hov:false,drag:false,w:0,moved:0};eng.push(E);
+function meas(){var g=tr.firstChild;E.w=g?g.getBoundingClientRect().width:0}meas();addEventListener('resize',meas);addEventListener('load',meas);
+if(k)E.x=E.w/2;
+[].forEach.call(row.querySelectorAll('img'),function(im){im.draggable=false});
+row.addEventListener('dragstart',function(e){e.preventDefault()});
+if(hv){row.addEventListener('mouseenter',function(){E.hov=true});row.addEventListener('mouseleave',function(){E.hov=false})}
+var px=0,pt=0,id=null;
+row.addEventListener('pointerdown',function(e){if(e.pointerType==='pen'||e.button)return;id=e.pointerId;E.drag=true;E.moved=0;E.v=0;px=e.clientX;pt=performance.now()});
+row.addEventListener('pointermove',function(e){if(!E.drag||e.pointerId!==id)return;var dx=e.clientX-px,n=performance.now(),dt=Math.max(n-pt,1);E.x-=dx;E.moved+=Math.abs(dx);if(E.moved>6&&!row.classList.contains('drag')){row.classList.add('drag');try{row.setPointerCapture(id)}catch(_){}}E.v=.8*E.v+.2*(-dx/dt*16);px=e.clientX;pt=n});
+function up(e){if(!E.drag||e.pointerId!==id)return;E.drag=false;row.classList.remove('drag');try{row.releasePointerCapture(id)}catch(_){}}
+row.addEventListener('pointerup',up);row.addEventListener('pointercancel',up);
+row.addEventListener('click',function(e){if(E.moved>6){e.preventDefault();e.stopPropagation();E.moved=0}},true);
+if('IntersectionObserver' in window)new IntersectionObserver(function(es){E.on=es[0].isIntersecting},{threshold:0}).observe(row)});
+if(rm)return;var last=performance.now();
+function frame(t){var dt=Math.min(t-last,64);last=t;eng.forEach(function(E){if(!E.on||!E.w)return;
+if(!E.drag){var base=E.dir*E.w/(E.dur*1000);if(!E.hov){E.x+=base*dt}
+if(Math.abs(E.v)>.02){E.x+=E.v*(dt/16);E.v*=Math.pow(.9,dt/16)}else E.v=0}
+E.x=((E.x%E.w)+E.w)%E.w;E.tr.style.transform='translate3d('+(-E.x).toFixed(2)+'px,0,0)'});requestAnimationFrame(frame)}
+requestAnimationFrame(frame)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+}catch(e){}})();
+</script></div>

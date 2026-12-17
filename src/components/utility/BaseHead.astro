@@ -1,5 +1,4 @@
 ---
-import { Font } from "astro:assets";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL, SOCIAL, SITE_LOCALE, CANONICAL_ORIGIN, BASE, withBase } from "@/consts.ts";
 import { isNoindexRoute } from "@/utils/seo.ts";
 import type { SeoProps } from "@/types.ts";
@@ -83,11 +82,7 @@ const jsonLd = schemaItems.map((item) =>
 ---
 
 <meta charset="utf-8" />
-<style is:inline>
-  @layer base, patterns, components, utilities;
-</style>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<Font cssVariable="--font-inter" preload />
 <title>{pageTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
@@ -106,8 +101,9 @@ const jsonLd = schemaItems.map((item) =>
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={socialImage} />
 
-<link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
-<link rel="icon" href={withBase("/favicon.ico")} />
+<link rel="icon" type="image/png" sizes="32x32" href={withBase("/assets/favicon-32.png")} />
+<link rel="icon" type="image/png" sizes="192x192" href={withBase("/assets/favicon-192.png")} />
+<link rel="apple-touch-icon" sizes="180x180" href={withBase("/assets/apple-touch-icon.png")} />
 {jsonLd.map((json) => (
   <script type="application/ld+json" set:html={json} />
 ))}

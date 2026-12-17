@@ -1,0 +1,68 @@
+---
+import { asset } from "@/consts.ts";
+---
+
+<section><div class="w-embed w-script"><style is:inline>
+/* HERO MOBILE NUEVO v4 (prueba para comparar con el original). Solo <=767px; en desktop queda oculto. Para quitarlo: borrar esta seccion. */
+section:has(#hn){padding:0!important;margin:0!important;background:#000}
+#hn{display:none}
+@media (max-width:767px){
+.section_header82{display:none!important}
+#hn{display:block;position:relative;height:300svh;background:#000;color:#fff}
+#hn .hn-pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
+#hn .hn-words{position:absolute;left:0;right:0;top:26svh;text-align:center;padding:0 2vw}
+#hn .hn-eb{font-size:1.125rem;color:#9a9a9a;margin:0 0 .75rem;line-height:1.4}
+#hn .hn-stack{display:grid;justify-items:center}
+#hn .hn-l{grid-area:1/1;font-family:Suisseintl,Arial,sans-serif;font-size:3rem;font-weight:600;letter-spacing:-.1rem;line-height:1.1;white-space:nowrap;margin:0;color:#fff;opacity:0;will-change:opacity,transform,filter}
+#hn .hn-tm{font-size:.38em;letter-spacing:0;font-weight:500;vertical-align:top;position:relative;top:.15em;margin-left:.08em;line-height:1}
+#hn .hn-vid{position:absolute;left:9vw;top:52svh;width:82vw;height:46vw;overflow:hidden;border-radius:10px;background:#0a0a0a}
+#hn .hn-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+}
+@media (max-width:478px){#hn .hn-l{font-size:2.7rem;letter-spacing:-.15rem}}
+</style>
+<div aria-label="Rowen Brand Agency" id="hn">
+<div class="hn-pin">
+<div class="hn-words">
+<p class="hn-eb">Rowen® Brand Agency</p>
+<div class="hn-stack">
+<h1 class="hn-l">Design Solutions<span class="hn-tm">TM</span></h1>
+<h2 class="hn-l">Powerful Brands</h2>
+<h2 class="hn-l">Magical Websites</h2>
+</div>
+</div>
+<div class="hn-vid"><video aria-hidden="true" autoplay="" loop="" muted="" playsinline="" preload="auto"></video></div>
+</div>
+</div>
+<script is:inline>
+(function(){try{
+var mq=matchMedia('(max-width:767px)');
+var root=document.getElementById('hn');if(!root)return;
+var vid=root.querySelector('.hn-vid'),v=vid.querySelector('video'),ls=[].slice.call(root.querySelectorAll('.hn-l'));
+/* AJUSTES: PW = tramo del scroll (0-1) donde pasan las palabras; ZE = donde termina de agrandarse el video;
+   W0 = ancho inicial del video (fraccion del ancho); T0 = alto donde arranca (fraccion de la pantalla); R0 = radio inicial en px;
+   FM = alto final: 1 = pantalla completa, 0 = full width con la proporcion del video (sin recorte, con barras negras) */
+var PW=.5,ZE=.85,W0=.82,T0=.52,FM=1,R0=10,raf=0,loaded=false,AR=16/9;
+var BASE=window.__A;
+var cn=navigator.connection||{},slow=cn.saveData||/(^|-)2g$/.test(cn.effectiveType||'');
+var SRC=BASE+(slow?'6ada561c4dc1d3300fc14d13_rowen-hero-720.mp4':'6ada58049de841ec7d204a7c_rowen-hero-1080.mp4');
+function cl(x){return x<0?0:x>1?1:x}
+function ez(t){return 1-Math.pow(1-t,3)}
+function mix(a,b,t){return a+(b-a)*t}
+v.addEventListener('loadedmetadata',function(){if(v.videoWidth&&v.videoHeight){AR=v.videoWidth/v.videoHeight;q()}});
+function load(){if(loaded||!mq.matches)return;loaded=true;v.src=SRC;v.muted=true;try{v.load();var p=v.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function upd(){raf=0;if(!mq.matches)return;load();
+var r=root.getBoundingClientRect(),vh=innerHeight,vw=innerWidth,total=Math.max(1,root.offsetHeight-vh),p=cl(-r.top/total);
+var w=PW/ls.length,span=w*.9;
+ls.forEach(function(l,i){var c=(i+.5)*w,d=Math.abs(p-c)/span,o=1-cl(d*1.15);if(i===0&&p<c)o=1;if(i===ls.length-1&&p>c)o=1;var s=p<c?1:-1;var k=1-o;l.style.opacity=o.toFixed(3);l.style.transform='translateY('+(s*-18*k).toFixed(1)+'px)';l.style.filter=k>.01?'blur('+(k*8).toFixed(1)+'px)':'none'});
+var z=ez(cl((p-PW)/(ZE-PW)));
+var w0=vw*W0,h0=w0/AR,l0=(vw-w0)/2,t0=vh*T0;
+var w1=vw,h1=mix(vw/AR,vh,FM),l1=0,t1=(vh-h1)/2;
+vid.style.left=mix(l0,l1,z).toFixed(1)+'px';vid.style.top=mix(t0,t1,z).toFixed(1)+'px';
+vid.style.width=mix(w0,w1,z).toFixed(1)+'px';vid.style.height=mix(h0,h1,z).toFixed(1)+'px';
+vid.style.borderRadius=(R0*(1-z)).toFixed(1)+'px'}
+function q(){if(!raf)raf=requestAnimationFrame(upd)}
+addEventListener('scroll',q,{passive:true});addEventListener('resize',q);
+mq.addEventListener&&mq.addEventListener('change',q);
+q();
+}catch(e){}})();
+</script></div></section>

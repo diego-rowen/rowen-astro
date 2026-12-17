@@ -1,0 +1,104 @@
+---
+import { asset } from "@/consts.ts";
+---
+
+<script is:inline>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+(function () {
+  var c = null;
+  try {
+    c = JSON.parse(localStorage.getItem('rowen_consent_v1'));
+    if (!c || c.v !== 1 || Date.now() - c.ts > 365 * 864e5) c = null;
+  } catch (e) { c = null; }
+  var g = function (b) { return b ? 'granted' : 'denied'; };
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  var eu = !tz || /^(Europe\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)$|Africa\/Ceuta$|Arctic\/Longyearbyen$)/.test(tz);
+  window.rowenEU = eu;
+  var d = eu ? 'denied' : 'granted';
+  gtag('consent', 'default', {
+    ad_storage: d, ad_user_data: d, ad_personalization: d,
+    analytics_storage: d, personalization_storage: d,
+    functionality_storage: 'granted', security_storage: 'granted'
+  });
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', personalization_storage: 'denied',
+    functionality_storage: 'granted', security_storage: 'granted',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+  });
+  gtag('set', 'ads_data_redaction', true);
+  /* Fuera de Europa y sin eleccion guardada, la medicion arranca activa: el panel "Configurar" del banner debe mostrar los interruptores encendidos. */
+  if (!c && !eu) {
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('#rwc [data-a="config"],a[href="#cookie-settings"],[data-cookie-settings]');
+      if (!t) return;
+      setTimeout(function () {
+        try {
+          var r = document.getElementById('rwc');
+          if (!r || r.__rwInit || localStorage.getItem('rowen_consent_v1')) return;
+          r.__rwInit = 1;
+          [].forEach.call(r.querySelectorAll('input[data-k]'), function (i) { i.checked = true; });
+        } catch (err) {}
+      }, 0);
+    }, true);
+  }
+  if (c) {
+    gtag('consent', 'update', {
+      ad_storage: g(c.m), ad_user_data: g(c.m), ad_personalization: g(c.m),
+      analytics_storage: g(c.a), personalization_storage: g(c.m)
+    });
+    dataLayer.push({ event: 'rowen_consent_update', rowen_consent: { analytics: !!c.a, marketing: !!c.m } });
+  }
+})();
+</script>
+<script is:inline>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('img[src]').forEach(img => {
+    if (!img.hasAttribute('loading')) {
+      var r = img.getBoundingClientRect();
+      var aboveFold = r.width > 0 && r.top < window.innerHeight * 1.1;
+      if (!aboveFold) { img.setAttribute('loading', 'lazy'); }
+    }
+    if (!img.hasAttribute('width') && !img.hasAttribute('height')) {
+      img.setAttribute('decoding', 'async');
+    }
+  });
+
+  const observer = new MutationObserver(mutations => {
+    mutations.forEach(mutation => {
+      mutation.addedNodes.forEach(node => {
+        if (node.nodeName === 'IMG' && !node.hasAttribute('loading')) {
+          node.setAttribute('loading', 'lazy');
+        }
+      });
+    });
+  });
+
+  observer.observe(document.body, { childList: true, subtree: true });
+});
+</script>
+<script is:inline>
+document.addEventListener('DOMContentLoaded', function() {
+  var redes = {'instagram.com':'Instagram de Rowen','linkedin.com':'LinkedIn de Rowen','behance.net':'Behance de Rowen','facebook.com':'Facebook de Rowen','x.com':'X de Rowen','twitter.com':'X de Rowen','youtube.com':'YouTube de Rowen','tiktok.com':'TikTok de Rowen'};
+  document.querySelectorAll('a[href]').forEach(function(a) {
+    if (a.getAttribute('aria-label') || a.getAttribute('aria-labelledby') || (a.textContent || '').trim()) return;
+    var img = a.querySelector('img[alt]:not([alt=""])');
+    if (img || a.getAttribute('title')) return;
+    var label = '';
+    try {
+      var u = new URL(a.href, location.href);
+      var host = u.hostname.replace(/^www\./, '');
+      if (redes[host]) { label = redes[host]; }
+      else if (u.protocol === 'mailto:') { label = 'Enviar email a ' + u.pathname; }
+      else if (u.protocol === 'tel:') { label = 'Llamar al ' + u.pathname; }
+      else if (host === location.hostname.replace(/^www\./, '')) {
+        var p = u.pathname.replace(/\/+$/, '').split('/').pop();
+        label = p ? p.replace(/-/g, ' ').replace(/^./, function(c){return c.toUpperCase();}) : 'Inicio';
+      } else { label = 'Enlace a ' + host; }
+    } catch (e) { return; }
+    if (label) a.setAttribute('aria-label', label);
+  });
+});
+</script>
