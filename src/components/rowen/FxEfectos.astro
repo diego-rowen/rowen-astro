@@ -102,7 +102,7 @@ a.button.is-secondary.button-base:active{scale:.98}
 </style></div><div class="embed"><!-- FX · Contadores de las cifras (+13, +250, +20) en la home: no suben desde abajo, solo aparecen con un fundido y cuentan hasta el valor al entrar en pantalla. La cifra arranca en 0 desde el inicio (invisible por el fundido de Webflow) para que no haya salto, y la cuenta es mas lenta y suave. No corre para bots/Lighthouse (siguen viendo la cifra final). Para quitarlo: borrar este bloque. -->
 <style is:inline>
 /* anula el deslizamiento desde abajo de Webflow en estas cifras; el fundido se mantiene */
-h3.heading-style-big[data-w-id]{transform:none!important;font-variant-numeric:tabular-nums}
+.stats_number{transform:none!important;font-variant-numeric:tabular-nums}
 </style>
 <script is:inline>
 (function(){
@@ -110,7 +110,7 @@ try{
 if(/bot|crawl|spider|lighthouse|googlebot|headless/i.test(navigator.userAgent))return;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
 function start(){
-[].forEach.call(document.querySelectorAll('h3.heading-style-big[data-w-id]'),function(el){
+[].forEach.call(document.querySelectorAll('.stats_number'),function(el){
 var m=el.textContent.match(/^(\s*\+?)(\d+)(\s*)$/);
 if(!m)return;
 var pre=m[1],n=+m[2],suf=m[3];
