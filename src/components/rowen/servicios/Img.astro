@@ -1,0 +1,8 @@
+---
+// Imagen de datos (src/data/*.json): webp propio con 2 tamaños y dimensiones intrínsecas.
+import { withBase } from "@/consts.ts";
+interface Props { img: { name: string; w: number; h: number; alt: string }; widths: number[]; sizes?: string; class?: string; eager?: boolean; alt?: string }
+const { img, widths, sizes = "100vw", class: c, eager = false, alt } = Astro.props;
+const set = widths.map((w) => `${withBase(`/media/${img.name}-${w}.webp`)} ${Math.min(w, img.w)}w`).join(", ");
+---
+<img class={c} src={withBase(`/media/${img.name}-${widths[widths.length - 1]}.webp`)} srcset={set} sizes={sizes} width={img.w} height={img.h} alt={alt ?? img.alt} loading={eager ? "eager" : "lazy"} decoding="async" />

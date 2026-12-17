@@ -1,0 +1,30 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+import HeroWebsites from "@/components/rowen/servicios/HeroWebsites.astro";
+import Intro from "@/components/rowen/servicios/Intro.astro";
+import Beneficios from "@/components/rowen/servicios/Beneficios.astro";
+import TituloSeccion from "@/components/rowen/servicios/TituloSeccion.astro";
+import PasosApilados from "@/components/rowen/servicios/PasosApilados.astro";
+import Bandas from "@/components/rowen/servicios/Bandas.astro";
+import TestimoniosGrid from "@/components/rowen/servicios/TestimoniosGrid.astro";
+import Faq from "@/components/rowen/servicios/Faq.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+import d from "@/data/websites.json";
+---
+
+<Layout
+  bodyClass=""
+  title="Diseño y desarrollo web a medida | Rowen"
+  description="Diseñamos y desarrollamos sitios web, landing pages y e-commerce funcionales e innovadores, alineados con tu marca y tus objetivos de negocio."
+  breadcrumbs={[{ name: "Websites", path: "/websites" }]}
+>
+  <HeroWebsites title={d.hero.title} text={d.hero.text} />
+  <Intro title={d.intro.title} text={d.intro.text} />
+  <Beneficios items={d.beneficios} />
+  <TituloSeccion title={d.metodo.title} text={d.metodo.text} />
+  <PasosApilados items={d.pasos} />
+  <Bandas title={d.servicios.title} items={d.servicios.items} cta={d.servicios.cta} />
+  <TestimoniosGrid items={d.testimonios} />
+  <Faq items={d.faq} />
+  <CtaFinal level="h2" title={d.cta.title.split("\n")} text={d.cta.text} />
+</Layout>

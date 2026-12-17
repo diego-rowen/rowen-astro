@@ -1,0 +1,17 @@
+---
+interface Props { title: string; text: string[] }
+const { title, text } = Astro.props;
+---
+<section class="srv-intro_wrap bg-black text-white"><div class="site-padding"><div class="container-wide"><div class="section-pad-l">
+  <div class="srv-intro_grid">
+    <h2 class="srv-intro_title" data-reveal>{title}</h2>
+    <div class="srv-intro_text" data-reveal>{text.map((t) => <p>{t}</p>)}</div>
+  </div>
+</div></div></div></section>
+<style is:global>
+.srv-intro_grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem 6rem;align-items:start}
+.srv-intro_title{margin:0;font-family:Suisseintl,sans-serif;font-size:2.5rem;font-weight:600;line-height:1.15;letter-spacing:-.05rem}
+.srv-intro_text p{margin:0 0 1.5rem;font-size:1.125rem;line-height:1.5;color:var(--gray-4)}
+@media (max-width:991px){.srv-intro_grid{gap:2rem 3rem}.srv-intro_title{font-size:2rem}}
+@media (max-width:767px){.srv-intro_grid{grid-template-columns:1fr}.srv-intro_title{font-size:1.75rem}.srv-intro_text p{font-size:1rem}}
+</style>

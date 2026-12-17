@@ -1,0 +1,30 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+import Portada from "@/components/rowen/Portada.astro";
+import Intro from "@/components/rowen/servicios/Intro.astro";
+import Beneficios from "@/components/rowen/servicios/Beneficios.astro";
+import TituloSeccion from "@/components/rowen/servicios/TituloSeccion.astro";
+import PasosApilados from "@/components/rowen/servicios/PasosApilados.astro";
+import Bandas from "@/components/rowen/servicios/Bandas.astro";
+import TestimoniosGrid from "@/components/rowen/servicios/TestimoniosGrid.astro";
+import Faq from "@/components/rowen/servicios/Faq.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+import d from "@/data/branding.json";
+---
+
+<Layout
+  bodyClass=""
+  title="Servicio de branding e identidad de marca | Rowen"
+  description="Estrategia, naming, identidad visual y aplicaciones de marca. Creamos marcas impactantes que conectan con tu audiencia y te diferencian de la competencia."
+  breadcrumbs={[{ name: "Branding", path: "/branding" }]}
+>
+  <Portada title={d.hero.title} text={d.hero.text} />
+  <Intro title={d.intro.title} text={d.intro.text} />
+  <Beneficios items={d.beneficios} />
+  <TituloSeccion title={d.metodo.title} text={d.metodo.text} />
+  <PasosApilados items={d.pasos} />
+  <Bandas title={d.servicios.title} items={d.servicios.items} cta={d.servicios.cta} />
+  <TestimoniosGrid items={d.testimonios} />
+  <Faq items={d.faq} />
+  <CtaFinal level="h2" title={d.cta.title.split("\n")} text={d.cta.text} />
+</Layout>

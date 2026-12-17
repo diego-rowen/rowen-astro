@@ -1,0 +1,312 @@
+{
+ "intro": {
+  "title": "Llevamos tu negocio al mundo digital a través de sitios web funcionales e innovadores.",
+  "text": [
+   "En la era digital, tu sitio web es la primera impresión que los clientes tienen de ti negocio, por eso desde Rowen® trabajamos no solo en crear diseños atractivos, sino también funcionales, garantizando la usabilidad y la capacidad de convertir visitantes en clientes. Descubre cómo nuestro servicio de Websites puede llevar tu presencia en linea al siguiente nivel."
+  ]
+ },
+ "beneficios": [
+  {
+   "icon": {
+    "name": "web-ico-award-1",
+    "w": 120,
+    "h": 120,
+    "alt": "Icono de mano que representa la atracción continua"
+   },
+   "title": "Atracción Continua",
+   "text": "Tu sitio web es tu ventana al mundo. Creamos sitios web que no solo atraen, sino que mantienen la atención de tus visitantes. Con un diseño atractivo y funcionalidades optimizadas, garantizamos una experiencia de usuario que convierte visitantes en clientes leales."
+  },
+  {
+   "icon": {
+    "name": "web-ico-award-4",
+    "w": 120,
+    "h": 119,
+    "alt": "Icono de usuarios que representa la experiencia personalizada"
+   },
+   "title": "Experiencia Personalizada",
+   "text": "Cada negocio es único, y tu sitio web debe reflejar esa singularidad. Nuestro servicio de Websites personalizados se adapta a tus necesidades específicas, desde la estructura hasta las funciones, brindándote una presencia en línea que realmente destaque."
+  },
+  {
+   "icon": {
+    "name": "web-ico-award-7",
+    "w": 120,
+    "h": 120,
+    "alt": "Icono de gráfico en ascenso que representa el rendimiento"
+   },
+   "title": "Rendimiento Optimizado",
+   "text": "No solo creamos sitios web, creamos herramientas de rendimiento. Optimizamos la velocidad, la navegación y la capacidad de respuesta para garantizar que tu sitio funcione de manera eficiente en todos los dispositivos, brindando una experiencia perfecta a tus visitantes."
+  }
+ ],
+ "metodo": {
+  "title": "Metodología distintiva con resultados sorprendentes",
+  "text": "Desde la concepción hasta la implementación, nuestra metodología garantiza resultados excepcionales en cada proyecto de Website. Analizamos a fondo, entendemos tus necesidades, diseñamos con precisión e implementamos con perfección."
+ },
+ "pasos": [
+  {
+   "title": "Analizamos",
+   "text": "Realizamos un análisis exhaustivo de tus objetivos, competencia y audiencia para determinar la mejor estrategia de tu sitio web.",
+   "chips": [],
+   "img": {
+    "name": "web-paso-analizamos",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Análisis Web"
+   }
+  },
+  {
+   "title": "Entendemos",
+   "text": "Profundizamos en la esencia de tu negocio para asegurarnos de que tu sitio web refleje autenticidad y resuene con tu audiencia. Creamos una estructura de navegación intuitiva y adaptada al contenido.",
+   "chips": [],
+   "img": {
+    "name": "web-paso-entendemos",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Comprensión de necesidades web"
+   }
+  },
+  {
+   "title": "Diseñamos",
+   "text": "Creamos un diseño personalizado que no solo es atractivo visualmente, sino que también optimiza la experiencia del usuario. Diseñamos los elementos y componentes UX/UI adaptados a tu sistema de identidad visual.",
+   "chips": [],
+   "img": {
+    "name": "web-paso-disen-amos",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Diseño Web"
+   }
+  },
+  {
+   "title": "Implementamos",
+   "text": "Ponemos en marcha tu sitio web con precisión y eficiencia, asegurando su funcionalidad y rendimiento óptimo. Utilizamos las tecnologías más avanzadas del mercado para garantizar sitios seguros, veloces y funcionales.",
+   "chips": [],
+   "img": {
+    "name": "web-paso-implementamos",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Desarrollo Web"
+   }
+  }
+ ],
+ "servicios": {
+  "title": "Digital Services",
+  "items": [
+   {
+    "title": "Landing page",
+    "lead": "Diseñamos una sola página enfocada en convertir visitantes en clientes.",
+    "text": "Ideal para campañas específicas o lanzamientos, creamos páginas orientadas a resultados. Optimizadas para captar leads, generar registros o realizar ventas, con diseño impactante y estructura clara que guía al usuario a la acción.",
+    "img": {
+     "name": "web-serv-car-1-1",
+     "w": 662,
+     "h": 1125,
+     "alt": "Celular mostrando una landing page"
+    }
+   },
+   {
+    "title": "Website",
+    "lead": "Creamos tu plataforma en línea con múltiples secciones y funcionalidades.",
+    "text": "Diseñamos y desarrollamos sitios web personalizados que reflejan tu marca y ofrecen una navegación fluida, clara y atractiva. Ya sea institucional, informativa o interactiva, tu web será una herramienta potente para comunicar y conectar.",
+    "img": {
+     "name": "web-serv-card-2-1",
+     "w": 662,
+     "h": 1125,
+     "alt": "Tablet mostrando un sitio web"
+    }
+   },
+   {
+    "title": "UX/UI Design",
+    "lead": "Diseñamos experiencias digitales atractivas y fáciles de usar.",
+    "text": "Pensamos cada interfaz desde la experiencia del usuario, priorizando la usabilidad, accesibilidad y diseño. Creamos productos digitales que no solo se ven bien, sino que funcionan de forma intuitiva y efectiva.",
+    "img": {
+     "name": "web-serv-card-4-1",
+     "w": 661,
+     "h": 1125,
+     "alt": "Celular mostrando una interfaz de aplicación"
+    }
+   },
+   {
+    "title": "E-commerce",
+    "lead": "Construimos tu tienda online para impulsar tus ventas.",
+    "text": "Diseñamos y desarrollamos tiendas virtuales con foco en la experiencia del usuario y la eficiencia operativa. Desde catálogos hasta pasarelas de pago, integramos todo lo necesario para que vendas de forma profesional y escalable.",
+    "img": {
+     "name": "web-serv-card-3-1",
+     "w": 661,
+     "h": 1125,
+     "alt": "Tienda online en un monitor de escritorio"
+    }
+   }
+  ],
+  "cta": {
+   "text": "Ver proyectos de web",
+   "href": "/proyectos?categoria=web"
+  }
+ },
+ "faq": [
+  {
+   "q": "¿Cuánto tiempo lleva desarrollar un sitio web?",
+   "a": "El tiempo de desarrollo varía según la complejidad del proyecto, pero nuestro enfoque ágil nos permite trabajar de manera eficiente. Generalmente, un proyecto de sitio web suele tomar entre 6 y 12 semanas, asegurando un proceso detallado pero efectivo."
+  },
+  {
+   "q": "¿Es posible integrar funciones específicas en mi sitio web?",
+   "a": "¡Absolutamente! Personalizamos cada sitio web para satisfacer tus necesidades específicas. Si hay funciones específicas que deseas integrar, trabajaremos para hacerlo posible."
+  },
+  {
+   "q": "¿Puedo mantener mi sitio web después de la implementación?",
+   "a": "Por supuesto. Proporcionamos entrenamiento y documentación para que puedas administrar, gestionar y actualizar tu sitio web de manera independiente si lo prefieres."
+  },
+  {
+   "q": "¿Cómo garantizan la seguridad de mi sitio web?",
+   "a": "Implementamos medidas de seguridad avanzadas y seguimos las mejores prácticas de la industria para garantizar la protección de tu sitio web contra posibles amenazas."
+  },
+  {
+   "q": "¿Qué pasa si quiero realizar cambios en mi sitio web después de la implementación?",
+   "a": "Estamos aquí para ayudarte. Ofrecemos servicios de actualización y modificaciones según tus necesidades incluso después de la implementación."
+  }
+ ],
+ "cta": {
+  "title": "Es momento de evolucionar tu negocio",
+  "text": "Ponte en contacto si quieres crear, potenciar o evolucionar tu marca"
+ },
+ "testimonios": [
+  {
+   "quote": "“El profesionalismo con el que trabajan es algo muy propio de sus flujos de trabajo. Los productos finales que entregan son muy bien pensados y justificados, por lo que sus respuestas de diseño son siempre una síntesis que responde con mucha precisión a las necesidades planteadas.”",
+   "name": "Pablo Lobato",
+   "role": "Socio Gerente en Grupo LBT",
+   "img": {
+    "name": "testi-rectangle-1-p-500",
+    "w": 128,
+    "h": 118,
+    "alt": "Proyecto de Grupo LBT"
+   }
+  },
+  {
+   "quote": "“El resultado cumplió exactamente con todo lo solicitado, y nos sorprendió porque profundizaron mucho más allá de lo que hubiéramos pretendido o imaginado. Se preocuparon por entender exactamente lo que hace nuestra empresa y crearon una identidad acorde.”",
+   "name": "Damian Vitale",
+   "role": "CEO en Brokian",
+   "img": {
+    "name": "testi-brokian-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Brokian"
+   }
+  },
+  {
+   "quote": "“Nunca tuve ningún inconveniente con el equipo, dado que todos los escollos que normalmente se presentan en un proyecto, fueron resueltos con mucha buena voluntad, compromiso y excelente clima humano. Hoy por hoy, superan con creces las expectativas de cualquier cliente.”",
+   "name": "Priscila Joana Giacobbe",
+   "role": "Directora en Priscila Giacobbe Consulting",
+   "img": {
+    "name": "testi-captura-de-pantalla-2023-11-15-a-las-16-11-1-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Priscila Giacobbe Consulting"
+   }
+  },
+  {
+   "quote": "“El servicio nos parece de gran nivel, el equipo siempre estuvo a la altura de cada proyecto demostrando interés y creatividad a la hora de presentar propuestas, además una gran gestión para concretarlas.”",
+   "name": "Juan Verdicchio",
+   "role": "Gerente General en Verdicchio&Ghietto",
+   "img": {
+    "name": "testi-vg-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Verdicchio&Ghietto"
+   }
+  },
+  {
+   "quote": "“Valoramos la comunicación durante el proceso y el gran entendimiento de las pautas que consideramos eran referenciales de nuestros objetivos y que se han visto reflejadas en los resultados.”",
+   "name": "Jose Pablo Camara",
+   "role": "Presidente en Arcam y en Cima",
+   "img": {
+    "name": "testi-arcam-p-500",
+    "w": 128,
+    "h": 129,
+    "alt": "Proyecto de Arcam"
+   }
+  },
+  {
+   "quote": "“La excelente predisposición a escuchar nuestros pedidos y necesidades. Realmente creo que han brindado un excelente servicio, atendiendo cada detalle.”",
+   "name": "Cesar Fernandez Civico",
+   "role": "Integrante del Directorio en COCIR",
+   "img": {
+    "name": "testi-captura-de-pantalla-2023-11-15-a-las-16-12-1-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de COCIR"
+   }
+  },
+  {
+   "quote": "“La experiencia con Rowen fue altamente positiva, un equipo muy profesional, proactivo y responsable que cumplió ampliamente nuestra expectativa.”",
+   "name": "Arq. Ignacio Arrillaga",
+   "role": "Estudio Arrillaga/Parola",
+   "img": {
+    "name": "testi-frame-43959-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Estudio Arrillaga/Parola"
+   }
+  },
+  {
+   "quote": "“Destacamos la interpretación instantánea de lo que necesitábamos, y la gran calidad del trabajo en general.”",
+   "name": "Julian Serrao",
+   "role": "Co-founder en Vertice",
+   "img": {
+    "name": "testi-frame-43956-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Vertice"
+   }
+  },
+  {
+   "quote": "“Me impresionó cómo fueron capaces de plasmar mis pensamientos y deseos el día de la presentación del proyecto.”",
+   "name": "Graciela Garcia",
+   "role": "Responsable en Cryofit",
+   "img": {
+    "name": "testi-frame-43975-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Cryofit"
+   }
+  }
+ ],
+ "hero": {
+  "title": "Magical Websites",
+  "text": "Más que sitios, experiencias digitales innovadoras.",
+  "imgs": [
+   {
+    "name": "web-hero-anesfe",
+    "w": 494,
+    "h": 278,
+    "alt": "Sitio web con portada de una profesional de la salud"
+   },
+   {
+    "name": "web-hero-4",
+    "w": 513,
+    "h": 274,
+    "alt": "Sitio web editorial con el mensaje Shaping how we think and live"
+   },
+   {
+    "name": "web-hero-6",
+    "w": 656,
+    "h": 391,
+    "alt": "Sitio web de residencias privadas junto al mar"
+   },
+   {
+    "name": "web-hero-5",
+    "w": 491,
+    "h": 276,
+    "alt": "Sitio web con el mensaje Precision saves time, money and lives"
+   },
+   {
+    "name": "web-hero-live-inside",
+    "w": 572,
+    "h": 327,
+    "alt": "Sitio web Live inside a dream con interior de lujo"
+   },
+   {
+    "name": "web-hero-universo",
+    "w": 657,
+    "h": 370,
+    "alt": "Sitio web de Universo con la frase Tu espacio sin límites"
+   }
+  ]
+ }
+}

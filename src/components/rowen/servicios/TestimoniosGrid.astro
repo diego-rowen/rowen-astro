@@ -1,0 +1,42 @@
+---
+import Img from "./Img.astro";
+interface Item { quote: string; name: string; role: string; img: any }
+interface Props { items: Item[] }
+const { items } = Astro.props;
+---
+<section class="tgrid_wrap" id="testimonios" aria-label="Testimonios de clientes"><div class="tgrid_in"><div class="tgrid_list">
+  {items.map((t, i) => (
+    <figure class="tgrid_card" style={`--i:${i}`}>
+      <blockquote class="tgrid_quote"><p>{t.quote}</p></blockquote>
+      <figcaption class="tgrid_author">
+        <span class="tgrid_avatar">{t.img && <Img img={t.img} widths={[128]} sizes="64px" alt="" />}</span>
+        <span><b>{t.name}</b><i>{t.role}</i></span>
+      </figcaption>
+    </figure>
+  ))}
+</div></div></section>
+<style is:global>
+.tgrid_wrap{background:#eee;color:#000;padding:6rem 0}
+.tgrid_in{max-width:80rem;margin:0 auto;padding:0 2rem}
+.tgrid_list{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:1rem}
+.tgrid_card{display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem;margin:0;padding:1.75rem;background:#fff;border:1px solid #0000000f;border-radius:1.25rem;transition:border-color .3s}
+.tgrid_card:hover{border-color:#00000038}
+.tgrid_quote{margin:0;padding:0;border:0}
+.tgrid_quote p{margin:0;font-size:1.0625rem;line-height:1.45;font-weight:500;letter-spacing:-.01em}
+.tgrid_author{display:flex;align-items:center;gap:1rem}
+.tgrid_avatar{display:block;flex:none;width:4rem;height:4rem;border-radius:50%;overflow:hidden;background:#f3f3f3;border:1px solid #00000014}
+.tgrid_avatar img{display:block;width:100%;height:100%;object-fit:cover}
+.tgrid_author b{display:block;font-size:.9375rem;line-height:1.25;font-weight:600}
+.tgrid_author i{display:block;margin-top:.15rem;font-size:.8125rem;line-height:1.3;font-style:normal;color:#00000094}
+@media (scripting:enabled){.tgrid_card{opacity:0;translate:0 28px;filter:blur(6px)}.tgrid_wrap.is-on .tgrid_card{opacity:1;translate:0 0;filter:none;transition:opacity 1s ease calc(var(--i,0)*.07s),translate 1.2s cubic-bezier(.16,1,.3,1) calc(var(--i,0)*.07s),filter 1s ease calc(var(--i,0)*.07s),border-color .3s}}
+@media (max-width:991px){.tgrid_wrap{padding:4.5rem 0}.tgrid_in{padding:0 1.25rem}.tgrid_list{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto}.tgrid_card:last-child{grid-column:1/-1}}
+@media (max-width:767px){.tgrid_wrap{padding:3.5rem 0}.tgrid_in{padding:0}.tgrid_list{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1.25rem 1rem;scroll-padding:0 1.25rem;scrollbar-width:none}.tgrid_list::-webkit-scrollbar{display:none}.tgrid_card{flex:none;width:min(84vw,22rem);scroll-snap-align:start;padding:1.5rem}.tgrid_avatar{width:3.5rem;height:3.5rem}}
+@media (prefers-reduced-motion:reduce){.tgrid_card{opacity:1!important;translate:none!important;filter:none!important}}
+</style>
+<script>
+const s = document.querySelector(".tgrid_wrap");
+if (s) {
+  if (!("IntersectionObserver" in window)) s.classList.add("is-on");
+  else { const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) { s.classList.add("is-on"); io.disconnect(); } }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }); io.observe(s); }
+}
+</script>

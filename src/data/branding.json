@@ -1,0 +1,329 @@
+{
+ "intro": {
+  "title": "Destaca en el mercado y conecta con tu audiencia de forma única.",
+  "text": [
+   "En el mundo competitivo de hoy, tu marca es tu activo más valioso. En Rowen®, trabajamos contigo para definir y destacar tu marca, ayudando a diferenciarla, creando una conexión autentica con tu audiencia. Desde la estrategia hasta la ejecución, nuestro enfoque personalizado de branding te ayudará a potenciar tu negocio y llevarlo al siguiente nivel."
+  ]
+ },
+ "beneficios": [
+  {
+   "icon": {
+    "name": "br-ico-award-3",
+    "w": 120,
+    "h": 119,
+    "alt": "Icono de estrella que representa una imagen confiable"
+   },
+   "title": "Diferenciación y Atracción",
+   "text": "Una identidad de marca sólida y distintiva te ayudará a destacarte en tu mercado. Al ser reconocible y único, tu negocio atraerá la atención de clientes potenciales y se diferenciará de la competencia."
+  },
+  {
+   "icon": {
+    "name": "br-ico-award-6",
+    "w": 120,
+    "h": 120,
+    "alt": "Icono de bandera que representa la diferenciación"
+   },
+   "title": "Imagen confiable y profesional",
+   "text": "La consistencia en el diseño y los mensajes de tu marca generan confianza. Una identidad coherente en todos los puntos de contacto, desde el logotipo hasta el sitio web y las redes sociales, construye una imagen confiable y profesional en la mente de tus clientes."
+  },
+  {
+   "icon": {
+    "name": "br-ico-award",
+    "w": 120,
+    "h": 120,
+    "alt": "Icono de corazón que representa la conexión emocional"
+   },
+   "title": "Conexión Emocional y Lealtad",
+   "text": "Una identidad de marca bien construida crea una conexión emocional con tu audiencia. Al contar una historia convincente y transmitir valores auténticos, logras establecer una relación más profunda con tus clientes, fomentando la lealtad a largo plazo."
+  }
+ ],
+ "metodo": {
+  "title": "Branding en su máxima expresión",
+  "text": "Desde la Estrategia hasta la Implementación, descubre nuestras acciones de branding."
+ },
+ "pasos": [
+  {
+   "title": "Estrategia",
+   "text": "Te ayudamos a contar lo que hace especial y único a tu negocio de manera efectiva. Creamos estrategias de marca sólidas que te permitirán conectar con tu audiencia de manera significativa, comunicando tu valor diferencial y tu propósito de una manera coherente y atractiva.",
+   "chips": [
+    "Auditoría de Marca",
+    "Posicionamiento",
+    "Arquitectura de Marca",
+    "Propósito de Marca"
+   ],
+   "img": {
+    "name": "br-paso-estrategia",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Estrategia de Marca"
+   }
+  },
+  {
+   "title": "Identidad",
+   "text": "Un logotipo impactante es solo el comienzo. Creamos nombres y logotipos auténticos y memorables. Además, desarrollamos sistemas de identidad visual, determinamos paletas de colores, tipografías y elementos gráficos, para garantizar que tu marca destaque en todos los aspectos.",
+   "chips": [
+    "Naming",
+    "Identidad Visual",
+    "Recursos Gráficos",
+    "Tono de Voz",
+    "Estilo Fotográfico"
+   ],
+   "img": {
+    "name": "br-paso-identidad",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Identidad de Marca"
+   }
+  },
+  {
+   "title": "Implementación",
+   "text": "Llevamos tu marca al mundo real. Implementamos tu identidad de marca en todos los aspectos de tu negocio, físicos y digitales, desde packaging, piezas editoriales, presentaciones, presencia en redes sociales, aplicaciones corporativas hasta tu sitio web, generando un ecosistema reconocible y atractivo.",
+   "chips": [
+    "Packaging",
+    "Editorial",
+    "Gráfica",
+    "Redes Sociales",
+    "Websites"
+   ],
+   "img": {
+    "name": "br-paso-implementacion",
+    "w": 1232,
+    "h": 1280,
+    "alt": "Implementación de Marca"
+   }
+  }
+ ],
+ "servicios": {
+  "title": "Branding Services",
+  "items": [
+   {
+    "title": "Naming",
+    "lead": "Le damos un nombre memorable a tu empresa o producto.",
+    "text": "Creamos nombres únicos, relevantes y estratégicos que conectan con tu audiencia, refuerzan la personalidad de tu marca y te diferencian en el mercado. Ya sea para una nueva empresa, producto o servicio, desarrollamos propuestas con fundamentos lingüísticos, culturales y creativos.",
+    "img": {
+     "name": "br-serv-tappea",
+     "w": 648,
+     "h": 1125,
+     "alt": "Servicio naming"
+    }
+   },
+   {
+    "title": "Identidad de Marca",
+    "lead": "Creamos la imagen visual que representa la esencia de tu negocio.",
+    "text": "Diseñamos sistemas visuales coherentes y funcionales que reflejan la personalidad, valores y propósito de tu marca. Desde el logotipo hasta la paleta cromática y estilo gráfico, te entregamos una identidad sólida y versátil que conecta emocionalmente con tu audiencia.",
+    "img": {
+     "name": "br-serv-card-2",
+     "w": 432,
+     "h": 750,
+     "alt": "Servicio identidad de marca"
+    }
+   },
+   {
+    "title": "Rediseño de Identidad de Marca",
+    "lead": "Renovamos tu marca para que evolucione y se adapte a nuevos desafíos.",
+    "text": "Replanteamos tu identidad actual para alinearla con tus objetivos presentes. Manteniendo aquello que funciona y reformulando lo que necesita mejorar, impulsamos tu marca hacia una versión más moderna, competitiva y coherente con su contexto.",
+    "img": {
+     "name": "br-serv-card-3",
+     "w": 432,
+     "h": 750,
+     "alt": "Servicio rediseño identidad de marca"
+    }
+   },
+   {
+    "title": "Restyling de Identidad de Marca",
+    "lead": "Actualizamos la apariencia de tu marca sin perder su esencia.",
+    "text": "Hacemos ajustes estéticos y estratégicos para revitalizar tu marca, respetando su trayectoria y reconocimiento. Este servicio es ideal si buscás modernizar tu imagen sin hacer un cambio total.",
+    "img": {
+     "name": "br-serv-card-4",
+     "w": 432,
+     "h": 750,
+     "alt": "Servicio restyling de identidad de marca"
+    }
+   },
+   {
+    "title": "Aplicaciones de Marca",
+    "lead": "Diseñamos piezas físicas que llevan tu marca al mundo real.",
+    "text": "Creamos soluciones gráficas que extienden la identidad visual de tu marca a diferentes soportes físicos y contextos. Desde packaging, brochures, cartelería, gráfica vehicular o rotulación, hasta intervenciones espaciales, cada pieza está pensada para comunicar de forma coherente, impactar visualmente y reforzar la experiencia de marca en el entorno físico.",
+    "img": {
+     "name": "br-serv-card-5",
+     "w": 478,
+     "h": 750,
+     "alt": "Servicio de aplicaciones de marca"
+    }
+   }
+  ],
+  "cta": {
+   "text": "Ver proyectos de branding",
+   "href": "/proyectos?categoria=identidad"
+  }
+ },
+ "faq": [
+  {
+   "q": "¿Qué diferencia hay entre branding y diseño de logotipo?",
+   "a": "El diseño de logotipo es solo una parte del branding. Mientras que el logotipo es un elemento visual clave, el branding abarca toda la identidad de tu marca, incluyendo la narrativa, la estrategia y la consistencia en todos los aspectos de tu negocio."
+  },
+  {
+   "q": "¿Cuánto tiempo lleva desarrollar una identidad de marca completa?",
+   "a": "El tiempo de desarrollo puede variar según la complejidad del proyecto. Sin embargo, nuestro enfoque ágil nos permite trabajar de manera eficiente. Normalmente, un proyecto de branding puede tomar entre 4 y 8 semanas, asegurando un proceso detallado pero efectivo."
+  },
+  {
+   "q": "¿Cómo determinan la estrategia de marca para mi negocio?",
+   "a": "Comenzamos con una investigación profunda sobre tu empresa, competencia y audiencia. Luego, trabajamos estrechamente contigo para comprender tus valores y metas. La estrategia se desarrolla en función de estos elementos, asegurando una identidad de marca auténtica y alineada con tu visión."
+  },
+  {
+   "q": "¿Qué sucede después de la implementación de la identidad de marca?",
+   "a": "La implementación es solo el comienzo. Continuamos colaborando contigo para asegurar la coherencia en todos los puntos de contacto. Además, ofrecemos servicios adicionales, como la creación de materiales de marketing y el desarrollo de contenido, para maximizar el impacto de tu nueva identidad de marca."
+  },
+  {
+   "q": "¿Es necesario cambiar el logotipo de mi empresa?",
+   "a": "La decisión de conservar o cambiar un logotipo existente depende de varios factores. En Rowen®, valoramos la identidad actual de tu marca. Si tu logotipo refleja de manera efectiva tus valores y resuena con tu audiencia, podemos trabajar para mejorar y actualizar elementos sin necesidad de un cambio completo. Sin embargo, si tu marca requiere una evolución para mantenerse relevante o alcanzar nuevos objetivos, exploraremos juntos las posibilidades de cambio o actualización. Nuestra prioridad es asegurar que tu identidad de marca sea una representación auténtica y efectiva de tu negocio."
+  }
+ ],
+ "cta": {
+  "title": "Construyamos hoy,\ntu marca del mañana",
+  "text": "Ponte en contacto si quieres crear, potenciar o evolucionar tu marca"
+ },
+ "testimonios": [
+  {
+   "quote": "“El profesionalismo con el que trabajan es algo muy propio de sus flujos de trabajo. Los productos finales que entregan son muy bien pensados y justificados, por lo que sus respuestas de diseño son siempre una síntesis que responde con mucha precisión a las necesidades planteadas.”",
+   "name": "Pablo Lobato",
+   "role": "Socio Gerente en Grupo LBT",
+   "img": {
+    "name": "testi-rectangle-1-p-500",
+    "w": 128,
+    "h": 118,
+    "alt": "Proyecto de Grupo LBT"
+   }
+  },
+  {
+   "quote": "“El resultado cumplió exactamente con todo lo solicitado, y nos sorprendió porque profundizaron mucho más allá de lo que hubiéramos pretendido o imaginado. Se preocuparon por entender exactamente lo que hace nuestra empresa y crearon una identidad acorde.”",
+   "name": "Damian Vitale",
+   "role": "CEO en Brokian",
+   "img": {
+    "name": "testi-brokian-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Brokian"
+   }
+  },
+  {
+   "quote": "“Nunca tuve ningún inconveniente con el equipo, dado que todos los escollos que normalmente se presentan en un proyecto, fueron resueltos con mucha buena voluntad, compromiso y excelente clima humano. Hoy por hoy, superan con creces las expectativas de cualquier cliente.”",
+   "name": "Priscila Joana Giacobbe",
+   "role": "Directora en Priscila Giacobbe Consulting",
+   "img": {
+    "name": "testi-captura-de-pantalla-2023-11-15-a-las-16-11-1-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Priscila Giacobbe Consulting"
+   }
+  },
+  {
+   "quote": "“El servicio nos parece de gran nivel, el equipo siempre estuvo a la altura de cada proyecto demostrando interés y creatividad a la hora de presentar propuestas, además una gran gestión para concretarlas.”",
+   "name": "Juan Verdicchio",
+   "role": "Gerente General en Verdicchio&Ghietto",
+   "img": {
+    "name": "testi-vg-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Verdicchio&Ghietto"
+   }
+  },
+  {
+   "quote": "“Valoramos la comunicación durante el proceso y el gran entendimiento de las pautas que consideramos eran referenciales de nuestros objetivos y que se han visto reflejadas en los resultados.”",
+   "name": "Jose Pablo Camara",
+   "role": "Presidente en Arcam y en Cima",
+   "img": {
+    "name": "testi-arcam-p-500",
+    "w": 128,
+    "h": 129,
+    "alt": "Proyecto de Arcam"
+   }
+  },
+  {
+   "quote": "“La excelente predisposición a escuchar nuestros pedidos y necesidades. Realmente creo que han brindado un excelente servicio, atendiendo cada detalle.”",
+   "name": "Cesar Fernandez Civico",
+   "role": "Integrante del Directorio en COCIR",
+   "img": {
+    "name": "testi-captura-de-pantalla-2023-11-15-a-las-16-12-1-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de COCIR"
+   }
+  },
+  {
+   "quote": "“La experiencia con Rowen fue altamente positiva, un equipo muy profesional, proactivo y responsable que cumplió ampliamente nuestra expectativa.”",
+   "name": "Arq. Ignacio Arrillaga",
+   "role": "Estudio Arrillaga/Parola",
+   "img": {
+    "name": "testi-frame-43959-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Estudio Arrillaga/Parola"
+   }
+  },
+  {
+   "quote": "“Destacamos la interpretación instantánea de lo que necesitábamos, y la gran calidad del trabajo en general.”",
+   "name": "Julian Serrao",
+   "role": "Co-founder en Vertice",
+   "img": {
+    "name": "testi-frame-43956-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Vertice"
+   }
+  },
+  {
+   "quote": "“Me impresionó cómo fueron capaces de plasmar mis pensamientos y deseos el día de la presentación del proyecto.”",
+   "name": "Graciela Garcia",
+   "role": "Responsable en Cryofit",
+   "img": {
+    "name": "testi-frame-43975-p-500",
+    "w": 128,
+    "h": 128,
+    "alt": "Proyecto de Cryofit"
+   }
+  }
+ ],
+ "hero": {
+  "title": "Powerful Brands",
+  "text": "Transformamos negocios a través de marcas impactantes.",
+  "imgs": [
+   {
+    "name": "br-hero-rectangle-122",
+    "w": 1600,
+    "h": 1609,
+    "alt": "Contenedor amarillo con el logotipo de Arcam"
+   },
+   {
+    "name": "br-hero-frame-44087",
+    "w": 808,
+    "h": 769,
+    "alt": "Catálogo editorial impreso con tapas en tonos cálidos"
+   },
+   {
+    "name": "br-hero-frame-44081",
+    "w": 344,
+    "h": 296,
+    "alt": "Tarjetas de la identidad de marca sobre fondo oscuro"
+   },
+   {
+    "name": "br-hero-frame-44088",
+    "w": 576,
+    "h": 294,
+    "alt": "Sitio web de La fuerza del campo"
+   },
+   {
+    "name": "br-hero-frame-44080",
+    "w": 392,
+    "h": 338,
+    "alt": "Tres retratos de profesionales sobre fondos de color"
+   },
+   {
+    "name": "br-hero-apprecialo",
+    "w": 1600,
+    "h": 1600,
+    "alt": "Identificador de equipaje con la marca Apprecialo"
+   }
+  ]
+ }
+}
