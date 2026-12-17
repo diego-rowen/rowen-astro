@@ -40,7 +40,7 @@ import { asset, withBase } from "@/consts.ts";
 .section-pad-l:has(#sp-head){padding-top:7rem!important}@media (max-width:991px){.section-pad-l:has(#sp-head){padding-top:6rem!important}}@media (max-width:767px){.section-pad-l:has(#sp-head){padding-top:4rem!important}}
 </style>
 <section class="projects-ribbon_wrap" id="proyectos-cinta">
-<div class="projects-ribbon_head"><h2 class="type-h2">Proyectos destacados</h2><a class="btn is-secondary is-small is-more btn-base" href="https://www.rowen.es/proyectos">Ver más</a></div>
+<div class="projects-ribbon_head"><h2 class="type-h2">Proyectos destacados</h2><a class="btn is-secondary is-small is-more btn-base" href={withBase("/proyectos/")}>Ver más</a></div>
 <div class="projects-ribbon_rows">
 <div class="projects-ribbon_row" data-p="1"></div>
 <div class="projects-ribbon_row is-second" data-p="2"></div>
@@ -61,7 +61,7 @@ var P=[
 ['encinas-quinzano','Encinas Quinzano','693b1eaeb221b46f39a431d0_01-p-1080.png','is-wide',['Identidad']],
 ['arrillaga-parola','Arrillaga Parola','656a14f40f77a09f60e6fd96_AP-01-p-1080.jpg','is-square',['Identidad','Diseño Web','Desarrollo Web']],
 ['spt','Stockholm Precision Tools','656a1bca80033ec15721d538_000-p-1080.jpg','is-wide',['Identidad']]];
-function card(p){var a=document.createElement('a');a.className='projects-ribbon_card '+p[3];a.href='/proyectos/'+p[0];a.setAttribute('aria-label',p[1]);
+function card(p){var a=document.createElement('a');a.className='projects-ribbon_card '+p[3];a.href=window.__A.replace(/assets\/$/,'')+'proyectos/'+p[0]+'/';a.setAttribute('aria-label',p[1]);
 var im=document.createElement('img');im.src=C+p[2];im.alt='';im.loading='lazy';im.decoding='async';a.appendChild(im);
 var o=document.createElement('div');o.className='projects-ribbon_overlay';o.innerHTML='<div class="projects-ribbon_card-title"></div><div class="projects-ribbon_tags-wrap"><div class="projects-ribbon_tags"></div></div><span class="projects-ribbon_arrow">'+AR+'</span>';
 o.firstChild.textContent=p[1];var g=o.querySelector('.projects-ribbon_tags');p[4].forEach(function(x){var s=document.createElement('span');s.textContent=x;g.appendChild(s)});a.appendChild(o);return a}

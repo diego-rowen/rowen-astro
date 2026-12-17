@@ -103,7 +103,7 @@ import { asset, withBase } from "@/consts.ts";
 <div class="navbar_bar">
 <a aria-label="Rowen, inicio" class="navbar_logo" href={withBase("/")}><img alt="Rowen®" class="navbar_logo-white" src={`${asset("697b75f56bc634bdc781385b_logo.svg")}`}/><img alt="" aria-hidden="true" class="navbar_logo-black" src={`${asset("697b767e5e7b74e9e3594e4b_logo-black.svg")}`}/></a>
 <span aria-hidden="true" class="navbar_logo-solo"><img alt="" class="navbar_logo-white" src={`${asset("697b75f56bc634bdc781385b_logo.svg")}`}/><img alt="" class="navbar_logo-black" src={`${asset("697b767e5e7b74e9e3594e4b_logo-black.svg")}`}/></span>
-<nav aria-label="Principal" class="navbar_links"><a aria-expanded="false" aria-haspopup="true" class="navbar_link" data-dd="1" data-match="/branding /websites" href="https://www.rowen.es/branding">Servicios<svg aria-hidden="true" class="navbar_chevron" fill="none" viewBox="0 0 16 16"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></a><a class="navbar_link" href="https://www.rowen.es/proyectos">Proyectos</a><a class="navbar_link" href="https://www.rowen.es/nosotros">Nosotros</a></nav>
+<nav aria-label="Principal" class="navbar_links"><a aria-expanded="false" aria-haspopup="true" class="navbar_link" data-dd="1" data-match="/branding /websites" href="https://www.rowen.es/branding">Servicios<svg aria-hidden="true" class="navbar_chevron" fill="none" viewBox="0 0 16 16"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></a><a class="navbar_link" href={withBase("/proyectos/")}>Proyectos</a><a class="navbar_link" href="https://www.rowen.es/nosotros">Nosotros</a></nav>
 <a class="navbar_cta" href={withBase("/contacto")}>Contactar</a>
 <button aria-controls="rwn-pn" aria-expanded="false" aria-label="Abrir menú" class="navbar_toggle" type="button"><i></i><i></i></button>
 </div>
@@ -111,7 +111,7 @@ import { asset, withBase } from "@/consts.ts";
 <div aria-hidden="true" class="navbar_panel" id="rwn-pn">
 <div class="navbar_panel-list">
 <div class="navbar_panel-item navbar_panel-parent"><button aria-controls="rwn-sv" aria-expanded="false" class="navbar_accordion" type="button">Servicios<svg aria-hidden="true" fill="none" viewBox="0 0 16 16"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button><nav aria-label="Servicios" class="navbar_sub" id="rwn-sv"><div class="navbar_sub-inner"><a href="https://www.rowen.es/branding">Branding</a><a href="https://www.rowen.es/websites">Websites</a></div></nav></div>
-<div class="navbar_panel-item"><a href="https://www.rowen.es/proyectos">Proyectos</a></div>
+<div class="navbar_panel-item"><a href={withBase("/proyectos/")}>Proyectos</a></div>
 <div class="navbar_panel-item"><a href="https://www.rowen.es/nosotros">Nosotros</a></div>
 <div class="navbar_panel-cta"><a class="navbar_cta" href={withBase("/contacto")}>Contactar</a></div>
 </div>

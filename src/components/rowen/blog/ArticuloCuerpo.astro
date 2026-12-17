@@ -7,7 +7,9 @@ interface Props {
   body: string;
   conclusion: string;
 }
-const { intro, image, caption, body, conclusion } = Astro.props;
+const { intro, image, caption, conclusion } = Astro.props;
+// El CMS guarda los subtítulos como h6; en la página siguen al h2 de sección, así que se emiten como h3.
+const body = Astro.props.body.replace(/<h6\b/g, "<h3").replace(/<\/h6>/g, "</h3>");
 ---
 
 <article class="article-body_wrap">
@@ -38,7 +40,7 @@ const { intro, image, caption, body, conclusion } = Astro.props;
 .article-body_image{display:block;width:100%;height:auto;border-radius:1.125rem}
 .article-body_caption{margin-top:.25rem;font-size:.75rem;line-height:1.5;text-align:left}
 .article-body_rich{margin-bottom:3rem;font-size:1rem;line-height:1.5}
-.article-body_rich h6{margin:0;font-size:1.25rem;font-weight:700;line-height:1.4}
+.article-body_rich h3{margin:0;font-size:1.25rem;font-weight:700;line-height:1.4}
 .article-body_rich p{margin:0}
 .article-body_h-conclusion{margin-bottom:3rem}
 .article-body_text{margin:0 0 3rem;font-size:1rem;line-height:1.5}
