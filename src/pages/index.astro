@@ -1,0 +1,112 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import Grid from "@/components/wrapper/Grid.astro";
+import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
+import ButtonWrapper from "@/components/wrapper/ButtonWrapper.astro";
+import Eyebrow from "@/components/typography/Eyebrow.astro";
+import Heading from "@/components/typography/Heading.astro";
+import Paragraph from "@/components/typography/Paragraph.astro";
+import Button from "@/components/Button.astro";
+import Card from "@/components/item/Card.astro";
+import Video from "@/components/media/Video.astro";
+import ProjectCard from "@/components/content/ProjectCard.astro";
+import Testimonial from "@/components/content/Testimonial.astro";
+import { PROYECTOS } from "@/data/proyectos.ts";
+import { TESTIMONIOS } from "@/data/testimonios.ts";
+import { LIVE_URL, withBase } from "@/consts.ts";
+
+const heroVideo =
+  "https://cdn.prod.website-files.com/654cf0a85ce876fbae703571/6ada58049de841ec7d204a7c_rowen-hero-1080.mp4";
+---
+
+<Layout
+  title="Rowen® | Agencia de branding y diseño web"
+  description="Agencia de diseño integral: creamos marcas distintivas y sitios web a medida que potencian el negocio de nuestros clientes. Branding y websites en España y Argentina."
+>
+  {/* Hero */}
+  <Section paddingTop="large" paddingBottom="small">
+    <ContentWrapper centered>
+      <Eyebrow>Rowen® Brand Agency · Santa Fe (AR) y Santander (ES)</Eyebrow>
+      <Heading tag="h1" variant="display" maxWidth={16}>
+        Agencia de diseño integral: branding y diseño web
+      </Heading>
+      <Paragraph variant="large" maxWidth={60}>
+        Conectamos lo que hace especial a tu negocio con tu audiencia de forma
+        relevante y distintiva. Creamos y desarrollamos identidades de marcas con
+        impacto y las llevamos al mundo digital a través de sitios web
+        innovadores.
+      </Paragraph>
+      <ButtonWrapper>
+        <Button href={withBase("/contacto")}>Hablemos de tu proyecto</Button>
+      </ButtonWrapper>
+    </ContentWrapper>
+  </Section>
+
+  {/* Hero video */}
+  <Section paddingTop="none" paddingBottom="small">
+    <Video src={heroVideo} variant="16-9" preload="metadata" aria-label="Muestra de trabajos de Rowen" />
+  </Section>
+
+  {/* Proyectos destacados */}
+  <Section id="proyectos">
+    <ContentWrapper>
+      <Heading tag="h2">Proyectos destacados</Heading>
+    </ContentWrapper>
+    <Grid xsmall={1} medium={2} large={3}>
+      {PROYECTOS.slice(0, 6).map((p, i) => <ProjectCard proyecto={p} eager={i < 3} />)}
+    </Grid>
+    <ButtonWrapper>
+      <Button href={`${LIVE_URL}/proyectos`} emphasis="secondary">Ver todos los proyectos</Button>
+    </ButtonWrapper>
+  </Section>
+
+  {/* Servicios */}
+  <Section>
+    <ContentWrapper>
+      <Eyebrow>Servicios</Eyebrow>
+      <Heading tag="h2">Desde la creación de una marca impactante hasta el desarrollo de una web extraordinaria.</Heading>
+    </ContentWrapper>
+    <Grid medium={2}>
+      <Card
+        eyebrow="Branding"
+        heading="Creamos y transformamos marcas."
+        text="Estrategia, naming, identidad visual y aplicaciones de marca para empresas que quieren diferenciarse."
+        buttonLabel="Saber más sobre branding"
+        buttonHref={`${LIVE_URL}/branding`}
+        theme="light"
+      />
+      <Card
+        eyebrow="Websites"
+        heading="Diseñamos experiencias digitales."
+        text="Sitios web, landing pages y e-commerce a medida, alineados con tu marca y tus objetivos de negocio."
+        buttonLabel="Saber más sobre websites"
+        buttonHref={`${LIVE_URL}/websites`}
+        theme="brand"
+      />
+    </Grid>
+  </Section>
+
+  {/* Testimonios */}
+  <Section>
+    <ContentWrapper>
+      <Heading tag="h2">Marcas que confiaron en nosotros</Heading>
+    </ContentWrapper>
+    <Grid xsmall={1} medium={2} large={3}>
+      {TESTIMONIOS.map((t) => <Testimonial testimonio={t} />)}
+    </Grid>
+  </Section>
+
+  {/* Cierre */}
+  <Section theme="brand" paddingTop="large" paddingBottom="large">
+    <ContentWrapper centered>
+      <Heading tag="h2">Transformemos tu negocio</Heading>
+      <Paragraph variant="large">
+        Ponte en contacto si quieres crear, potenciar o evolucionar tu marca.
+      </Paragraph>
+      <ButtonWrapper>
+        <Button href={withBase("/contacto")} emphasis="secondary">Contactar</Button>
+      </ButtonWrapper>
+    </ContentWrapper>
+  </Section>
+</Layout>

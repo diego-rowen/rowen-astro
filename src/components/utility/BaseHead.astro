@@ -1,0 +1,114 @@
+---
+import { Font } from "astro:assets";
+import { SITE_NAME, SITE_DESCRIPTION, SITE_URL, SOCIAL, SITE_LOCALE, CANONICAL_ORIGIN, BASE, withBase } from "@/consts.ts";
+import { isNoindexRoute } from "@/utils/seo.ts";
+import type { SeoProps } from "@/types.ts";
+
+type Props = SeoProps;
+
+const {
+  title,
+  description = SITE_DESCRIPTION,
+  image = "/og-image.jpg",
+  type = "website",
+  noindex,
+  schemaType = "WebPage",
+  schema,
+} = Astro.props;
+
+
+const pageTitle = title ?? SITE_NAME;
+const route =
+  Astro.url.pathname.slice(BASE.replace(/\/$/, "").length).replace(/(?<=.)\/$/, "") || "/";
+const canonical = new URL(route, CANONICAL_ORIGIN);
+const isNoindex = noindex ?? isNoindexRoute(route);
+const socialImage = new URL(withBase(image), Astro.site);
+
+const isArticle = schemaType === "Article" || schemaType === "BlogPosting";
+
+const defaultSchema = {
+  "@context": "https://schema.org",
+  "@type": schemaType,
+  name: title ?? SITE_NAME,
+  description,
+  url: canonical.href,
+  isPartOf: {
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: new URL("/", CANONICAL_ORIGIN).href,
+  },
+  ...(isArticle && { headline: title ?? SITE_NAME, image: socialImage.href }),
+};
+const origin = new URL("/", CANONICAL_ORIGIN).href.replace(/\/$/, "");
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": `${origin}/#organization`,
+  name: SITE_NAME,
+  alternateName: "Rowen",
+  url: origin,
+  logo: new URL(withBase("/logo.svg"), Astro.site).href,
+  image: new URL(withBase("/og-image.jpg"), Astro.site).href,
+  description:
+    "Agencia de diseño integral especializada en branding y diseño web. Creamos marcas distintivas y experiencias digitales innovadoras que potencian el negocio de nuestros clientes.",
+  slogan: "Marcas distintivas. Experiencias digitales.",
+  email: "hola@rowen.es",
+  telephone: "+54 9 3424 36-1896",
+  sameAs: Object.values(SOCIAL),
+  areaServed: ["ES", "AR"],
+  address: [
+    { "@type": "PostalAddress", addressLocality: "Santa Fe", addressRegion: "Santa Fe", addressCountry: "AR" },
+    { "@type": "PostalAddress", addressLocality: "Santander", addressRegion: "Cantabria", addressCountry: "ES" },
+  ],
+};
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${origin}/#website`,
+  name: SITE_NAME,
+  alternateName: "Rowen",
+  url: origin,
+  inLanguage: "es",
+  publisher: { "@id": `${origin}/#organization` },
+};
+const schemaItems =
+  schema === false || isNoindex
+    ? []
+    : Array.isArray(schema)
+      ? schema.map((item) => ({ "@context": "https://schema.org", ...item }))
+      : [{ ...defaultSchema, ...schema }, ...(route === "/" ? [organization, website] : [])];
+const jsonLd = schemaItems.map((item) =>
+  JSON.stringify(item).replace(/</g, "\\u003c"),
+);
+---
+
+<meta charset="utf-8" />
+<style is:inline>
+  @layer base, patterns, components, utilities;
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<Font cssVariable="--font-inter" preload />
+<title>{pageTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{isNoindex && <meta name="robots" content="noindex, nofollow" />}
+
+<meta property="og:type" content={type} />
+<meta property="og:locale" content={SITE_LOCALE.replace("-", "_")} />
+<meta property="og:site_name" content={SITE_NAME} />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={socialImage} />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={socialImage} />
+
+<link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
+<link rel="icon" href={withBase("/favicon.ico")} />
+{jsonLd.map((json) => (
+  <script type="application/ld+json" set:html={json} />
+))}
+<meta name="generator" content={Astro.generator} />

@@ -1,0 +1,77 @@
+---
+import type { Proyecto } from "@/data/proyectos.ts";
+import { LIVE_URL } from "@/consts.ts";
+
+interface Props {
+  /** Set to `false` to omit the component. */
+  render?: boolean;
+  /** Project to show. */
+  proyecto: Proyecto;
+  /** Load the image right away. */
+  eager?: boolean;
+}
+
+const { render = true, proyecto, eager = false } = Astro.props;
+---
+
+{render && (
+  <article class="project-card_wrap">
+    <a class="project-card_link" href={`${LIVE_URL}/proyectos/${proyecto.slug}`}>
+      <img
+        class="project-card_image"
+        src={proyecto.imagen}
+        alt={proyecto.alt}
+        width="1200"
+        height="675"
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+      />
+      <h3 class="project-card_title text-style-h5">{proyecto.nombre}</h3>
+      <ul class="project-card_tags">
+        {proyecto.servicios.map((s) => <li class="project-card_tag text-style-small">{s}</li>)}
+      </ul>
+    </a>
+  </article>
+)}
+
+<style is:global>
+  @layer components {
+    .project-card_link {
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .project-card_image {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: var(--radius-main);
+      background-color: var(--background-2);
+      transition: opacity var(--hover-duration) var(--hover-ease);
+      @media (hover: hover) {
+        .project-card_link:hover & {
+          opacity: 0.8;
+        }
+      }
+    }
+
+    .project-card_title {
+      margin: 0;
+    }
+
+    .project-card_tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      padding: 0;
+      list-style: none;
+    }
+
+    .project-card_tag {
+      padding: 0.125rem 0.625rem;
+      border: var(--border-width) solid var(--border);
+      border-radius: var(--radius-round);
+    }
+  }
+</style>
