@@ -2,10 +2,10 @@
 import { asset, withBase } from "@/consts.ts";
 ---
 
-<section class="background-color-white"><div class="padding-global"><div class="container-large"><div class="padding-section-large"><div class="embed"><!-- SERVICIOS PILLS: titular (mismo estilo que la pagina de servicios) + espaciado de la seccion -->
+<section class="bg-white"><div class="site-padding"><div class="container-wide"><div class="section-pad-l"><div class="embed"><!-- SERVICIOS PILLS: titular (mismo estilo que la pagina de servicios) + espaciado de la seccion -->
 <style is:global>
-.padding-section-large:has(#sp-head){padding-top:1.5rem;padding-bottom:1rem}
-@media screen and (max-width:991px){.padding-section-large:has(#sp-head){padding-top:1rem;padding-bottom:.5rem}}
+.section-pad-l:has(#sp-head){padding-top:1.5rem;padding-bottom:1rem}
+@media screen and (max-width:991px){.section-pad-l:has(#sp-head){padding-top:1rem;padding-bottom:.5rem}}
 .services_head{text-align:center;margin:0 0 3rem}
 .services_head h2{margin:0 0 1rem}
 .services_head p{margin:0}
@@ -16,8 +16,8 @@ import { asset, withBase } from "@/consts.ts";
 @media (prefers-reduced-motion:reduce){.services_head>*{opacity:1;translate:none;filter:none;transition:none}}
 </style>
 <div class="services_head" id="sp-head">
-<h2 class="heading-style-big"><strong>Bold Services</strong></h2>
-<p class="text-size-large text-color-gray-3">Desde la creación de una marca impactante hasta el desarrollo de una web extraordinaria.</p>
+<h2 class="type-display"><strong>Bold Services</strong></h2>
+<p class="text-lg text-gray-3">Desde la creación de una marca impactante hasta el desarrollo de una web extraordinaria.</p>
 </div>
 <script is:inline>
 (function(){try{var h=document.getElementById('sp-head');if(!h)return;if(!('IntersectionObserver' in window)){h.classList.add('is-in');return}var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){h.classList.add('is-in');io.disconnect()}},{threshold:.3});io.observe(h)}catch(e){}})();
@@ -40,7 +40,7 @@ section:has(#sp){background:#fff!important}
 .services_title{margin:0 0 1.25rem}
 .services_description{margin:0;color:#4a4a4a}
 .services_actions{display:flex;align-items:center;flex-wrap:wrap;gap:1.5rem;margin-top:2rem}
-.services_actions a.button,.services_actions a.button:hover{text-decoration:none!important}
+.services_actions a.btn,.services_actions a.btn:hover{text-decoration:none!important}
 .services_link{display:inline-flex;align-items:center;gap:.5rem;color:inherit;text-decoration:none!important}
 .services_link-text{background:linear-gradient(currentColor,currentColor) 100% 100%/0 1px no-repeat;padding-bottom:0.1875rem;transition:background-size .55s cubic-bezier(.22,1,.36,1)}
 .services_link:hover .services_link-text,.services_link:focus-visible .services_link-text{background-position:0 100%;background-size:100% 1px}
@@ -60,19 +60,19 @@ section:has(#sp){background:#fff!important}
 <div class="services_body">
 <div class="services_panel" role="tabpanel">
 <div class="services_text">
-<div class="services_eyebrow text-size-small text-weight-semibold uppercase" style="--i:0">Branding</div>
-<h2 class="services_title heading-style-h3" style="--i:1">Creamos Marcas Impactantes</h2>
-<p class="services_description text-size-regular text-color-gray-2" style="--i:2">Detectamos lo que hace especial a tu negocio y lo materializamos en una identidad visual que conecte con tu audiencia y genere resultados.</p>
-<div class="services_actions" style="--i:3"><a class="button is-small" href="https://www.rowen.es/branding">Saber más</a><a class="services_link text-size-regular" href="https://www.rowen.es/proyectos-branding"><span class="services_link-text">Ver proyectos de branding</span><svg aria-hidden="true" fill="none" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a></div>
+<div class="services_eyebrow text-sm text-semibold uppercase" style="--i:0">Branding</div>
+<h2 class="services_title type-h3" style="--i:1">Creamos Marcas Impactantes</h2>
+<p class="services_description text-base text-gray-2" style="--i:2">Detectamos lo que hace especial a tu negocio y lo materializamos en una identidad visual que conecte con tu audiencia y genere resultados.</p>
+<div class="services_actions" style="--i:3"><a class="btn is-small" href="https://www.rowen.es/branding">Saber más</a><a class="services_link text-base" href="https://www.rowen.es/proyectos-branding"><span class="services_link-text">Ver proyectos de branding</span><svg aria-hidden="true" fill="none" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a></div>
 </div>
 <div class="services_stage" data-k="0" style="--ar:500/520"></div>
 </div>
 <div class="services_panel" role="tabpanel">
 <div class="services_text">
-<div class="services_eyebrow text-size-small text-weight-semibold uppercase" style="--i:0">Websites</div>
-<h2 class="services_title heading-style-h3" style="--i:1">Experiencias Digitales Innovadoras</h2>
-<p class="services_description text-size-regular text-color-gray-2" style="--i:2">Diseñamos y desarrollamos sitios web atractivos y funcionales, desde Landing page hasta complejas plataformas digitales llevando tu negocio al mundo digital con las mejores tecnologías.</p>
-<div class="services_actions" style="--i:3"><a class="button is-small" href="https://www.rowen.es/websites">Saber más</a><a class="services_link text-size-regular" href="https://www.rowen.es/proyectos-website"><span class="services_link-text">Ver proyectos de web</span><svg aria-hidden="true" fill="none" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a></div>
+<div class="services_eyebrow text-sm text-semibold uppercase" style="--i:0">Websites</div>
+<h2 class="services_title type-h3" style="--i:1">Experiencias Digitales Innovadoras</h2>
+<p class="services_description text-base text-gray-2" style="--i:2">Diseñamos y desarrollamos sitios web atractivos y funcionales, desde Landing page hasta complejas plataformas digitales llevando tu negocio al mundo digital con las mejores tecnologías.</p>
+<div class="services_actions" style="--i:3"><a class="btn is-small" href="https://www.rowen.es/websites">Saber más</a><a class="services_link text-base" href="https://www.rowen.es/proyectos-website"><span class="services_link-text">Ver proyectos de web</span><svg aria-hidden="true" fill="none" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a></div>
 </div>
 <div class="services_stage" data-k="1" style="--ar:500/268"></div>
 </div>
@@ -158,7 +158,7 @@ run();
 .services-showcase_slide[data-s="1"]{translate:-50% 0;scale:1;z-index:3}
 .services-showcase_slide[data-s="2"]{translate:4.6% 12%;scale:.68;z-index:1}
 .services-showcase_footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.services-showcase_footer .button{white-space:nowrap}
+.services-showcase_footer .btn{white-space:nowrap}
 @media (max-width:991px){.services-showcase_wrap{grid-template-columns:1fr;margin-bottom:4rem}.services-showcase_media{min-height:18rem}.services-showcase_window{height:19rem}}
 @media (max-width:767px){.services-showcase_wrap{margin-top:2rem;margin-bottom:3.5rem;gap:1rem}.services-showcase_inner{padding:2rem 1.25rem 1.5rem;border-radius:1.25rem;-webkit-clip-path:inset(0 round 1.25rem);clip-path:inset(0 round 1.25rem)}.services-showcase_card{border-radius:1.25rem}.services-showcase_media{margin:2rem -1.25rem;min-height:15.5rem}.services-showcase_marquee{--iw:10.5rem}.services-showcase_window{height:14.5rem}.services-showcase_text{font-size:1rem}}
 @media (prefers-reduced-motion:reduce){.services-showcase_slide{transition:none}}
@@ -169,7 +169,7 @@ var B=window.__A;
 var BR=[['658f11dc573b9b2d74470dd3_Frame%2044087.webp','Catálogo editorial impreso con tapas en tonos cálidos'],['658f122d04fe572609f776d0_Frame%2044080.webp','Tres retratos de profesionales sobre fondos de color'],['658f126e582e5f01dccbf458_Frame%2044089.webp','Afiches de marca en una pared de la ciudad'],['658f11bf64761a9ccc6e4f70_Vestimenta.webp','Papelería y piezas rojas de la identidad de marca'],['658f124a3bf50096ab7edf0f_Frame%2044081.webp','Tarjetas de la identidad de marca sobre fondo oscuro'],['658f1dc1ddddc688315c991e_Frame%2044090.png','Pantallas de una app móvil sobre fondo oscuro'],['658f11aa04fe572609f729e1_Vestimenta-1.webp','Mujer sonriendo con un polo bordó con el isotipo de Universo'],['658f11ff237aa7cdada56efd_Frame%2044088.webp','Sitio web de La fuerza del campo']];
 var WB=[['a','6ae364b27f3d895aec337795_web-anesfe.webp','Sitio web de Anesfe en un iMac rosa'],['c','6ae371f74d96453b6c61c62f_web-cinter-v2.webp','Sitio web de Cinter en un monitor de estudio'],['b','6ae364b3825eda7600a799a2_web-stockholm.webp','Sitio web de Stockholm Precision Tools en un iMac plateado']];
 var AR='<svg viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M1.5 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
-function foot(href,lh,lt){return '<div class="services-showcase_footer"><a class="button is-secondary is-small is-more button-base" href="'+href+'">Saber m&aacute;s</a><a class="services_link text-size-regular" href="'+lh+'"><span class="services_link-text">'+lt+'</span>'+AR+'</a></div>'}
+function foot(href,lh,lt){return '<div class="services-showcase_footer"><a class="btn is-secondary is-small is-more btn-base" href="'+href+'">Saber m&aacute;s</a><a class="services_link text-base" href="'+lh+'"><span class="services_link-text">'+lt+'</span>'+AR+'</a></div>'}
 function boot(){var h=document.getElementById('sp-head');if(!h||document.querySelector('.services-showcase_wrap'))return;
 var w=document.createElement('div');w.className='services-showcase_wrap';
 w.innerHTML='<article class="services-showcase_card"><div class="services-showcase_inner"><h3 class="services-showcase_title">Branding</h3><p class="services-showcase_text">Creamos y transformamos marcas.</p><div class="services-showcase_media"><div class="services-showcase_marquee"><div class="services-showcase_track"></div></div></div>'+foot('/branding','/proyectos?categoria=identidad','Ver proyectos de branding')+'</div></article>'+

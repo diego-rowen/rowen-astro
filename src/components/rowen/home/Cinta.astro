@@ -8,7 +8,7 @@ import { asset, withBase } from "@/consts.ts";
 .projects-ribbon_wrap{background:#000;color:#fff;overflow:hidden;padding:5rem 0}
 .projects-ribbon_head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 max(1.25rem,calc((100vw - 80rem)/2));margin-bottom:2.25rem}
 .projects-ribbon_head h2{margin:0;color:#fff;flex:1 1 auto;min-width:0}
-.projects-ribbon_head .button{flex:none;white-space:nowrap;width:auto;margin:0}
+.projects-ribbon_head .btn{flex:none;white-space:nowrap;width:auto;margin:0}
 .projects-ribbon_rows{display:flex;flex-direction:column;gap:0.75rem}
 .projects-ribbon_row{overflow:hidden;--h:26rem;touch-action:pan-y}
 .projects-ribbon_track{display:flex;width:max-content;gap:0;will-change:transform}
@@ -37,10 +37,10 @@ import { asset, withBase } from "@/consts.ts";
 @media (max-width:991px){.projects-ribbon_row{--h:19rem}.projects-ribbon_wrap{padding:4rem 0}}
 @media (max-width:767px){.projects-ribbon_row{--h:14rem}.projects-ribbon_wrap{padding:3.5rem 0}.projects-ribbon_head{margin-bottom:1.5rem}.projects-ribbon_overlay{padding:1.0625rem 1.1875rem}.projects-ribbon_card-title{font-size:1.05rem;padding-right:0}.projects-ribbon_tags-wrap,.projects-ribbon_arrow{display:none}.projects-ribbon_card:active img{scale:1.04}}
 @media (prefers-reduced-motion:reduce){.projects-ribbon_track{transform:none!important}.projects-ribbon_row{overflow-x:auto;scrollbar-width:none}.projects-ribbon_group[aria-hidden]{display:none}}
-.padding-section-large:has(#sp-head){padding-top:7rem!important}@media (max-width:991px){.padding-section-large:has(#sp-head){padding-top:6rem!important}}@media (max-width:767px){.padding-section-large:has(#sp-head){padding-top:4rem!important}}
+.section-pad-l:has(#sp-head){padding-top:7rem!important}@media (max-width:991px){.section-pad-l:has(#sp-head){padding-top:6rem!important}}@media (max-width:767px){.section-pad-l:has(#sp-head){padding-top:4rem!important}}
 </style>
 <section class="projects-ribbon_wrap" id="proyectos-cinta">
-<div class="projects-ribbon_head"><h2 class="heading-style-h2">Proyectos destacados</h2><a class="button is-secondary is-small is-more button-base" href="https://www.rowen.es/proyectos">Ver más</a></div>
+<div class="projects-ribbon_head"><h2 class="type-h2">Proyectos destacados</h2><a class="btn is-secondary is-small is-more btn-base" href="https://www.rowen.es/proyectos">Ver más</a></div>
 <div class="projects-ribbon_rows">
 <div class="projects-ribbon_row" data-p="1"></div>
 <div class="projects-ribbon_row is-second" data-p="2"></div>

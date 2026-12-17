@@ -78,8 +78,8 @@ import { asset } from "@/consts.ts";
    Este fundido en CSS arranca en el primer pintado y no depende del JS. Misma apariencia (aparece con un fade).
    Para quitar el efecto: borrar este bloque. */
 @keyframes rwHeroIn { from { opacity: 0; } to { opacity: 1; } }
-.text-align-center[data-w-id]:has(.hero-design_heading) { animation: rwHeroIn .6s ease both; }
-@media (prefers-reduced-motion: reduce) { .text-align-center[data-w-id]:has(.hero-design_heading) { animation-duration: .01s; } }
+.text-center[data-w-id]:has(.hero-design_heading) { animation: rwHeroIn .6s ease both; }
+@media (prefers-reduced-motion: reduce) { .text-center[data-w-id]:has(.hero-design_heading) { animation-duration: .01s; } }
 </style></div><div class="embed"><!-- FX · Hover de las cards de proyectos (home). Zoom suave en la imagen y las demas se atenuan. Solo con mouse. Usa la propiedad scale para no chocar con las animaciones de Webflow. Para quitarlo: borrar este bloque. -->
 <style is:global>
 @media (hover:hover) and (pointer:fine){
@@ -92,13 +92,13 @@ import { asset } from "@/consts.ts";
 </style></div><div class="embed"><!-- FX · Hover de botones azules (home). Escala suave + aro azul; los botones negros no cambian. En los links con flecha, la flecha avanza. Solo con mouse. Para quitarlo: borrar este bloque. -->
 <style is:global>
 @media (hover:hover) and (pointer:fine){
-a.button.is-secondary.button-base{transition:all .3s ease,scale .45s cubic-bezier(.16,1,.3,1),box-shadow .4s ease}
-a.button.is-secondary.button-base:hover{scale:1.04;box-shadow:0 0 0 0.25rem rgba(26,118,255,.2)}
-a.button.is-secondary.button-base:active{scale:.98}
-.button.is-link .icon-embed-xxsmall{transition:translate .45s cubic-bezier(.16,1,.3,1)}
-.button.is-link:hover .icon-embed-xxsmall{translate:0.25rem 0}
+a.btn.is-secondary.btn-base{transition:all .3s ease,scale .45s cubic-bezier(.16,1,.3,1),box-shadow .4s ease}
+a.btn.is-secondary.btn-base:hover{scale:1.04;box-shadow:0 0 0 0.25rem rgba(26,118,255,.2)}
+a.btn.is-secondary.btn-base:active{scale:.98}
+.btn.is-link .icon-embed-xxsmall{transition:translate .45s cubic-bezier(.16,1,.3,1)}
+.btn.is-link:hover .icon-embed-xxsmall{translate:0.25rem 0}
 }
-@media (prefers-reduced-motion:reduce){a.button.is-secondary.button-base:hover{scale:1}.button.is-link:hover .icon-embed-xxsmall{translate:0 0}}
+@media (prefers-reduced-motion:reduce){a.btn.is-secondary.btn-base:hover{scale:1}.btn.is-link:hover .icon-embed-xxsmall{translate:0 0}}
 </style></div><div class="embed"><!-- FX · Contadores de las cifras (+13, +250, +20) en la home: no suben desde abajo, solo aparecen con un fundido y cuentan hasta el valor al entrar en pantalla. La cifra arranca en 0 desde el inicio (invisible por el fundido de Webflow) para que no haya salto, y la cuenta es mas lenta y suave. No corre para bots/Lighthouse (siguen viendo la cifra final). Para quitarlo: borrar este bloque. -->
 <style is:global>
 /* anula el deslizamiento desde abajo de Webflow en estas cifras; el fundido se mantiene */

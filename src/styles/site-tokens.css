@@ -1,0 +1,64 @@
+/* Colores de marca y neutros */
+:root {
+  --black: black;
+  --light-grey: #efefef;
+  --gray-2: #4f4f4f;
+  --white: white;
+  --blue-rowen: #1a76ff;
+  --blue-rowen-hover: #0056d5;
+  --gray-5: #e0e0e0;
+  --gray-4: #bdbdbd;
+  --gray-3: #737373;
+}
+
+/* Tokens de espaciado del sitio. Los valores cambian por breakpoint en un solo lugar. */
+:root {
+  --space-tiny: 0.25rem;
+  --space-xs: 1rem;
+  --space-s: 1.5rem;
+  --space-m: 2rem;
+  --space-l: 3rem;
+  --space-xxl: 5rem;
+  --section-l: 7rem;
+  --section-xl-top: 15rem;
+  --section-xl-bottom: 7rem;
+}
+
+@media (max-width: 991px) {
+  :root {
+    --space-l: 2.5rem;
+    --space-xxl: 4.5rem;
+    --section-l: 6rem;
+    --section-xl-top: 6rem;
+    --section-xl-bottom: 6rem;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --space-xs: 0.75rem;
+    --space-s: 1.25rem;
+    --space-m: 1.5rem;
+    --space-l: 2rem;
+    --space-xxl: 3rem;
+    --section-l: 4rem;
+    --section-xl-top: 4rem;
+    --section-xl-bottom: 4rem;
+  }
+}
+
+/* Utilidades de espaciado: lado + tamaño (mb-m = margin-bottom medium) */
+.mb-tiny { margin-bottom: var(--space-tiny); }
+.mb-xs { margin-bottom: var(--space-xs); }
+.mb-s { margin-bottom: var(--space-s); }
+.mb-m { margin-bottom: var(--space-m); }
+.mb-l { margin-bottom: var(--space-l); }
+.mb-xxl { margin-bottom: var(--space-xxl); }
+.mt-m { margin-top: var(--space-m); }
+.my-m { margin-top: var(--space-m); margin-bottom: var(--space-m); }
+.pt-m { padding-top: var(--space-m); }
+.pb-xxl { padding-bottom: var(--space-xxl); }
+.py-xs { padding-top: var(--space-xs); padding-bottom: var(--space-xs); }
+.py-xxl { padding-top: var(--space-xxl); padding-bottom: var(--space-xxl); }
+.section-pad-l { padding-top: var(--section-l); padding-bottom: var(--section-l); }
+.section-pad-xl { padding-top: var(--section-xl-top); padding-bottom: var(--section-xl-bottom); }

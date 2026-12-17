@@ -420,3 +420,44 @@ Convención (la de Lumos para Astro, ver `LUMOS.md`):
 | `rwb-t` | `whatsapp-prompt_title` |
 | `rwb-wa` | `whatsapp-prompt_button` |
 | `rwb-x` | `whatsapp-prompt_close` |
+
+## Utilidades y tokens
+
+Los tokens (colores y espaciado por breakpoint) están en `src/styles/site-tokens.css`.
+
+Espaciado: `mb-s` = margin-bottom con `--space-s`; lados `mb`, `mt`, `my`, `pb`, `pt`, `py`; tamaños `tiny`, `xs`, `s`, `m`, `l`, `xxl`. Secciones: `section-pad-l`, `section-pad-xl`.
+
+| Antes | Ahora |
+| --- | --- |
+| `align-center` | `mx-auto` |
+| `background-color-black` | `bg-black` |
+| `background-color-gray` | `bg-gray` |
+| `background-color-white` | `bg-white` |
+| `button` | `btn` |
+| `button-base` | `btn-base` |
+| `button-group` | `btn-group` |
+| `button-wrapper` | `btn-wrap` |
+| `container-large` | `container-wide` |
+| `container-small` | `container-narrow` |
+| `heading-style-big` | `type-display` |
+| `heading-style-h1` | `type-h1` |
+| `heading-style-h2` | `type-h2` |
+| `heading-style-h3` | `type-h3` |
+| `heading-style-h5` | `type-h5` |
+| `max-width-custom` | `measure-custom` |
+| `max-width-large` | `measure-l` |
+| `padding-global` | `site-padding` |
+| `padding-section-large` | `section-pad-l` |
+| `padding-section-xlarge` | `section-pad-xl` |
+| `text-align-center` | `text-center` |
+| `text-color-gray-2` | `text-gray-2` |
+| `text-color-gray-3` | `text-gray-3` |
+| `text-color-gray-4` | `text-gray-4` |
+| `text-color-white` | `text-white` |
+| `text-size-large` | `text-lg` |
+| `text-size-medium` | `text-md` |
+| `text-size-regular` | `text-base` |
+| `text-size-small` | `text-sm` |
+| `text-style-nowrap` | `nowrap` |
+| `text-weight-semibold` | `text-semibold` |
+| `margin-bottom` + `margin-small` (y combinaciones lado + tamaño) | `mb-s` |
