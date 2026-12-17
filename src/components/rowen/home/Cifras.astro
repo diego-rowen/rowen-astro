@@ -3,3 +3,50 @@ import { asset } from "@/consts.ts";
 ---
 
 <section class="stats_wrap bg-black"><div class="site-padding"><div class="container-wide"><div class="section-pad-l stats_content"><div class="stats_layout"><div class="layout-grid stats_list"><div class="stats_item is-home"><p class="type-display stats_number" data-w-id="333f36a4-c7e9-a7b6-4a17-ddba73c5f40f" style="opacity:0">+15</p><p class="type-h5 text-gray-3">Años de experiencia</p></div><div class="stats_item is-home"><p class="type-display stats_number" data-w-id="333f36a4-c7e9-a7b6-4a17-ddba73c5f41d" style="opacity:0">+300</p><p class="type-h5 text-gray-3">Proyectos realizados</p></div><div class="stats_item is-home"><p class="type-display stats_number" data-w-id="333f36a4-c7e9-a7b6-4a17-ddba73c5f42b" style="opacity:0">+20</p><p class="type-h5 text-gray-3">Industrias y sectores a nivel global</p></div></div></div></div></div></div></section>
+<style is:global>
+.section-pad-l.stats_content{padding-top: 0;
+  padding-bottom: 12rem;}
+.stats_layout{flex-direction: column;
+  align-items: stretch;
+  display: flex;}
+.stats_list{grid-column-gap: 1rem;
+  grid-row-gap: 4rem;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  place-items: start;
+  display: grid;}
+.stats_item{background-color: #222;
+  border-radius: .5rem;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 27rem;
+  padding: 3rem;}
+.stats_item.is-home{background-color: #2220;
+  min-height: 0;
+  padding: 0;
+  display: flex;}
+.stats_item.bg-white{background-color: var(--white);
+  color: var(--black);}
+@media screen and (max-width: 991px){
+.section-pad-l.stats_content{padding-bottom: 7rem;}
+.stats_list{grid-column-gap: 2rem;
+    grid-row-gap: 1.5rem;
+    flex-direction: column;
+    grid-template-columns: 1fr;
+    align-items: flex-start;}
+.stats_item{min-height: 17rem;}
+.stats_item.is-home{align-items: flex-start;
+    min-height: 0;}
+}
+@media screen and (max-width: 767px){
+.stats_list{grid-row-gap: 2rem;
+    grid-template-columns: 1fr;}
+}
+@media screen and (max-width: 479px){
+.section-pad-l.stats_content{padding-bottom: 5rem;}
+.stats_list{grid-template-columns: 1fr;}
+.stats_item{padding: 1.4rem;}
+}
+</style>

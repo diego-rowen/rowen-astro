@@ -338,4 +338,20 @@ new MutationObserver(sync).observe(d.body,{childList:true});sync();
 }
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',go);else go();
 })();</script>
-
+<style is:global>
+.portfolio-header11_image{border-radius: .75rem;
+  width: 100%;
+  height: 100%;}
+.footer3_social-list-2{grid-column-gap: 0rem;
+  grid-row-gap: 0rem;
+  white-space: normal;
+  grid-template-rows: auto;
+  grid-template-columns: max-content;
+  grid-auto-columns: max-content;
+  grid-auto-flow: column;
+  place-items: start;
+  display: grid;}
+@media screen and (max-width: 479px){
+.portfolio-header11_image{object-fit: cover;}
+}
+</style>

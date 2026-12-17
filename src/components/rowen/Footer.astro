@@ -71,3 +71,59 @@ dl(a.getAttribute('data-k')==='wa'?{event:'whatsapp_click',link_url:a.href,sourc
 }catch(e){}})();
 </script>
 </div></footer>
+<style is:global>
+.footer_icon{flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;}
+.footer_icon.text-gray-3{transition: all .2s;}
+.footer_icon.text-gray-3:hover{color: var(--white);}
+.footer_social-list{grid-column-gap: .75rem;
+  grid-row-gap: 0rem;
+  white-space: normal;
+  grid-template-rows: auto;
+  grid-template-columns: max-content;
+  grid-auto-columns: max-content;
+  grid-auto-flow: column;
+  place-items: start;
+  display: grid;}
+.footer_links{grid-column-gap: .75rem;
+  grid-row-gap: .75rem;
+  flex-direction: column;
+  grid-template-rows: auto;
+  grid-template-columns: 100%;
+  grid-auto-columns: 100%;
+  place-items: flex-start start;
+  display: flex;}
+.footer_social-link{align-items: center;
+  font-size: 0.875rem;
+  text-decoration: none;
+  display: flex;}
+.footer_logo{float: none;
+  padding-left: 0;}
+.footer_top{grid-column-gap: 4vw;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr .75fr;
+  align-items: start;}
+@media screen and (min-width: 1920px){
+.footer_icon.text-gray-3{transition: all .2s;}
+.footer_icon.text-gray-3:hover{color: var(--white);}
+}
+@media screen and (max-width: 991px){
+.footer_icon{color: var(--gray-4);}
+.footer_icon.text-white{color: var(--white);}
+.footer_icon.text-gray-3{color: var(--gray-3);}
+.footer_links{grid-column-gap: .25rem;
+    grid-row-gap: .25rem;}
+.footer_top{grid-row-gap: 4rem;
+    grid-template-columns: 1fr;}
+}
+@media screen and (max-width: 767px){
+.footer_top{grid-row-gap: 3rem;}
+}
+@media screen and (max-width: 479px){
+.footer_icon{color: var(--gray-4);}
+}
+</style>

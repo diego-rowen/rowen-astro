@@ -3,3 +3,16 @@ import { asset, withBase } from "@/consts.ts";
 ---
 
 <section class="cta-final_wrap bg-black"><div class="site-padding"><div class="container-narrow"><div class="section-pad-l"><div class="text-center" data-w-id="78a79f63-bd2c-eea2-5125-034d7ba8d139" style="opacity:0"><div class="mb-s"><h3 class="type-display cta-final_title">Transformemos tu negocio</h3></div><p class="text-md text-gray-3">Ponte en contacto si quieres crear, potenciar o evolucionar tu marca</p><div class="mt-m"><div class="btn-group is-center"><a class="btn is-secondary is-small btn-base" href={withBase("/contacto")}>Contactar</a></div></div></div></div></div></div></section>
+<style is:global>
+.cta-final_wrap{position: relative;}
+.type-display.cta-final_title{letter-spacing: -.2rem;
+  line-height: 1.1;}
+@media screen and (max-width: 767px){
+.type-display.cta-final_title{letter-spacing: -.1rem;}
+}
+@media screen and (max-width: 479px){
+.type-display.cta-final_title{letter-spacing: -.09rem;
+    font-size: 2.5rem;
+    line-height: 1.1;}
+}
+</style>

@@ -3,3 +3,43 @@ import { asset, withBase } from "@/consts.ts";
 ---
 
 <section class="cta-image_wrap hide"><div class="site-padding"><div class="container-wide"><div class="section-pad-l"><div class="cta-image_inner"><div class="cta-image_card text-white" data-w-id="1776ae3a-a8b1-25d4-2515-ec6da3a15b8e" style="opacity:0"><div class="cta-image_card-content"><div class="measure-l"><div class="text-center"><div class="mb-xs"><p class="text-md nowrap">Diseño, Estrategia e innovación</p></div><div class="mb-s"><h2 class="type-h1 text-white cta-image_banner">Soluciones que <br/>transforman negocios</h2></div></div></div><div class="mt-m"><div class="btn-group is-center"><a class="btn is-secondary is-small btn-base" data-wf-event-ids="157060180" href="https://www.rowen.es/servicios">Explorar servicios</a></div></div></div><div class="cta-image_background"><div class="cta-image_overlay"></div><img alt="banner diseño estrategia e innovacion" class="cta-image_image hide-mobile-portrait" sizes="100vw" src={`${asset("69e92480ec68a500458a758d_banner-home.webp")}`} srcset={`${asset("69e92480ec68a500458a758d_banner-home-p-500.webp")} 500w, ${asset("69e92480ec68a500458a758d_banner-home-p-800.webp")} 800w, ${asset("69e92480ec68a500458a758d_banner-home-p-1080.webp")} 1080w, ${asset("69e92480ec68a500458a758d_banner-home-p-1600.webp")} 1600w, ${asset("69e92480ec68a500458a758d_banner-home-p-2000.webp")} 2000w, ${asset("69e92480ec68a500458a758d_banner-home-p-2600.webp")} 2600w, ${asset("69e92480ec68a500458a758d_banner-home.webp")} 2664w`}/><img alt="banner diseño estrategia e innovacion" class="cta-image_image hide-desktop" sizes="100vw" src={`${asset("6ada6997bdeed6eb79e72370_cta-banner-mobile-opt.webp")}`} srcset={`${asset("6ada6997bdeed6eb79e72370_cta-banner-mobile-opt-p-500.webp")} 500w, ${asset("6ada6997bdeed6eb79e72370_cta-banner-mobile-opt-p-800.webp")} 800w, ${asset("6ada6997bdeed6eb79e72370_cta-banner-mobile-opt-p-1080.webp")} 1080w, ${asset("6ada6997bdeed6eb79e72370_cta-banner-mobile-opt.webp")} 1127w`}/></div></div></div></div></div></div></section>
+<style is:global>
+.type-h1.text-white.cta-image_banner{line-height: 1.1;}
+.cta-image_overlay{z-index: 1;
+  background-color: #00000080;
+  position: absolute;
+  inset: 0%;}
+.cta-image_card{border-radius: 1rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;
+  display: flex;
+  position: relative;
+  overflow: hidden;}
+.cta-image_card.text-white{height: 32.43rem;}
+.cta-image_card-content{z-index: 1;
+  position: relative;}
+.cta-image_image{object-fit: cover;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0%;}
+.cta-image_image.hide-desktop{display: none;}
+.cta-image_wrap{background-color: var(--white);}
+.cta-image_background{z-index: 0;
+  position: absolute;
+  inset: 0%;}
+@media screen and (max-width: 991px){
+.cta-image_card{padding: 3rem;}
+}
+@media screen and (max-width: 767px){
+.cta-image_card{padding: 2rem;}
+}
+@media screen and (max-width: 479px){
+.cta-image_card.text-white{height: 38.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;}
+.cta-image_image.hide-desktop{display: block;}
+}
+</style>
