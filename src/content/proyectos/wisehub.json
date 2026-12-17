@@ -1,0 +1,94 @@
+{
+ "title": "Wisehub",
+ "year": "2025",
+ "location": "Chile y Estados Unidos",
+ "tags": [
+  "Naming",
+  "Diseño Web",
+  "Identidad",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Empresa HR Tech especializada en contratos remotos",
+ "description": [
+  "Wisehub —con presencia en Chile y Estados Unidos— es una empresa especializada en la contratación de talento remoto. Tras una sólida trayectoria operando como Difi Back Office, decidió dar un paso decisivo mediante un rebranding integral que le permitiera proyectarse al mercado con una identidad más estratégica, humana y coherente con su evolución. Desde Rowen® Brand Agency acompañamos este proceso de transformación desarrollando el naming, la identidad de marca y todo el ecosistema digital, desde el diseño UX/UI hasta su website.",
+  "La nueva identidad equilibra profesionalismo y calidez, transmitiendo la confianza corporativa necesaria en el sector junto con una cercanía que impulsa y reconoce a los profesionales de su comunidad. A través de una estética moderna y recursos visuales que evocan conexión, crecimiento y colaboración, construimos un sistema versátil y auténtico que prepara a Wisehub para consolidarse con fuerza en el mercado global del talento remoto.",
+  ""
+ ],
+ "seoTitle": "Wisehub | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad y diseño y desarrollo web para Wisehub, empresa HR Tech de contratación remota en Chile y Estados Unidos, antes Difi Back Office.",
+ "cover": {
+  "src": "/media/6ada610f8b3c366a948cba57_6ada60ec544bd41f7e0bdfa3_wisehub-portada-1200-800.webp",
+  "src800": "/media/6ada610f8b3c366a948cba57_6ada60ec544bd41f7e0bdfa3_wisehub-portada-1200-800.webp",
+  "width": 1200,
+  "height": 675,
+  "alt": "Wisehub"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6ada6b72368f313cc9d39a8c_6ada6acd66ac362912cd20a5_wisehub-galeria-02-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a8c_6ada6acd66ac362912cd20a5_wisehub-galeria-02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6b72368f313cc9d39a96_6ada6acebcdf6d92c9ec0318_wisehub-galeria-03-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a96_6ada6acebcdf6d92c9ec0318_wisehub-galeria-03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6b72368f313cc9d39a99_6ada6acec07554ae541f27d9_wisehub-galeria-04-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a99_6ada6acec07554ae541f27d9_wisehub-galeria-04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6b72368f313cc9d39a9c_6ada6acebcdf6d92c9ec0379_wisehub-galeria-05-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a9c_6ada6acebcdf6d92c9ec0379_wisehub-galeria-05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6ada6b72368f313cc9d39aa2_6ada6acf4925bebc8f9a251d_wisehub-galeria-06-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39aa2_6ada6acf4925bebc8f9a251d_wisehub-galeria-06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6b72368f313cc9d39a9f_6ada6acfc07554ae541f28c7_wisehub-galeria-07-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a9f_6ada6acfc07554ae541f28c7_wisehub-galeria-07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6b72368f313cc9d39a93_6ada6acf09adfcd41c082ad6_wisehub-galeria-08-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a93_6ada6acf09adfcd41c082ad6_wisehub-galeria-08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6b72368f313cc9d39a90_6ada6acf4381b507ad1e9a93_wisehub-galeria-09-1600.webp",
+    "src800": "/media/6ada6b72368f313cc9d39a90_6ada6acf4381b507ad1e9a93_wisehub-galeria-09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "brokian",
+  "lobo"
+ ],
+ "order": 7
+}

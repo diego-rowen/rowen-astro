@@ -1,0 +1,45 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@/layouts/RowenLayout.astro";
+import ArticuloHero from "@/components/rowen/blog/ArticuloHero.astro";
+import ArticuloCuerpo from "@/components/rowen/blog/ArticuloCuerpo.astro";
+import ProyectosRelacionados from "@/components/rowen/ProyectosRelacionados.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+import { CANONICAL_ORIGIN, withBase } from "@/consts.ts";
+import { SITE_NAME } from "@/consts.ts";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  return posts.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const d = p.data;
+const origin = new URL("/", CANONICAL_ORIGIN).href.replace(/\/$/, "");
+---
+
+<Layout
+  bodyClass=""
+  title={d.seoTitle}
+  description={d.seoDescription}
+  image={d.cover.src}
+  type="article"
+  schemaType="BlogPosting"
+  breadcrumbs={[{ name: "Blog", path: "/blog" }, { name: d.title, path: `/blog/${p.id}` }]}
+  schema={{
+    headline: d.title,
+    datePublished: d.date,
+    inLanguage: "es-ES",
+    articleSection: d.category,
+    author: { "@id": `${origin}/#organization` },
+    publisher: { "@id": `${origin}/#organization` },
+    image: new URL(d.cover.src, CANONICAL_ORIGIN).href,
+    mainEntityOfPage: `${origin}/blog/${p.id}`,
+  }}
+>
+  <ArticuloHero title={d.title} category={d.category} cover={d.cover} />
+  <ArticuloCuerpo intro={d.intro} image={d.bodyImage} caption={d.caption} body={d.body} conclusion={d.conclusion} />
+  <ProyectosRelacionados slugs={d.related} heading={d.relatedHeading} sub={d.relatedSub} compact>
+    <a class="btn is-small btn-base" href={withBase("/proyectos/")}>Ver más</a>
+  </ProyectosRelacionados>
+  <CtaFinal />
+</Layout>

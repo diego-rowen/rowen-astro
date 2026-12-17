@@ -1,0 +1,64 @@
+{
+ "title": "Apprecialo",
+ "year": "2022",
+ "location": "Ushuaia, Argentina.",
+ "tags": [
+  "Naming",
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Cierra el trato al mejor precio.",
+ "description": [
+  "Hoteles, vuelos y hasta Rent a Car, Apprecialo surge desde la idea de dar la posibilidad a los usuarios de proponer su precio y cerrar sus mejores tratos. Desde la agencia los ayudamos a darle vida a esta idea desde la creación de su nombre, el desarrollo de su identidad y el diseño de sus plataformas digitales.",
+  "",
+  ""
+ ],
+ "seoTitle": "Apprecialo | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad y plataformas digitales para Apprecialo, donde los usuarios proponen su precio en hoteles, vuelos y alquiler de autos.",
+ "cover": {
+  "src": "/media/656a170ab94ffea620343fbf_0-1600.webp",
+  "src800": "/media/656a170ab94ffea620343fbf_0-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Apprecialo"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656a170f8ebf10f8cb36c193_1-1600.webp",
+    "src800": "/media/656a170f8ebf10f8cb36c193_1-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a17103022c3a61e546b4c_2-1600.webp",
+    "src800": "/media/656a17103022c3a61e546b4c_2-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a170ff4b080893bd15965_3-1600.webp",
+    "src800": "/media/656a170ff4b080893bd15965_3-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a170f31355bbf01d0addc_4-1600.webp",
+    "src800": "/media/656a170f31355bbf01d0addc_4-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "brokian",
+  "lobo"
+ ],
+ "order": 37
+}

@@ -1,0 +1,63 @@
+{
+ "title": "Qloudy",
+ "year": "2024",
+ "location": "Sevilla, España",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Compañía AIaaS de Tecnología Cloud & AIOps",
+ "description": [
+  "Qloudy, con sede en Sevilla (Andalucía), es una compañía AIaaS especializada en integrar Production AI multicloud para entornos empresariales. Con un modelo serverless pay-as-you-go, la plataforma ofrece rendimiento medible, agilidad tecnológica y la capacidad de escalar las operaciones de AIOps mediante datos en tiempo real. En un momento clave de crecimiento, la marca buscaba una identidad que acompañara su madurez y reforzara su posicionamiento dentro del ecosistema tecnológico.",
+  "Desde Rowen® Brand Agency desarrollamos un restyling integral que amplía y fortalece su identidad visual, junto con el diseño de aplicaciones y el diseño web UX/UI. El resultado es una imagen fresca, precisa y orientada al futuro, capaz de transmitir solidez tecnológica sin perder dinamismo. El nuevo sistema visual respalda la visión de Qloudy y potencia su presencia como actor clave en el ámbito del cloud computing y la inteligencia artificial.",
+  ""
+ ],
+ "seoTitle": "Qloudy | Branding y diseño web · Rowen",
+ "seoDescription": "Restyling, diseño web y plantillas de presentación para Qloudy, compañía de IA y tecnología cloud con sede en Sevilla.",
+ "cover": {
+  "src": "/media/693b182f5fea1e2dcce0db95_01-1600.webp",
+  "src800": "/media/693b182f5fea1e2dcce0db95_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Qloudy"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/693b1837267d123171f7e222_02-1600.webp",
+    "src800": "/media/693b1837267d123171f7e222_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1833267d123171f7e02e_03-1600.webp",
+    "src800": "/media/693b1833267d123171f7e02e_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1832e7e9c11fca03ba57_04-1600.webp",
+    "src800": "/media/693b1832e7e9c11fca03ba57_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b183320b2d4f2aed7c39f_05-1600.webp",
+    "src800": "/media/693b183320b2d4f2aed7c39f_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "nucleos",
+  "brokian"
+ ],
+ "order": 6
+}

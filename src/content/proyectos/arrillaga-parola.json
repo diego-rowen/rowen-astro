@@ -1,0 +1,93 @@
+{
+ "title": "Arrillaga Parola",
+ "year": "2021",
+ "location": "Santa Fe, Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Arquitectura colectiva.",
+ "description": [
+  "Con más de 20 años de trayectoria, Arrillaga Parola, unos de los estudios más reconocidos de la ciudad de Santa Fe, Argentina nos encomendó consolidar su vasta experiencia y los valores que han guiado su esencia arquitectónica desde una nueva identidad de marca y el desarrollo de su sitio web.",
+  "Potenciar su sentido de integración y equipo, y transmitir su desempeño integral y profesional que los caracteriza han sido las premisas del proyecto. Desde el concepto de lo colectivo y la suma como medios para enriquecer y dar valor a los proyectos hemos desarrollado esta nueva identidad, minimalista, pura y atemporal, que acompañara la proyección del estudio y lo prepara para nuevos mercados.",
+  ""
+ ],
+ "seoTitle": "Arrillaga Parola | Branding y diseño web · Rowen",
+ "seoDescription": "Nueva identidad y sitio web para Arrillaga Parola, estudio de arquitectura con más de 20 años de trayectoria en Santa Fe, Argentina.",
+ "cover": {
+  "src": "/media/656a14f40f77a09f60e6fd96_AP-01-1600.webp",
+  "src800": "/media/656a14f40f77a09f60e6fd96_AP-01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Arrillaga Parola"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656a14ff62927c4fd0e8e623_AP-02-1600.webp",
+    "src800": "/media/656a14ff62927c4fd0e8e623_AP-02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1500c7d81a307d0593b4_AP-03-1600.webp",
+    "src800": "/media/656a1500c7d81a307d0593b4_AP-03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a14ffd2d9448b99caccfc_AP-04-1600.webp",
+    "src800": "/media/656a14ffd2d9448b99caccfc_AP-04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a14ff2c945137ffef3074_AP-06-1600.webp",
+    "src800": "/media/656a14ff2c945137ffef3074_AP-06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/656a1505e6d47d1ba54eb747_AP-09-1600.webp",
+    "src800": "/media/656a1505e6d47d1ba54eb747_AP-09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a150612e231f60ba69dea_AP-10-1600.webp",
+    "src800": "/media/656a150612e231f60ba69dea_AP-10-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1505fc7bcc74cad800fb_AP-12-1600.webp",
+    "src800": "/media/656a1505fc7bcc74cad800fb_AP-12-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a15050d7861590b473599_AP-13-1600.webp",
+    "src800": "/media/656a15050d7861590b473599_AP-13-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "lbt",
+  "dambolena"
+ ],
+ "order": 35
+}

@@ -1,0 +1,92 @@
+{
+ "title": "Cima",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Naming"
+ ],
+ "subtitle": "Abasteciendo la construcción.",
+ "description": [
+  "Cima es una empresa en etapa de creación que nace con el objetivo de abastecer y suministrar materiales a todo el espectro del mercado constructivo con el aporte de recursos de alta calidad, precios competitivos y rápida expedición.",
+  "Nuestro trabajo, desde la determinación del Naming hasta el desarrollo de su identidad se basó en transmitir la idea de socio estratégico y convertir a Cima en un aliado para todo aquel que busque abastecer su construcción en todas las escalas.",
+  ""
+ ],
+ "seoTitle": "Cima | Branding y diseño web · Rowen",
+ "seoDescription": "Naming e identidad de marca para Cima, empresa argentina de abastecimiento de materiales para la construcción.",
+ "cover": {
+  "src": "/media/6569f487d9efbc68986ba30c_Slide_16_9_-_17-1600.webp",
+  "src800": "/media/6569f487d9efbc68986ba30c_Slide_16_9_-_17-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Cima"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6569f49bc59c7d8dec4d1ae7_Slide_16_9_-_18-1600.webp",
+    "src800": "/media/6569f49bc59c7d8dec4d1ae7_Slide_16_9_-_18-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f49c6ad8053ae2eb47f7_Slide_16_9_-_19-1600.webp",
+    "src800": "/media/6569f49c6ad8053ae2eb47f7_Slide_16_9_-_19-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f49c3121c27892690d2d_Slide_16_9_-_20-1600.webp",
+    "src800": "/media/6569f49c3121c27892690d2d_Slide_16_9_-_20-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f49c66ef06754f2e5dc5_Slide_16_9_-_21-1600.webp",
+    "src800": "/media/6569f49c66ef06754f2e5dc5_Slide_16_9_-_21-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6569f487d9efbc68986ba30c_Slide_16_9_-_17-1600.webp",
+    "src800": "/media/6569f487d9efbc68986ba30c_Slide_16_9_-_17-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f4b20dcd286abc2a047e_Slide_16_9_-_22-1600.webp",
+    "src800": "/media/6569f4b20dcd286abc2a047e_Slide_16_9_-_22-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f4b20ea3942ac709f19e_Slide_16_9_-_23-1600.webp",
+    "src800": "/media/6569f4b20ea3942ac709f19e_Slide_16_9_-_23-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f4b1163d897250d7a092_Slide_16_9_-_24-1600.webp",
+    "src800": "/media/6569f4b1163d897250d7a092_Slide_16_9_-_24-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "arcam",
+  "vertice"
+ ],
+ "order": 32
+}

@@ -1,0 +1,39 @@
+---
+import Media from "../Media.astro";
+import { withBase } from "@/consts.ts";
+interface Props {
+  title: string;
+  category: string;
+  cover: { src: string; src800: string; width: number; height: number };
+}
+const { title, category, cover } = Astro.props;
+---
+
+<header class="article-hero_wrap">
+  <div class="site-padding"><div class="container-wide"><div class="section-pad-xl">
+    <div class="article-hero_head measure-l mx-auto" data-reveal>
+      <nav class="article-hero_crumbs" aria-label="Migas de pan">
+        <a href={withBase("/blog/")}>Blog</a>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span aria-current="page">{category}</span>
+      </nav>
+      <h1 class="article-hero_title">{title}</h1>
+    </div>
+    <div class="article-hero_media">
+      <Media class="article-hero_image" image={cover} alt="" sizes="(min-width: 1400px) 1280px, 92vw" eager />
+    </div>
+  </div></div></div>
+</header>
+
+<style is:global>
+.article-hero_head{display:flex;flex-direction:column;align-items:flex-start;margin-bottom:var(--space-xxl)}
+.article-hero_crumbs{display:flex;align-items:center;gap:.5rem;margin-bottom:1.5rem;font-family:Suisseintl,sans-serif;font-size:1rem}
+.article-hero_crumbs a{color:var(--black);text-decoration:none}
+.article-hero_crumbs span{font-weight:600}
+.article-hero_title{margin:0 0 3rem;font-family:Suisseintl,sans-serif;font-size:3rem;font-weight:600;line-height:1.2;letter-spacing:-.06rem}
+.article-hero_media{position:relative;overflow:hidden;border-radius:1.375rem;aspect-ratio:2/1}
+.article-hero_image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media screen and (max-width:991px){.article-hero_title{font-size:2.75rem}.article-hero_media{aspect-ratio:16/9}}
+@media screen and (max-width:767px){.article-hero_title{font-size:2.25rem}}
+@media screen and (max-width:479px){.article-hero_title{font-size:2rem}.article-hero_media{aspect-ratio:auto;height:15rem}}
+</style>

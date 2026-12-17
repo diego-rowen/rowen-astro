@@ -1,0 +1,33 @@
+---
+interface Props { title?: string; text: string }
+const { title, text } = Astro.props;
+---
+
+{text && (
+  <section class="project-text_wrap bg-gray">
+    <div class="site-padding"><div class="container-wide"><div class="section-pad-l">
+      <div class:list={["project-text_grid", { "is-single": !title }]}>
+        {title && <h2 class="project-text_title" data-reveal>{title}</h2>}
+        <p class="project-text_body" data-reveal>{text}</p>
+      </div>
+    </div></div></div>
+  </section>
+)}
+
+<style is:global>
+.project-text_grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem 5rem;align-items:start}
+.project-text_grid.is-single{grid-template-columns:minmax(0,35rem);justify-content:center}
+.project-text_title{margin:0;font-family:Suisseintl,sans-serif;font-size:3rem;font-weight:600;line-height:1.2;letter-spacing:-.06rem}
+.project-text_body{margin:0;font-family:Suisseintl,sans-serif;font-size:1.125rem;line-height:1.5}
+@media screen and (max-width:991px){
+.project-text_grid{column-gap:3rem;row-gap:2rem;grid-template-columns:.75fr 1.25fr}
+.project-text_grid.is-single{grid-template-columns:minmax(0,35rem)}
+.project-text_title{font-size:2.75rem}
+}
+@media screen and (max-width:767px){
+.project-text_grid,.project-text_grid.is-single{grid-template-columns:1fr;gap:1.25rem}
+.project-text_title{font-size:2.25rem}
+.project-text_body{font-size:1rem}
+}
+@media screen and (max-width:479px){.project-text_title{font-size:2rem}}
+</style>

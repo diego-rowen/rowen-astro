@@ -1,0 +1,40 @@
+---
+import Media from "../Media.astro";
+interface Props {
+  title: string;
+  year: string;
+  location: string;
+  tags: string[];
+  cover: { src: string; src800: string; width: number; height: number; alt: string };
+}
+const { title, year, location, tags, cover } = Astro.props;
+---
+
+<header class="project-hero_wrap">
+  <div class="site-padding"><div class="container-wide"><div class="section-pad-xl">
+    <div class="project-hero_head" data-reveal>
+      <h1 class="type-display mb-s">{title}</h1>
+      {year && <p class="project-hero_meta">{year}</p>}
+      {location && <p class="project-hero_meta">{location}</p>}
+      {tags.length > 0 && (
+        <ul class="project-hero_tags">{tags.map((t) => <li class="tag">{t}</li>)}</ul>
+      )}
+    </div>
+    <div class="project-hero_media" data-reveal>
+      <Media class="project-hero_image" image={cover} alt={cover.alt} sizes="(min-width: 1400px) 1280px, 92vw" eager />
+    </div>
+  </div></div></div>
+</header>
+
+<style is:global>
+.project-hero_head{margin-bottom:var(--space-xxl)}
+.project-hero_meta{margin:0;font-family:Suisseintl,sans-serif;font-size:1rem;color:var(--gray-2)}
+.project-hero_tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.project-hero_media{border-radius:.75rem;overflow:hidden}
+.project-hero_image{display:block;width:100%;height:auto}
+@media screen and (max-width:479px){
+.project-hero_media{height:15rem}
+.project-hero_image{height:100%;object-fit:cover}
+.project-hero_tags{margin-top:.5rem}
+}
+</style>

@@ -1,0 +1,16 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+import BlogLista from "@/components/rowen/blog/BlogLista.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+---
+
+<Layout
+  bodyClass=""
+  title="Blog de branding y diseño web | Rowen"
+  description="Artículos sobre branding, identidad de marca y diseño web para empresas que quieren crecer."
+  schemaType="CollectionPage"
+  breadcrumbs={[{ name: "Blog", path: "/blog" }]}
+>
+  <BlogLista />
+  <CtaFinal />
+</Layout>

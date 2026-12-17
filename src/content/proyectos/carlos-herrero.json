@@ -1,0 +1,62 @@
+{
+ "title": "Carlos Herrero",
+ "year": "2021",
+ "location": "España.",
+ "tags": [
+  "Identidad"
+ ],
+ "subtitle": "Herencia relojera.",
+ "description": [
+  "Carlos Herrero, una de las relojerías más emblemáticas e históricas de la ciudad de Santander en Cantabria, España.",
+  "Una nueva identidad de Marca refinada y sutil, que logra retomar su historia y los valores de más de cuatro generaciones de relojeros para volcarlos en una propuesta tan sofisticada como actual.",
+  ""
+ ],
+ "seoTitle": "Carlos Herrero | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad de marca para Carlos Herrero, una de las relojerías más emblemáticas e históricas de Santander, Cantabria.",
+ "cover": {
+  "src": "/media/6560baecf029f637ae78cb80_63488656da78a2661b69f130_portadav2-1600.webp",
+  "src800": "/media/6560baecf029f637ae78cb80_63488656da78a2661b69f130_portadav2-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Carlos Herrero"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6569f547b9828102bc7a3cda_Carlos-herrero-1-1600.webp",
+    "src800": "/media/6569f547b9828102bc7a3cda_Carlos-herrero-1-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f5460ea3942ac70a7d62_Carlos-herrero-2-1600.webp",
+    "src800": "/media/6569f5460ea3942ac70a7d62_Carlos-herrero-2-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f547804a86cffd805a6c_Carlos-herrero-3-1600.webp",
+    "src800": "/media/6569f547804a86cffd805a6c_Carlos-herrero-3-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f547d6927a0e1f5fc3de_CH-portada-1600.webp",
+    "src800": "/media/6569f547d6927a0e1f5fc3de_CH-portada-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "lobo",
+  "dimasa"
+ ],
+ "order": 33
+}

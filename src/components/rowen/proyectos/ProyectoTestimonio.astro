@@ -1,0 +1,26 @@
+---
+interface Props { quote: string; name: string; role: string }
+const { quote, name, role } = Astro.props;
+---
+
+<section class="project-quote_wrap bg-black text-white">
+  <div class="site-padding"><div class="container-wide"><div class="section-pad-l">
+    <figure class="project-quote_figure mx-auto text-center" data-reveal>
+      <blockquote class="project-quote_text"><p>{quote}</p></blockquote>
+      <figcaption class="project-quote_author">
+        <span class="project-quote_name">{name}</span>
+        <span class="project-quote_role">{role}</span>
+      </figcaption>
+    </figure>
+  </div></div></div>
+</section>
+
+<style is:global>
+.project-quote_figure{max-width:48rem;margin-top:0;margin-bottom:0;display:flex;flex-direction:column;align-items:center}
+.project-quote_text{margin:2rem 0 1.5rem}
+.project-quote_text p{margin:0;font-family:Suisseintl,sans-serif;font-size:1.5rem;font-weight:600;line-height:1.4;letter-spacing:-.01rem}
+.project-quote_author{display:flex;flex-direction:column;margin:0;text-align:center}
+.project-quote_name{font-family:Suisseintl,sans-serif;font-size:1rem;font-weight:600}
+.project-quote_role{font-family:Suisseintl,sans-serif;font-size:1rem}
+@media screen and (max-width:991px){.project-quote_text p{font-size:1.25rem}}
+</style>

@@ -1,0 +1,71 @@
+---
+import Media from "../Media.astro";
+interface Props { images: { src: string; src800: string; width: number; height: number }[]; title: string }
+const { images, title } = Astro.props;
+---
+
+{images.length > 0 && (
+  <section class="project-gallery_wrap bg-gray" data-gallery aria-label={`Galería de ${title}`}>
+    <div class="project-gallery_sticky">
+      <ul class="project-gallery_track">
+        {images.map((img, i) => (
+          <li class="project-gallery_item">
+            <Media class="project-gallery_image" image={img} alt={`${title}, imagen ${i + 1}`} sizes="(max-width: 767px) 90vw, 80vw" />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<style is:global>
+.project-gallery_sticky{display:flex;align-items:center;min-height:100vh;overflow-x:auto;padding:0 5%;scrollbar-width:none}
+.project-gallery_sticky::-webkit-scrollbar{display:none}
+.project-gallery_track{display:flex;gap:2rem;margin:0;padding:0;list-style:none;will-change:transform}
+.project-gallery_item{flex:none;width:80vw;border-radius:.75rem;overflow:hidden}
+.project-gallery_image{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover}
+/* Con JavaScript la galería se desplaza horizontalmente mientras se baja la página. */
+.project-gallery_wrap.is-scrolling{height:var(--gallery-height)}
+.project-gallery_wrap.is-scrolling .project-gallery_sticky{position:sticky;top:0;height:100vh;min-height:0;overflow:hidden}
+.project-gallery_wrap.is-scrolling .project-gallery_track{transform:translate3d(var(--gallery-x,0),0,0)}
+@media screen and (max-width:767px){
+.project-gallery_track{gap:1.5rem}
+.project-gallery_item{width:90vw}
+.project-gallery_image{aspect-ratio:4/3}
+}
+@media screen and (max-width:479px){.project-gallery_track{gap:.75rem}}
+@media (prefers-reduced-motion:reduce){.project-gallery_wrap.is-scrolling{height:auto}.project-gallery_wrap.is-scrolling .project-gallery_sticky{position:static;height:auto;min-height:100vh;overflow-x:auto}.project-gallery_wrap.is-scrolling .project-gallery_track{transform:none}}
+</style>
+
+<script>
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((wrap) => {
+    if (reduce) return;
+    const sticky = wrap.querySelector<HTMLElement>(".project-gallery_sticky")!;
+    const track = wrap.querySelector<HTMLElement>(".project-gallery_track")!;
+    let max = 0;
+    let dist = 0;
+    const measure = () => {
+      const pad = parseFloat(getComputedStyle(sticky).paddingLeft) * 2;
+      max = Math.max(0, track.scrollWidth + pad - innerWidth);
+      dist = Math.min(max, innerHeight * 1.5);
+      wrap.style.setProperty("--gallery-height", `${innerHeight + dist}px`);
+    };
+    const update = () => {
+      const top = wrap.getBoundingClientRect().top;
+      const p = Math.min(1, Math.max(0, -top / Math.max(1, dist)));
+      wrap.style.setProperty("--gallery-x", `${-p * max}px`);
+    };
+    wrap.classList.add("is-scrolling");
+    measure();
+    update();
+    let ticking = false;
+    addEventListener("scroll", () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => { update(); ticking = false; });
+    }, { passive: true });
+    addEventListener("resize", () => { measure(); update(); });
+    wrap.querySelectorAll("img").forEach((i) => i.addEventListener("load", () => { measure(); update(); }));
+  });
+</script>

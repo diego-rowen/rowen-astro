@@ -426,3 +426,6 @@ h1{font-size: 2.5rem;}
 .measure-custom.is-home{width: 20rem;}
 }
 
+
+/* Elementos que aparecen al entrar en pantalla (ver RowenLayout). Sin JavaScript se muestran siempre. */
+@media (scripting: enabled){[data-reveal]{opacity:0}}

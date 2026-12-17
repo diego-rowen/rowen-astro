@@ -1,0 +1,63 @@
+{
+ "title": "Gran Tórtola",
+ "year": "2022",
+ "location": "Argentina.",
+ "tags": [
+  "Naming",
+  "Identidad"
+ ],
+ "subtitle": "Volver reconvertido.",
+ "description": [
+  "Gran Tórtola es un desarrollo inmobiliario que se conforma de apartamentos tipo loft, oficinas y comercios. Nuestro trabajo fue dotar al proyecto de identidad, desde su naming hasta el desarrollo de su imagen.",
+  "Con un estilo industrial refinado y una paleta cromática tan vanguardista como disruptiva hemos generado toda la comunicación del mismo, que busca potenciar la comercialización y poner en valor la refuncionalización del antiguo edificio sobre el que se alza.",
+  ""
+ ],
+ "seoTitle": "Gran Tórtola | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad y desarrollo web para Gran Tórtola, desarrollo inmobiliario de lofts, oficinas y comercios en Argentina.",
+ "cover": {
+  "src": "/media/6569ea28679fa41fcf397d83_Slide_16_9_-_61-1600.webp",
+  "src800": "/media/6569ea28679fa41fcf397d83_Slide_16_9_-_61-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Gran Tórtola"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6569ea3081479161b3322dac_Slide_16_9_-_62-1600.webp",
+    "src800": "/media/6569ea3081479161b3322dac_Slide_16_9_-_62-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569ea3092c60ae492ae7197_Slide_16_9_-_63-1600.webp",
+    "src800": "/media/6569ea3092c60ae492ae7197_Slide_16_9_-_63-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569ea304c38a4ede2150cbd_Slide_16_9_-_64-1600.webp",
+    "src800": "/media/6569ea304c38a4ede2150cbd_Slide_16_9_-_64-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569ea3012cd3aed30005181_Slide_16_9_-_65-1600.webp",
+    "src800": "/media/6569ea3012cd3aed30005181_Slide_16_9_-_65-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "alem-park",
+  "balconada"
+ ],
+ "order": 30
+}

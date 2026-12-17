@@ -1,0 +1,93 @@
+{
+ "title": "Nucleos",
+ "year": "2024",
+ "location": "Santiago de chile, Chile",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Empresa de Tecnología IoT",
+ "description": [
+  "Núcleos es una empresa tecnológica especializada en el desarrollo de chips para productos IoT, integrando inteligencia artificial para lograr procesos más específicos y eficientes. En su camino hacia el posicionamiento en el mercado, la compañía ha decidido dar el paso fundamental de construir su Identidad de Marca. Desde Rowen® Brand Agency, asumimos con entusiasmo este desafío, y nos enorgullece presentar el resultado de nuestro trabajo.",
+  "La propuesta de identidad se centra en comunicar el entusiasmo, la solidez y la trayectoria que definen a Núcleos. A nivel visual, se toma como punto de partida la morfología de la letra “N”, trabajándola desde el concepto de “núcleo” como elemento esencial y articulador. A partir de esta base conceptual, desarrollamos un sistema visual innovador y distintivo que traduce los valores de la marca y la posiciona de manera efectiva. El universo gráfico propuesto dialoga con el entorno tecnológico de la empresa, destacando su dinamismo, conexión y visión de futuro.",
+  ""
+ ],
+ "seoTitle": "Nucleos | Branding y diseño web · Rowen",
+ "seoDescription": "Branding, diseño y desarrollo web para Núcleos, empresa tecnológica de Santiago de Chile que desarrolla chips con IA para productos IoT.",
+ "cover": {
+  "src": "/media/68090ae797121582b83e48b7_01-1600.webp",
+  "src800": "/media/68090ae797121582b83e48b7_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Nucleos"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/68090af429c4b2ac6193c95c_02-1600.webp",
+    "src800": "/media/68090af429c4b2ac6193c95c_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/68090af56c538aa24c692b05_03-1600.webp",
+    "src800": "/media/68090af56c538aa24c692b05_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/68090af5ec5dd447f0efdfcd_04-1600.webp",
+    "src800": "/media/68090af5ec5dd447f0efdfcd_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/68090af56c538aa24c692af4_05-1600.webp",
+    "src800": "/media/68090af56c538aa24c692af4_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/68090af9071d60478e849dcd_06-1600.webp",
+    "src800": "/media/68090af9071d60478e849dcd_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/68090af94526409e419ccaa7_07-1600.webp",
+    "src800": "/media/68090af94526409e419ccaa7_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/68090af94526409e419cca96_08-1600.webp",
+    "src800": "/media/68090af94526409e419cca96_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/68090af9ec5dd447f0efe32b_09-1600.webp",
+    "src800": "/media/68090af9ec5dd447f0efe32b_09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "aphiniti",
+  "onterra"
+ ],
+ "order": 10
+}

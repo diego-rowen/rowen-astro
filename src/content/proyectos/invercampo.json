@@ -1,0 +1,93 @@
+{
+ "title": "Invercampo",
+ "year": "2022",
+ "location": "Argentina",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "La fuerza del campo a favor de tu economía.",
+ "description": [
+  "La unidad de negocio Invercampo creada por el grupo Santa María, busca llevar al negocio de capitales una nueva forma de invertir. Esta unidad propone un amplio abanico de opciones de inversión para hacer crecer capitales a partir de divisas agropecuarias.",
+  "La creación de su identidad de marca en carácter de producto debía guardar relaciones con su empresa madre Santa María y al mismo tiempo contar con su propia micro-identidad permitiéndole trabajar de manera independiente para poder dar respuesta a sus diferentes líneas de acción.",
+  ""
+ ],
+ "seoTitle": "Invercampo | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad y desarrollo web para Invercampo, la unidad de inversiones del grupo Santa María basada en divisas agropecuarias.",
+ "cover": {
+  "src": "/media/656458afbdabeafc163f247d_Slide_16_9_-_44-1600.webp",
+  "src800": "/media/656458afbdabeafc163f247d_Slide_16_9_-_44-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Invercampo"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656458c7941feac340f96c76_Slide_16_9_-_45-1600.webp",
+    "src800": "/media/656458c7941feac340f96c76_Slide_16_9_-_45-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656458c642b122e97b63f651_Slide_16_9_-_46-1600.webp",
+    "src800": "/media/656458c642b122e97b63f651_Slide_16_9_-_46-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656458c6f8daf7d8d30687c3_Slide_16_9_-_47-1600.webp",
+    "src800": "/media/656458c6f8daf7d8d30687c3_Slide_16_9_-_47-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1d44138520c26f6726bc_1486-1600.webp",
+    "src800": "/media/656a1d44138520c26f6726bc_1486-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/656458ca9f188151bbd26010_Slide_16_9_-_48-1600.webp",
+    "src800": "/media/656458ca9f188151bbd26010_Slide_16_9_-_48-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656458cbe959b0b9f91c38cd_Slide_16_9_-_49-1600.webp",
+    "src800": "/media/656458cbe959b0b9f91c38cd_Slide_16_9_-_49-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656458cbbdabeafc163f329c_Slide_16_9_-_132-1600.webp",
+    "src800": "/media/656458cbbdabeafc163f329c_Slide_16_9_-_132-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1d4d6042cd5fcd74d107_1487-1600.webp",
+    "src800": "/media/656a1d4d6042cd5fcd74d107_1487-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "santa-maria",
+  "cima"
+ ],
+ "order": 28
+}

@@ -1,0 +1,92 @@
+{
+ "title": "Tappea",
+ "year": "2024",
+ "location": "España",
+ "tags": [
+  "Naming",
+  "Identidad"
+ ],
+ "subtitle": "Empresa SAAS de Hostelería",
+ "description": [
+  "Tappea es una empresa SaaS del sector hostelero con sede en Girona, creada para simplificar y optimizar el proceso de pago móvil a través de códigos QR. En su lanzamiento al mercado, la compañía apuesta por una identidad sólida y memorable que exprese su carácter innovador y su propuesta de valor. Desde Rowen® Brand Agency desarrollamos el naming, la identidad de marca, la animación, la style guide y el sistema ilustrativo, guiando la construcción de una marca audaz, accesible y preparada para escalar.",
+  "El sistema visual propuesto combina la frescura del universo gastronómico con la claridad del entorno tecnológico, dando como resultado una identidad dinámica y cercana. Colores vibrantes, tipografías amigables y gestualidades inspiradas en interacciones táctiles refuerzan la naturaleza intuitiva de la plataforma, creando una experiencia visual coherente que impulsa el posicionamiento de Tappea dentro del sector hospitality-tech.",
+  ""
+ ],
+ "seoTitle": "Tappea | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad, animación y style guide web para Tappea, SaaS de pago móvil con QR para hostelería con sede en Girona.",
+ "cover": {
+  "src": "/media/693b10c964e1a49ff778f8e5_01-1600.webp",
+  "src800": "/media/693b10c964e1a49ff778f8e5_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Tappea"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/693b10d6508cb6e014f07ee0_02-1600.webp",
+    "src800": "/media/693b10d6508cb6e014f07ee0_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b10d5508cb6e014f07e18_03-1600.webp",
+    "src800": "/media/693b10d5508cb6e014f07e18_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b10d514c9cc537c26b10a_04-1600.webp",
+    "src800": "/media/693b10d514c9cc537c26b10a_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b10d6e08c5c8336536015_05-1600.webp",
+    "src800": "/media/693b10d6e08c5c8336536015_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/693b10e631e2fad9049c2360_06-1600.webp",
+    "src800": "/media/693b10e631e2fad9049c2360_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b10e69fe6c81fdbca8c60_07-1600.webp",
+    "src800": "/media/693b10e69fe6c81fdbca8c60_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b10e5005e17cba11b6ef6_08-1600.webp",
+    "src800": "/media/693b10e5005e17cba11b6ef6_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b10e76794b1a9665e83a8_09-1600.webp",
+    "src800": "/media/693b10e76794b1a9665e83a8_09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "ruters",
+  "umami"
+ ],
+ "order": 8
+}

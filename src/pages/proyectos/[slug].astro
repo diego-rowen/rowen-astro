@@ -1,0 +1,55 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@/layouts/RowenLayout.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+import ProyectoHero from "@/components/rowen/proyectos/ProyectoHero.astro";
+import ProyectoTexto from "@/components/rowen/proyectos/ProyectoTexto.astro";
+import ProyectoGaleria from "@/components/rowen/proyectos/ProyectoGaleria.astro";
+import ProyectoTestimonio from "@/components/rowen/proyectos/ProyectoTestimonio.astro";
+import ProyectosRelacionados from "@/components/rowen/ProyectosRelacionados.astro";
+import { CANONICAL_ORIGIN } from "@/consts.ts";
+
+export async function getStaticPaths() {
+  const proyectos = await getCollection("proyectos");
+  return proyectos.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const d = p.data;
+const [g1, g2] = d.gallery;
+const url = `${CANONICAL_ORIGIN.replace(/\/$/, "")}/proyectos/${p.id}`;
+---
+
+<Layout
+  bodyClass=""
+  title={d.seoTitle}
+  description={d.seoDescription}
+  image={d.cover.src}
+  breadcrumbs={[{ name: "Proyectos", path: "/proyectos" }, { name: d.title, path: `/proyectos/${p.id}` }]}
+  schema={{
+    mainEntity: {
+      "@type": "CreativeWork",
+      "@id": `${url}#project`,
+      name: d.title,
+      description: d.seoDescription,
+      image: new URL(d.cover.src, CANONICAL_ORIGIN).href,
+      creator: { "@id": `${new URL("/", CANONICAL_ORIGIN).href.replace(/\/$/, "")}/#organization` },
+      ...(d.year && { dateCreated: d.year }),
+      ...(d.location && { locationCreated: d.location.replace(/\.$/, "") }),
+      keywords: d.tags.join(", "),
+    },
+  }}
+>
+  <ProyectoHero title={d.title} year={d.year} location={d.location} tags={d.tags} cover={d.cover} />
+  <ProyectoTexto title={d.subtitle} text={d.description[0]} />
+  <ProyectoGaleria images={g1} title={d.title} />
+  <ProyectoTexto text={d.description[1]} />
+  <ProyectoGaleria images={g2} title={d.title} />
+  <ProyectoTexto text={d.description[2]} />
+  {d.testimonial && <ProyectoTestimonio {...d.testimonial} />}
+  <ProyectosRelacionados
+    slugs={d.related}
+    heading="Proyectos relacionados"
+    sub="Desde pequeños, medianos a grandes clientes, aplicamos siempre nuestra pasión y compromiso."
+  />
+  <CtaFinal />
+</Layout>

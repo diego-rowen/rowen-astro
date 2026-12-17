@@ -1,0 +1,64 @@
+{
+ "title": "Balconada",
+ "year": "2022",
+ "location": "Salta, Argentina.",
+ "tags": [
+  "Naming",
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Vivir entre el cielo y la tierra.",
+ "description": [
+  "Balconada es un desarrollo de Condominios ubicado en la localidad de Vaqueros, Salta, Argentina. Desde el concepto de lo puro en su máxima expresión, hablar de cielo y tierra, de confort y de conexión con el entorno natural comenzamos a desarrollar la identidad madurando una idea de marca que lograra conectar un leve estilo western desde una propuesta actual y sofisticada.",
+  "",
+  ""
+ ],
+ "seoTitle": "Balconada | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad y desarrollo web para Balconada, desarrollo de condominios en Vaqueros, Salta, Argentina.",
+ "cover": {
+  "src": "/media/656a191e3ed946f38d606397_0-1600.webp",
+  "src800": "/media/656a191e3ed946f38d606397_0-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Balconada"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656a192462927c4fd0ebb99a_1-1600.webp",
+    "src800": "/media/656a192462927c4fd0ebb99a_1-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a19249272259ec83291ad_2-1600.webp",
+    "src800": "/media/656a19249272259ec83291ad_2-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1924e362241a18e6819e_3-1600.webp",
+    "src800": "/media/656a1924e362241a18e6819e_3-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1925143a321a6b4e4ef0_4-1600.webp",
+    "src800": "/media/656a1925143a321a6b4e4ef0_4-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "alem-park",
+  "gran-tortola"
+ ],
+ "order": 38
+}

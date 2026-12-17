@@ -1,0 +1,31 @@
+{
+ "title": "Descubre nuestro proceso para el Diseño y Desarrollo de Sitios Web",
+ "category": "Desarrollo Web",
+ "date": "2023-12-27",
+ "seoTitle": "Proceso de diseño y desarrollo de sitios web | Rowen",
+ "seoDescription": "Las etapas que sigue Rowen para diseñar y desarrollar sitios web que unen estrategia, funcionalidad y estética en una experiencia digital única.",
+ "cover": {
+  "src": "/media/658c4b2523ee3a398170e203_Blog6-1600.webp",
+  "src800": "/media/658c4b2523ee3a398170e203_Blog6-800.webp",
+  "width": 1312,
+  "height": 600,
+  "alt": ""
+ },
+ "intro": "Sumérgete en nuestro proceso estrategico/creativo mientras te guiaremos a través de las etapas cuidadosamente estructuradas que utilizamos para diseñar y desarrollar sitios web impactantes. Cada fase está diseñada para fusionar funcionalidad y estética en una experiencia digital única.",
+ "bodyImage": {
+  "src": "/media/658c4b7786303d8f3acfc143_Blog6.1-1600.webp",
+  "src800": "/media/658c4b7786303d8f3acfc143_Blog6.1-800.webp",
+  "width": 768,
+  "height": 400,
+  "alt": "Maquetado web"
+ },
+ "caption": "Maquetado web",
+ "body": "<h6>Etapa de Diseño<br/></h6><p><strong>1. Recopilación de Información</strong><br/><br/>Iniciamos con la recopilación de información. Entendemos las necesidades del cliente, su audiencia y sus objetivos comerciales. Cada detalle cuenta en la creación de una experiencia web significativa.<br/><strong><br/>2. Determinación de Objetivos del Sitio</strong><br/><br/>Definimos claramente los objetivos del sitio. Ya sea informar, vender o interactuar, esta fase establece el tono para el diseño y desarrollo subsiguientes.<br/><br/><strong>3. Diseño de Estructura de Navegación (Wireframes)</strong><br/><br/>Antes de la estética, establecemos la arquitectura. Creamos wireframes que delinean la estructura de navegación, asegurando una experiencia intuitiva y fluida.<br/><br/><strong>4. Refinamiento y Optimización de Información</strong><br/><br/>Afinamos la información y el contenido relevante para transmitir el mensaje de manera efectiva. La simplicidad se encuentra con la claridad en esta fase.<br/><br/><strong>5. Diseño Web (Desktop y Mobile)</strong><br/><br/>Diseñamos la interfaz tanto para versiones desktop como mobile, adaptándonos a las diversas plataformas que los usuarios pueden utilizar.<br/><br/><strong>6. Diseño de Elementos Visuales</strong><br/><br/>Cada detalle visual es considerado y diseñado con cuidado para crear una identidad única que resuene con la marca.<br/><br/><strong>7. Creación de Maqueta Navegable y Diseño UX/UI en Figma</strong><br/><br/>Utilizamos la plataforma Figma para crear maquetas navegables y refinar el diseño UX/UI, asegurando coherencia y funcionalidad.<br/></p><h6>Etapa de Desarrollo<br/></h6><p><strong>8. Desarrollo de Sitio y Plataforma</strong><br/><br/>Con el diseño aprobado, pasamos a la etapa de desarrollo. Creamos el sitio en la plataforma definida, ya sea Wordpress, Webflow, Framer o una solución personalizada.<br/><strong><br/>9. Integración de Módulos y Testeo</strong><br/><br/>Integramos módulos de multilenguaje, funcionalidades específicas y realizamos pruebas exhaustivas para garantizar el funcionamiento óptimo del sitio.<br/><strong><br/>10. Optimización y Configuración SEO</strong><br/><br/>Optimizamos la estructura y contenido del sitio para el SEO, asegurando una presencia fuerte en los motores de búsqueda.<br/><br/><strong>11. Producción y Envío de Video Instructivo</strong><br/><br/>Como toque final, producimos un video instructivo que guía al cliente a través del funcionamiento y la gestión del sitio, asegurándonos de que estén equipados para aprovechar al máximo su nueva presencia digital.</p>",
+ "conclusion": "En Rowen, no simplemente diseñamos y desarrollamos sitios web; creamos experiencias digitales inmersivas que reflejan la esencia única de cada marca. Desde la meticulosa recopilación de información hasta la entrega de un sitio funcional y estéticamente sorprendente, cada paso es un compromiso con la excelencia.",
+ "related": [
+  "anesfe",
+  "alem-park"
+ ],
+ "relatedHeading": "Te invitamos a explorar algunos de nuestros casos de éxito",
+ "relatedSub": "Te invitamos a explorar nuestra cartera diversa de proyectos web que han transformado la presencia en línea de nuestros clientes."
+}

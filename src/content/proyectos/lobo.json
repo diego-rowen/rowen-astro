@@ -1,0 +1,91 @@
+{
+ "title": "Lobo",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad"
+ ],
+ "subtitle": "Boost your performance.",
+ "description": [
+  "Lobo es una agencia digital de Buenos Aires, Argentina, enfocada en la creación y administración de campañas digitales que ayuda a las empresas a crecer y escalar sus negocios.",
+  "Nuestro trabajo consistió en crear su nueva imagen desde una marca que hablara de escalabilidad, crecimiento y resultados, que logrará conjugar todo su conocimiento y experiencia del sector en una identidad simple, disruptiva y de carácter digital.",
+  ""
+ ],
+ "seoTitle": "Lobo | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad de marca para Lobo, agencia digital de Buenos Aires especializada en campañas que ayudan a las empresas a crecer.",
+ "cover": {
+  "src": "/media/65645397ad2843357d316de0_Slide_16_9_-_39-1600.webp",
+  "src800": "/media/65645397ad2843357d316de0_Slide_16_9_-_39-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Lobo"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656453a2d8c6aba0080dddf5_Slide_16_9_-_40-1600.webp",
+    "src800": "/media/656453a2d8c6aba0080dddf5_Slide_16_9_-_40-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656453a224bc68d9b5612786_Slide_16_9_-_41-1600.webp",
+    "src800": "/media/656453a224bc68d9b5612786_Slide_16_9_-_41-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656453a23c985345bef68529_Slide_16_9_-_42-1600.webp",
+    "src800": "/media/656453a23c985345bef68529_Slide_16_9_-_42-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656453a26b067ac73088c6e4_Slide_16_9_-_43-1600.webp",
+    "src800": "/media/656453a26b067ac73088c6e4_Slide_16_9_-_43-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6564545ac30b464b104b2e3d_100-1600.webp",
+    "src800": "/media/6564545ac30b464b104b2e3d_100-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656454592570f4009f9fc32f_102-1600.webp",
+    "src800": "/media/656454592570f4009f9fc32f_102-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656454590f250472ee0dfc15_103-1600.webp",
+    "src800": "/media/656454590f250472ee0dfc15_103-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656454593c985345bef70979_105-1600.webp",
+    "src800": "/media/656454593c985345bef70979_105-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "brokian",
+  "apprecialo"
+ ],
+ "order": 25
+}

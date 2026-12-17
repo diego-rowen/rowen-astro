@@ -1,0 +1,92 @@
+{
+ "title": "Dambolena",
+ "year": "2021",
+ "location": "Buenos Aires, Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Empresa inmobiliaria.",
+ "description": [
+  "Dambolena, una de las empresas inmobiliarias más grandes de Buenos Aires, Argentina nos encargó el trabajo de acompañarlos en el rebranding de su imagen y el diseño de sus plataformas digitales.",
+  "Su cartera de propiedades organizada en tipologías y su calidad de atención al cliente que los caracteriza han sido la base sobre la cual hemos diseñado sus plataformas digitales, a partir de una forma distintiva de encontrar la propiedad ideal y una experiencia de usuario sumamente cálida.",
+  ""
+ ],
+ "seoTitle": "Dambolena | Branding y diseño web · Rowen",
+ "seoDescription": "Rebranding y diseño web para Dambolena, una de las inmobiliarias más grandes de Buenos Aires, Argentina.",
+ "cover": {
+  "src": "/media/6569f197bb019f3532594dc9_Slide_16_9_-_97-1600.webp",
+  "src800": "/media/6569f197bb019f3532594dc9_Slide_16_9_-_97-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Dambolena"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6569f19d6b119f05d75bf877_Slide_16_9_-_98-1600.webp",
+    "src800": "/media/6569f19d6b119f05d75bf877_Slide_16_9_-_98-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f19d2a15b1dbfb99e59f_Slide_16_9_-_99-1600.webp",
+    "src800": "/media/6569f19d2a15b1dbfb99e59f_Slide_16_9_-_99-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f19dbd0fb4e43c131ff1_Slide_16_9_-_100-1600.webp",
+    "src800": "/media/6569f19dbd0fb4e43c131ff1_Slide_16_9_-_100-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f19d017bd2ce4b914aeb_Slide_16_9_-_101-1600.webp",
+    "src800": "/media/6569f19d017bd2ce4b914aeb_Slide_16_9_-_101-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6569f1a7017bd2ce4b914f2b_Slide_16_9_-_102-1600.webp",
+    "src800": "/media/6569f1a7017bd2ce4b914f2b_Slide_16_9_-_102-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f1a7b1be89ec209e08c6_Slide_16_9_-_103-1600.webp",
+    "src800": "/media/6569f1a7b1be89ec209e08c6_Slide_16_9_-_103-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f1a74ead6bf8057899ac_Slide_16_9_-_104-1600.webp",
+    "src800": "/media/6569f1a74ead6bf8057899ac_Slide_16_9_-_104-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6569f1a7b624832b0cc84162_Slide_16_9_-_106-1600.webp",
+    "src800": "/media/6569f1a7b624832b0cc84162_Slide_16_9_-_106-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "arrillaga-parola",
+  "alem-park"
+ ],
+ "order": 31
+}

@@ -33,4 +33,6 @@ export interface SeoProps {
    * Skipped on noindex pages.
    */
   schema?: Record<string, unknown> | Record<string, unknown>[] | false;
+  /** Migas de pan de las páginas internas, de la sección al detalle (Inicio se agrega solo). */
+  breadcrumbs?: { name: string; path: string }[];
 }

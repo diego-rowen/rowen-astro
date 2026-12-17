@@ -1,0 +1,78 @@
+{
+ "title": "GO!Tecno",
+ "year": "2024",
+ "location": "Argentina",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Empresa de retail tecnológico",
+ "description": [
+  "Pensada para un público joven, moderno y digital, Go!tecno busca conectar con una audiencia que vive y respira tecnología, alineando su identidad a un estilo de vida ágil, dinámico y constantemente conectado. Desde Rowen® Brand Agency, desarrollamos la identidad de Go!tecno, una empresa de retail especializada en la venta de smartphones y pequeños electrodomésticos.",
+  "Para capturar su esencia, creamos un sistema visual basado en elementos simples, combinados con colores vibrantes y memorables. A través de la repetición y rotación de estos elementos, logramos transmitir dinamismo, energía y movimiento constante. Con esta nueva identidad, Go!tecno expresa su pasión por la tecnología y la innovación, estableciendo un vínculo visual y emocional con su audiencia: joven, digital y en permanente evolución.",
+  ""
+ ],
+ "seoTitle": "GO!Tecno | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad de marca y diseño web e-commerce para Go!tecno, retail argentino de smartphones y pequeños electrodomésticos para un público joven.",
+ "cover": {
+  "src": "/media/680909b11b4e3279f46c6d77_01-1600.webp",
+  "src800": "/media/680909b11b4e3279f46c6d77_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "GO!Tecno"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/680909e8deac7b1744b4f8f5_02-1600.webp",
+    "src800": "/media/680909e8deac7b1744b4f8f5_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/680909e8973449c5ef346087_03-1600.webp",
+    "src800": "/media/680909e8973449c5ef346087_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/680909e8dd01d2f4f4c8ac0a_04-1600.webp",
+    "src800": "/media/680909e8dd01d2f4f4c8ac0a_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/680909ec06cb387cb301ea8b_05-1600.webp",
+    "src800": "/media/680909ec06cb387cb301ea8b_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/680909ed730c4be67ee00479_06-1600.webp",
+    "src800": "/media/680909ed730c4be67ee00479_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/680909ec4452e4227b343446_07-1600.webp",
+    "src800": "/media/680909ec4452e4227b343446_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "brokian",
+  "apprecialo"
+ ],
+ "order": 11
+}

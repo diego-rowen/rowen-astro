@@ -1,0 +1,93 @@
+{
+ "title": "Dimasa",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Detrás de un gran producto, hay un gran proveedor.",
+ "description": [
+  "Dimasa es un empresa en etapa de creación que nace con el objetivo de distribuir, comercializar y proveer de materias primas a los distintos sectores gastronómicos, entre ellos panaderías, rotiserías, fábrica de pastas, sandwicherías, etc. Con gran experiencia y conocimiento del sector por parte de sus dueños que a día de hoy cuentan con un gran número de panaderías, la propuesta de dimasa busca ofrecer todo un abanico de materias primas y productos para abastecer de manera integral las necesidades de sus clientes, no solo del sector panadero sino también de las anteriormente nombradas.",
+  "La identidad de marca a desarrollar debía comunicar los valores de la empresa, variedad, logística y precios competitivos a través de una propuesta que permita transmitir sabor enmarcando la marca dentro del sector gastronómico. Al mismo tiempo, al contar con diferentes productos y materias primas se busca que sea lo suficientemente flexible para poder mostrarlos y que se sigan reconociendo dentro del mismo sistema. La solución propuesta a continuación busca a partir de una marca simple y pregnante el desarrollo de una identidad tan flexible como diferencial. Un sistema que integra tramas, elementos fotográficos y juegos tipográficos para crear un universo visual sólido y versátil acompañando a las diferentes piezas y aplicaciones.",
+  ""
+ ],
+ "seoTitle": "Dimasa | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad y desarrollo web para Dimasa, distribuidora argentina de materias primas para panaderías y el sector gastronómico.",
+ "cover": {
+  "src": "/media/65645a2426e1c228cdc9953d_Dimasa03-1600.webp",
+  "src800": "/media/65645a2426e1c228cdc9953d_Dimasa03-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Dimasa"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/65645a93f5d172ebd14c1f54_Dimasa01-1600.webp",
+    "src800": "/media/65645a93f5d172ebd14c1f54_Dimasa01-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645a93b504e2dcaa850361_Dimasa07-1600.webp",
+    "src800": "/media/65645a93b504e2dcaa850361_Dimasa07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645a93b504e2dcaa85036f_Dimasa09-1600.webp",
+    "src800": "/media/65645a93b504e2dcaa85036f_Dimasa09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645a93e0ea84080b418e5a_Dimasa05-1600.webp",
+    "src800": "/media/65645a93e0ea84080b418e5a_Dimasa05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/65645ac5b504e2dcaa852c5c_Dimasa08-1600.webp",
+    "src800": "/media/65645ac5b504e2dcaa852c5c_Dimasa08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645ac580771fa960501ff8_Dimasa10-1600.webp",
+    "src800": "/media/65645ac580771fa960501ff8_Dimasa10-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645ac56b5eb360c5d5e831_Dimasa11-1600.webp",
+    "src800": "/media/65645ac56b5eb360c5d5e831_Dimasa11-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645ac5b504e2dcaa852c59_Dimasa14-1600.webp",
+    "src800": "/media/65645ac5b504e2dcaa852c59_Dimasa14-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "invercampo",
+  "universo"
+ ],
+ "order": 29
+}

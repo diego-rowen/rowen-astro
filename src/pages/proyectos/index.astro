@@ -1,0 +1,18 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+import ProyectosPortada from "@/components/rowen/proyectos/ProyectosPortada.astro";
+import ProyectosListado from "@/components/rowen/proyectos/ProyectosListado.astro";
+import CtaFinal from "@/components/rowen/home/CtaFinal.astro";
+---
+
+<Layout
+  bodyClass=""
+  title="Proyectos de branding y diseño web | Rowen"
+  description="Proyectos reales de identidad de marca y sitios web para empresas de distintos sectores. Descubre cómo ayudamos a nuestros clientes a destacar."
+  schemaType="CollectionPage"
+  breadcrumbs={[{ name: "Proyectos", path: "/proyectos" }]}
+>
+  <ProyectosPortada />
+  <ProyectosListado />
+  <CtaFinal />
+</Layout>

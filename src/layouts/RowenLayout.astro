@@ -39,7 +39,7 @@ const { bodyClass = "body", ...seo } = Astro.props;
 <script is:inline>
 (function(){
   // Sustituye las interacciones IX2 de Webflow: revela los elementos con estado inicial oculto al entrar en pantalla.
-  var els=[].slice.call(document.querySelectorAll('[data-w-id]')).filter(function(e){return /opacity:\s*0/.test(e.getAttribute('style')||'');});
+  var els=[].slice.call(document.querySelectorAll('[data-reveal],[data-w-id]')).filter(function(e){return e.hasAttribute('data-reveal')||/opacity:\s*0/.test(e.getAttribute('style')||'');});
   if(!els.length)return;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var show=function(e){

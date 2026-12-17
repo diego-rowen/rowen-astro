@@ -1,0 +1,77 @@
+{
+ "title": "Bilke",
+ "year": "2023",
+ "location": "Bilbao, España",
+ "tags": [
+  "Identidad"
+ ],
+ "subtitle": "Movilidad sostenible y cicloturismo",
+ "description": [
+  "Bilke es una empresa de movilidad sostenible con sede en Bilbao, dedicada al cicloturismo y a ofrecer nuevas formas de recorrer y descubrir la ciudad. Su propuesta abarca visitas guiadas, alquiler y venta de bicicletas, además de servicios de taller y mantenimiento, configurando una experiencia completa para habitantes y visitantes. En un mercado en crecimiento, la marca buscaba una identidad clara y diferenciada que reflejara su espíritu local y su compromiso con una movilidad más consciente.",
+  "Desde Rowen® Brand Agency desarrollamos su identidad de marca, creando un sistema visual simple pero altamente flexible, capaz de transmitir cercanía, sostenibilidad y dinamismo. Inspirado en la energía urbana de Bilbao, el universo gráfico fue diseñado para destacar frente a la competencia y adaptarse con coherencia a todas las aplicaciones del servicio, consolidando a Bilke como una referencia dentro del cicloturismo y la movilidad sostenible en la ciudad.",
+  ""
+ ],
+ "seoTitle": "Bilke | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad visual para Bilke, empresa de movilidad sostenible y cicloturismo de Bilbao: una marca clara, local y diferenciada.",
+ "cover": {
+  "src": "/media/693b1932bb638d44cdcfb817_01-1600.webp",
+  "src800": "/media/693b1932bb638d44cdcfb817_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Bilke"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/693b193920b2d4f2aed80238_03-1600.webp",
+    "src800": "/media/693b193920b2d4f2aed80238_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1938e99b38b41d6904b8_04-1600.webp",
+    "src800": "/media/693b1938e99b38b41d6904b8_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1938361b87601d0b42fa_05-1600.webp",
+    "src800": "/media/693b1938361b87601d0b42fa_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/693b193de99b38b41d6906c0_06-1600.webp",
+    "src800": "/media/693b193de99b38b41d6906c0_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b193decd813991687be31_07-1600.webp",
+    "src800": "/media/693b193decd813991687be31_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b193cbb638d44cdcfb8e8_08-1600.webp",
+    "src800": "/media/693b193cbb638d44cdcfb8e8_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "tappea",
+  "onterra"
+ ],
+ "order": 5
+}

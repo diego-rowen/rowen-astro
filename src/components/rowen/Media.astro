@@ -1,0 +1,26 @@
+---
+// Imagen del contenido: webp propio en dos tamaños, con ancho y alto para evitar saltos de diseño.
+import { withBase } from "@/consts.ts";
+interface Props {
+  image: { src: string; src800: string; width: number; height: number };
+  alt?: string;
+  sizes?: string;
+  class?: string;
+  eager?: boolean;
+}
+const { image, alt = "", sizes = "100vw", class: className, eager = false } = Astro.props;
+const small = Math.min(800, image.width);
+---
+
+<img
+  class={className}
+  src={withBase(image.src)}
+  srcset={`${withBase(image.src800)} ${small}w, ${withBase(image.src)} ${image.width}w`}
+  sizes={sizes}
+  width={image.width}
+  height={image.height}
+  alt={alt}
+  loading={eager ? "eager" : "lazy"}
+  decoding="async"
+  fetchpriority={eager ? "high" : undefined}
+/>

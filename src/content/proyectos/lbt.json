@@ -1,0 +1,93 @@
+{
+ "title": "Lbt",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Proyecta tu nueva vida.",
+ "description": [
+  "Lbt, es una empresa conformada por un grupo de profesionales que se desarrolla sobre tres actividades principales, diseño, desarrollo y comercialización inmobiliaria en la provincia de Salta, Argentina. El proyecto abarcó desde la determinación de la arquitectura de marca, su identidad y el desarrollo de sus plataformas web.",
+  "El objetivo del trabajo se centró en lograr un sistema flexible para funcionar sobre sus distintas áreas de acción, pero al mismo tiempo contar con una marca con la fuerza suficiente para lograr consistencia en el ecosistema y consolidar su imagen en los distintos mercados.",
+  ""
+ ],
+ "seoTitle": "Lbt | Branding y diseño web · Rowen",
+ "seoDescription": "Arquitectura de marca, identidad y desarrollo web para Lbt, empresa de diseño, desarrollo y comercialización inmobiliaria en Salta, Argentina.",
+ "cover": {
+  "src": "/media/6560baed1a09e56df57a8ca2_6349ae7d1301de2ef3c75517_lbt-portada-1600.webp",
+  "src800": "/media/6560baed1a09e56df57a8ca2_6349ae7d1301de2ef3c75517_lbt-portada-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Lbt"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656456b558f4798fbfa9d107_Slide_16_9_-_119-1600.webp",
+    "src800": "/media/656456b558f4798fbfa9d107_Slide_16_9_-_119-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656456b5326846cf0443cb20_Slide_16_9_-_121-1600.webp",
+    "src800": "/media/656456b5326846cf0443cb20_Slide_16_9_-_121-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656456b552c10007bf979fc1_Slide_16_9_-_125-1600.webp",
+    "src800": "/media/656456b552c10007bf979fc1_Slide_16_9_-_125-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656456b5cfec611b54c73923_Slide_16_9_-_129-1600.webp",
+    "src800": "/media/656456b5cfec611b54c73923_Slide_16_9_-_129-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/656456d1d2a079bf46565b8b_Slide_16_9_-_123-1600.webp",
+    "src800": "/media/656456d1d2a079bf46565b8b_Slide_16_9_-_123-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656456d1326846cf0443f026_Slide_16_9_-_122-1600.webp",
+    "src800": "/media/656456d1326846cf0443f026_Slide_16_9_-_122-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656456d18192fb28bd0c7588_Slide_16_9_-_127-1600.webp",
+    "src800": "/media/656456d18192fb28bd0c7588_Slide_16_9_-_127-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656456d152c10007bf97b710_Slide_16_9_-_128-1600.webp",
+    "src800": "/media/656456d152c10007bf97b710_Slide_16_9_-_128-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "arrillaga-parola",
+  "vertice"
+ ],
+ "order": 27
+}

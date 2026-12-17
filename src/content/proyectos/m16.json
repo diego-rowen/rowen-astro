@@ -1,0 +1,93 @@
+{
+ "title": "M16",
+ "year": "2025",
+ "location": "Santa Fe, Argentina",
+ "tags": [
+  "Naming",
+  "Diseño Web",
+  "Identidad"
+ ],
+ "subtitle": "Real Estate Development",
+ "description": [
+  "M16 es un desarrollo inmobiliario en altura ubicado en Santa Fe, Argentina, impulsado por Mundo Desarrollos. El proyecto marca el inicio de una nueva línea de emprendimientos y requería una identidad capaz de definir su carácter y sentar las bases para futuras expansiones. Desde Rowen® Brand Agency trabajamos en su branding inmobiliario, creando la identidad del proyecto y el sistema gráfico que dará coherencia a toda la familia de desarrollos “M”.",
+  "La identidad se construye sobre el concepto de “Más”, una idea que permite comunicar con claridad los atributos diferenciales del emprendimiento y proyectar una estética fresca, contemporánea y exclusiva dentro del segmento. El resultado es un universo visual sólido y versátil, aplicado a piezas clave como cerco de obra, brochure comercial y diseño web UX/UI, consolidando a M16 como un desarrollo distintivo dentro del mercado inmobiliario.",
+  ""
+ ],
+ "seoTitle": "M16 | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad visual, brochure y web para M16, desarrollo inmobiliario en altura de Mundo Desarrollos en Santa Fe, Argentina.",
+ "cover": {
+  "src": "/media/693b1e1185040c0abf9da60c_01-1600.webp",
+  "src800": "/media/693b1e1185040c0abf9da60c_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "M16"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/693b1e1322de5f5fef47ba08_05-1600.webp",
+    "src800": "/media/693b1e1322de5f5fef47ba08_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1e183fcd8428b8a337cd_02-1600.webp",
+    "src800": "/media/693b1e183fcd8428b8a337cd_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1e161022eea7ac181297_03-1600.webp",
+    "src800": "/media/693b1e161022eea7ac181297_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1e1322de5f5fef47ba4b_04-1600.webp",
+    "src800": "/media/693b1e1322de5f5fef47ba4b_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/693b1e161022eea7ac1812de_06-1600.webp",
+    "src800": "/media/693b1e161022eea7ac1812de_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1e173fcd8428b8a336d4_07-1600.webp",
+    "src800": "/media/693b1e173fcd8428b8a336d4_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1e179dcb7901cc29b5c3_08-1600.webp",
+    "src800": "/media/693b1e179dcb7901cc29b5c3_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1e1722de5f5fef47bbff_09-1600.webp",
+    "src800": "/media/693b1e1722de5f5fef47bbff_09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "alem-park",
+  "balconada"
+ ],
+ "order": 1
+}

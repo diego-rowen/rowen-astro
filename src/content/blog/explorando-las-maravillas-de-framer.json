@@ -1,0 +1,31 @@
+{
+ "title": "Explorando las Maravillas de Framer: La Plataforma que Transforma Ideas en Experiencias Web Inolvidables",
+ "category": "Desarrollo Web",
+ "date": "2023-12-27",
+ "seoTitle": "Qué es Framer y cómo transforma el diseño web | Rowen",
+ "seoDescription": "Qué es Framer, qué lo distingue de otras plataformas y por qué cambió la forma de crear sitios web en el diseño digital.",
+ "cover": {
+  "src": "/media/658c4587a5e8260e7890e3df_Blog4-1600.webp",
+  "src800": "/media/658c4587a5e8260e7890e3df_Blog4-800.webp",
+  "width": 1312,
+  "height": 600,
+  "alt": ""
+ },
+ "intro": "En el vertiginoso mundo del diseño web, cada herramienta cuenta, y Framer emerge como una estrella brillante. En este artículo, desglosaremos las maravillas de Framer, una plataforma de creación web que ha revolucionado la forma en que damos vida a nuestras ideas en el mundo digital.",
+ "bodyImage": {
+  "src": "/media/658c458c46482d06857b20a3_Blog4.1-1600.webp",
+  "src800": "/media/658c458c46482d06857b20a3_Blog4.1-800.webp",
+  "width": 768,
+  "height": 400,
+  "alt": "Diseñando en Framer"
+ },
+ "caption": "Diseñando en Framer",
+ "body": "<h6>Diseño Interactivo en su Máxima Expresión<br/></h6><p>Framer no es solo una plataforma, es un lienzo interactivo donde las ideas cobran vida. Su enfoque en el diseño interactivo permite a los creadores dar rienda suelta a su creatividad, transformando estáticas páginas web en experiencias dinámicas y cautivadoras.<br/><br/><strong>Componentes Reutilizables y Eficiencia en el Desarrollo</strong><br/><br/>Una de las grandes ventajas de Framer radica en su sistema de componentes reutilizables. Esto no solo acelera el proceso de desarrollo, sino que también garantiza la coherencia en todo el sitio. Cambia un componente y observa cómo se actualiza en todas partes.<br/><br/><strong>Animaciones de Alto Impacto</strong><br/><br/>Framer lleva las animaciones web a un nivel superior. Desde sutiles transiciones hasta complejas secuencias, la plataforma ofrece un control preciso sobre cada detalle. Esto no solo mejora la estética, sino que también enriquece la experiencia del usuario.<br/><br/><strong>Colaboración sin Fronteras</strong><br/><br/>Framer no solo es una herramienta poderosa para diseñadores individuales; también fomenta la colaboración sin fricciones. Equipado con funciones de colaboración en tiempo real, permite que equipos dispersos geográficamente trabajen juntos, transformando ideas en realidad sin importar la distancia.<br/><strong><br/>Integración con Herramientas Esenciales</strong><br/><br/>La versatilidad de Framer se extiende a su capacidad para integrarse con otras herramientas esenciales de diseño y desarrollo. Desde la importación directa de activos hasta la conexión con servicios de terceros, la plataforma se adapta al flujo de trabajo de cada equipo.<br/><br/><strong>Flexibilidad y Adaptabilidad</strong><br/><br/>Framer no pone límites a la creatividad. Su flexibilidad permite la creación de sitios web de cualquier complejidad, desde simples páginas hasta proyectos más intrincados. No importa cuán grande o pequeño sea el desafío, Framer está preparado para enfrentarlo.</p>",
+ "conclusion": "En el competitivo mundo del diseño web, Framer se destaca como una herramienta esencial para aquellos que buscan llevar sus creaciones al siguiente nivel. Su enfoque en la interactividad, eficiencia en el desarrollo y colaboración sin fronteras lo convierten en un aliado poderoso para creadores de todos los niveles.",
+ "related": [
+  "anesfe",
+  "alem-park"
+ ],
+ "relatedHeading": "Te invitamos a explorar algunos de nuestros casos de éxito",
+ "relatedSub": "Descubre como llevamos los sitios web de nuestros clientes a un nivel superior"
+}

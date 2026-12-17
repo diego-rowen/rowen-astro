@@ -1,0 +1,86 @@
+{
+ "title": "KeyHunters",
+ "year": "2024",
+ "location": "Málaga, España",
+ "tags": [
+  "Naming",
+  "Identidad",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Gestoría inmobiliaria",
+ "description": [
+  "KeyHunters es una empresa en creación del sector inmobiliario que se dedicará a encontrar el hogar ideal a extranjeros que decidan emprender una nueva vida en las cálidas costas de Málaga. Desde Rowen® Brand Agency teníamos el encargo de abordar el desarrollo de su identidad de marca el cual se muestra a continuación.",
+  "El proyecto se ha concebido con el propósito de crear un sistema sofisticado que, a su vez, refleje la calidez tanto en el trato como en el entorno. Así, hemos forjado una identidad de marca que busca llevar la hospitalidad y la excelente calidad de vida de Málaga a un público internacional en busca de su hogar ideal. Este sistema se presenta además como moderno y digital, facilitando una comunicación clara con las audiencias más conectadas a través de medios digitales.",
+  ""
+ ],
+ "seoTitle": "KeyHunters | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad y web para KeyHunters, gestoría inmobiliaria en Málaga que ayuda a extranjeros a encontrar su hogar en la costa.",
+ "cover": {
+  "src": "/media/666b4d02bd45609db65dce9f_01-1600.webp",
+  "src800": "/media/666b4d02bd45609db65dce9f_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "KeyHunters"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/666b4d167ee771fa40e3f757_02-1600.webp",
+    "src800": "/media/666b4d167ee771fa40e3f757_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4d16b515b8d8a2ca6bec_03-1600.webp",
+    "src800": "/media/666b4d16b515b8d8a2ca6bec_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4d1611834ced4f2b45f0_04-1600.webp",
+    "src800": "/media/666b4d1611834ced4f2b45f0_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/666b4d1ab2de86c6264c39ca_05-1600.webp",
+    "src800": "/media/666b4d1ab2de86c6264c39ca_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4d1a6e116bf0844bf136_06-1600.webp",
+    "src800": "/media/666b4d1a6e116bf0844bf136_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4d1aaaf4e418fceff605_07-1600.webp",
+    "src800": "/media/666b4d1aaaf4e418fceff605_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4d1ab2de86c6264c39b9_08-1600.webp",
+    "src800": "/media/666b4d1ab2de86c6264c39b9_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "antonio-diaz",
+  "riberas-de-jose-ignacio"
+ ],
+ "order": 13
+}

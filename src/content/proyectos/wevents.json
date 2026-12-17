@@ -1,0 +1,63 @@
+{
+ "title": "Wevents",
+ "year": "2024",
+ "location": "Barcelona, España",
+ "tags": [
+  "Naming",
+  "Identidad"
+ ],
+ "subtitle": "Empresa de Eventos Corporativos",
+ "description": [
+  "Wevents es una empresa especializada en eventos corporativos e innovación que buscaba una evolución estratégica para ordenar sus unidades de negocio y fortalecer su presencia en el sector. Desde Rowen® Brand Agency llevamos a cabo un rebranding integral, definiendo una arquitectura de marca clara y construyendo un ecosistema visual capaz de reflejar la diversidad y el alcance de sus servicios.",
+  "A partir de su concepto de marca, desarrollamos una identidad centrada en las emociones que rodean cada evento: conectar, crecer, innovar y compartir. El sistema visual, modular y altamente funcional, permite adaptarse con facilidad a distintos mensajes y plataformas, dando como resultado una identidad joven, enérgica y contemporánea que impulsa el posicionamiento de Wevents en su nueva etapa.",
+  ""
+ ],
+ "seoTitle": "Wevents | Branding y diseño web · Rowen",
+ "seoDescription": "Rebranding integral de Wevents, empresa de eventos corporativos de Barcelona: nueva arquitectura de marca e identidad visual para sus unidades de negocio.",
+ "cover": {
+  "src": "/media/693b1c1d172dd950c7fe55e7_01-1600.webp",
+  "src800": "/media/693b1c1d172dd950c7fe55e7_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Wevents"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/693b1c2040875bba77aaeb90_02-1600.webp",
+    "src800": "/media/693b1c2040875bba77aaeb90_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1c23d8f30a73e755b26c_03-1600.webp",
+    "src800": "/media/693b1c23d8f30a73e755b26c_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1c214686381e7683c46a_04-1600.webp",
+    "src800": "/media/693b1c214686381e7683c46a_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/693b1c2339a98a41064918db_05-1600.webp",
+    "src800": "/media/693b1c2339a98a41064918db_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "wisehub",
+  "waaay"
+ ],
+ "order": 3
+}

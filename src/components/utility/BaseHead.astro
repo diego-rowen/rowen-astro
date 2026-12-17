@@ -13,6 +13,7 @@ const {
   noindex,
   schemaType = "WebPage",
   schema,
+  breadcrumbs,
 } = Astro.props;
 
 
@@ -83,7 +84,12 @@ const breadcrumb = {
   "@id": `${canonical.href}#breadcrumb`,
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Inicio", item: `${origin}/` },
-    { "@type": "ListItem", position: 2, name: (title ?? SITE_NAME).split("|")[0].trim(), item: canonical.href },
+    ...(breadcrumbs ?? [{ name: (title ?? SITE_NAME).split("|")[0].trim(), path: route }]).map((b, i) => ({
+      "@type": "ListItem",
+      position: i + 2,
+      name: b.name,
+      item: new URL(b.path, CANONICAL_ORIGIN).href,
+    })),
   ],
 };
 const { "@context": _c1, ...org } = organization;

@@ -1,0 +1,63 @@
+{
+ "title": "Aphiniti",
+ "year": "2022",
+ "location": "Dubai, Emiratos Arabes Unidos.",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Boutique tecnológica de reclutamiento",
+ "description": [
+  "Aphiniti es una empresa boutique de reclutamiento y búsqueda de ejecutivos de alto rango especializada en el campo de la tecnología y mercados emergentes. Convertir la marca Aphiniti en referente a partir de una identidad distintiva, de jerarquía, boutique que logre competir en los grandes mercados.",
+  "Ser boutique, tecnológica y ejecutiva, bajo la mezcla de estos conceptos creamos un ecosistema visual que logra trasladar los estándares estéticos de los mundos ejecutivos y sumergirlos en un sistema tecnológico y digital. La combinación de tipografías de gran presencia con elementos dinámicos y digitales logran una identidad tan pujante como disruptiva.",
+  ""
+ ],
+ "seoTitle": "Aphiniti | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad y diseño web para Aphiniti, boutique de reclutamiento ejecutivo en tecnología y mercados emergentes con sede en Dubái.",
+ "cover": {
+  "src": "/media/666b4a8fe945295fc44e0b18_01-1600.webp",
+  "src800": "/media/666b4a8fe945295fc44e0b18_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Aphiniti"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/666b4a9c72a169d722769624_02-1600.webp",
+    "src800": "/media/666b4a9c72a169d722769624_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4a9dc4601edce4a8653e_03-1600.webp",
+    "src800": "/media/666b4a9dc4601edce4a8653e_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4aa66e3e16ca5ec2816c_04-1600.webp",
+    "src800": "/media/666b4aa66e3e16ca5ec2816c_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b4aa65e0e23d2f69942fc_05-1600.webp",
+    "src800": "/media/666b4aa65e0e23d2f69942fc_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  []
+ ],
+ "testimonial": null,
+ "related": [
+  "anesfe",
+  "rejuvenation"
+ ],
+ "order": 16
+}

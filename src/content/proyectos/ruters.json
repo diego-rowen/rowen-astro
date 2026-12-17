@@ -1,0 +1,94 @@
+{
+ "title": "Ruters",
+ "year": "2024",
+ "location": "Soria, España",
+ "tags": [
+  "Naming",
+  "Identidad",
+  "Desarrollo Web",
+  "Packaging"
+ ],
+ "subtitle": "Restaurante & Cafetería",
+ "description": [
+  "Ruters, ubicado en Soria (España), marca el inicio de una nueva etapa para el histórico bar La Pausa. Más que una simple renovación, el proyecto supone una redefinición integral de su propuesta, dando lugar a una marca con mirada estratégica, contemporánea y cargada de significado. Desde Rowen® Brand Agency acompañamos este proceso aportando dirección creativa y conceptual para construir un nombre y una identidad capaces de conectar con su comunidad y proyectar el futuro del espacio.",
+  "La identidad toma como base la estética de los diners americanos y el imaginario de rutas, viajes y aventuras, reinterpretados desde un enfoque actual que refuerza el carácter propio del lugar. A partir de estos códigos desarrollamos un sistema visual flexible, auténtico y con fuerte sentido de pertenencia, diseñado para adaptarse con eficiencia a todas las aplicaciones del negocio y consolidar a Ruters como un referente en esta nueva etapa.",
+  ""
+ ],
+ "seoTitle": "Ruters | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad, web y carta digital para Ruters, restaurante y cafetería en Soria. Así se renovó el histórico bar La Pausa.",
+ "cover": {
+  "src": "/media/6ada61108b3c366a948cba67_6ada60ec5aef49f964b265e9_ruters-portada-1200-800.webp",
+  "src800": "/media/6ada61108b3c366a948cba67_6ada60ec5aef49f964b265e9_ruters-portada-1200-800.webp",
+  "width": 1200,
+  "height": 675,
+  "alt": "Ruters"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6ada6bd16252298636fbea5f_6ada6b8d66ac362912cd7bd6_ruters-galeria-02-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea5f_6ada6b8d66ac362912cd7bd6_ruters-galeria-02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6bd16252298636fbea66_6ada6b8d1dfa042c3d45b158_ruters-galeria-03-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea66_6ada6b8d1dfa042c3d45b158_ruters-galeria-03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6bd16252298636fbea69_6ada6b8d66ac362912cd7c57_ruters-galeria-04-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea69_6ada6b8d66ac362912cd7c57_ruters-galeria-04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6bd16252298636fbea78_6ada6b8eaa72a0988d17b7c1_ruters-galeria-05-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea78_6ada6b8eaa72a0988d17b7c1_ruters-galeria-05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6ada6bd16252298636fbea75_6ada6b8fba64ea5f4d9a5b83_ruters-galeria-06-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea75_6ada6b8fba64ea5f4d9a5b83_ruters-galeria-06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6bd16252298636fbea6d_6ada6b900bc6a872597bbc32_ruters-galeria-07-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea6d_6ada6b900bc6a872597bbc32_ruters-galeria-07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6bd16252298636fbea95_6ada6b908df288054ba3313a_ruters-galeria-08-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbea95_6ada6b908df288054ba3313a_ruters-galeria-08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6bd16252298636fbeaa0_6ada6b91fac5e91d7a53cb78_ruters-galeria-09-1600.webp",
+    "src800": "/media/6ada6bd16252298636fbeaa0_6ada6b91fac5e91d7a53cb78_ruters-galeria-09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "dimasa",
+  "umami"
+ ],
+ "order": 9
+}

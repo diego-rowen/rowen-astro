@@ -1,0 +1,93 @@
+{
+ "title": "Santa María",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Innovación en negocios ganaderos.",
+ "description": [
+  "Con más de 15 años en el negocio ganadero, el grupo Santa María SRL buscaba renovar su imagen de marca de cara a estos nuevos tiempos. La digitalización, nuevas plataformas, nuevas unidades de negocio y la idea de enfocar a la empresa hacia el camino de lo sustentable han sido los incentivos para transitar este cambio. En esta dirección y con los objetivos de modernizar su marca, crear un ecosistema reconocible, funcional y preparado para la proyección de nuevas líneas de negocio hemos comenzado a trabajar en su rebranding.",
+  "¿Cómo lograr una marca actual, moderna y sustentable sin que pierda su reconocimiento y su espíritu tradicional? ¿Cómo irrumpir los estándares estéticos de un sector tan tradicional desde una nueva mirada? Estos fueron algunos de los interrogantes que se han planteado al inicio del proyecto y que nos han marcado el camino para el desarrollo del mismo. El resultado cumple con el objetivo de dar respuesta a estas preguntas a partir de un sistema de identidad que desde los valores de la tradición y sobre la base de una marca consolidada reconvierte su imagen en una propuesta sólida, funcional y altamente reconocible.",
+  ""
+ ],
+ "seoTitle": "Santa María | Branding y diseño web · Rowen",
+ "seoDescription": "Rebranding y desarrollo web para el grupo Santa María, empresa ganadera argentina con más de 15 años en el negocio.",
+ "cover": {
+  "src": "/media/656455664700a82bbb897764_Santa-maria06-1600.webp",
+  "src800": "/media/656455664700a82bbb897764_Santa-maria06-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Santa María"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/65645578da0d22dbdb163bb6_Santa-maria01-1600.webp",
+    "src800": "/media/65645578da0d22dbdb163bb6_Santa-maria01-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645579e959b0b9f918a02f_Santa-maria05-1600.webp",
+    "src800": "/media/65645579e959b0b9f918a02f_Santa-maria05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/65645579cb3caafd60bd02f6_Santa-maria09-1600.webp",
+    "src800": "/media/65645579cb3caafd60bd02f6_Santa-maria09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656455797123bd2658440605_Santa-maria11-1600.webp",
+    "src800": "/media/656455797123bd2658440605_Santa-maria11-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6564558e31018c5d48a8d33b_Santa-maria07-1600.webp",
+    "src800": "/media/6564558e31018c5d48a8d33b_Santa-maria07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6564558ee1618bfba4ec12c9_Santa-maria08-1600.webp",
+    "src800": "/media/6564558ee1618bfba4ec12c9_Santa-maria08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6564558eda0d22dbdb164de3_Santa-maria10-1600.webp",
+    "src800": "/media/6564558eda0d22dbdb164de3_Santa-maria10-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6564558e1394e6e134b4cad0_Santa-maria12-1600.webp",
+    "src800": "/media/6564558e1394e6e134b4cad0_Santa-maria12-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "cima",
+  "invercampo"
+ ],
+ "order": 26
+}

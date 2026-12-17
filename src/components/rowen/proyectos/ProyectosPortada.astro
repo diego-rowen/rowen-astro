@@ -1,0 +1,60 @@
+---
+import { getCollection } from "astro:content";
+import Media from "../Media.astro";
+import { withBase } from "@/consts.ts";
+const all = (await getCollection("proyectos")).sort((a, b) => a.data.order - b.data.order);
+const rows: (typeof all)[] = [[], [], []];
+all.forEach((p, i) => rows[i % 3].push(p));
+---
+
+<section class="pj-hero_wrap" aria-labelledby="pj-hero-title">
+  <div class="pj-hero_rows" aria-hidden="true">
+    {rows.map((row) => (
+      <div class="pj-hero_row">
+        <div class="pj-hero_track">
+          {[0, 1].map((copy) => row.map((p, i) => (
+            <div class="pj-hero_cell">
+              <Media image={p.data.cover} sizes="(max-width: 767px) 40vw, 25vw" eager={copy === 0 && i < 3} />
+            </div>
+          )))}
+        </div>
+      </div>
+    ))}
+  </div>
+  <div class="pj-hero_veil"></div>
+  <div class="pj-hero_content">
+    <div class="pj-hero_card">
+      <h1 class="type-display text-white pj-hero_title" id="pj-hero-title">Design in Action</h1>
+      <p class="text-md text-white pj-hero_text">Proyectos reales que reflejan nuestra visión y enfoque.</p>
+      <a class="btn is-small btn-base pj-hero_btn" href="#proyectos">Ver proyectos</a>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+.pj-hero_wrap{--hero-h:max(100svh,600px);--gap:1.1rem;position:relative;height:var(--hero-h);background:#000;color:#fff;overflow:hidden;isolation:isolate}
+.pj-hero_rows{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:var(--gap);padding:var(--gap) 0;--cell-h:calc((var(--hero-h) - 4 * var(--gap)) / 3)}
+.pj-hero_row{white-space:nowrap}
+.pj-hero_track{display:flex;gap:var(--gap);width:max-content;animation:pj-marquee 160s linear infinite}
+.pj-hero_row:nth-child(2) .pj-hero_track{animation-duration:190s;animation-direction:reverse}
+.pj-hero_row:nth-child(3) .pj-hero_track{animation-duration:175s}
+.pj-hero_cell{flex:none;height:var(--cell-h);width:calc(var(--cell-h) * 1.25);border-radius:12px;overflow:hidden;background:#111}
+.pj-hero_cell img{display:block;width:100%;height:100%;object-fit:cover;opacity:.85}
+@keyframes pj-marquee{to{transform:translate3d(-50%,0,0)}}
+.pj-hero_veil{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 70% 60% at 50% 50%,#00000073 0%,#0000004d 50%,#0000001a 100%),linear-gradient(180deg,#0006 0%,#0000 14%,#0000 86%,#0000004d 100%)}
+.pj-hero_content{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 4vw}
+.pj-hero_card{position:relative;display:flex;flex-direction:column;align-items:center;max-width:94vw;padding:3rem 3.5rem 3.2rem}
+.pj-hero_card::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-45% -35%;background:radial-gradient(closest-side,#0000009e 0%,#00000080 35%,#00000033 68%,transparent 100%)}
+.pj-hero_title{margin:0;white-space:nowrap}
+.pj-hero_text{margin:1.4rem 0 0;max-width:30rem}
+.pj-hero_btn{margin-top:1.8rem;background:var(--white);color:var(--black);text-decoration:none}
+.pj-hero_btn:hover{background:var(--light-grey);color:var(--black)}
+@media (max-width:767px){
+.pj-hero_wrap{--gap:.8rem}
+.pj-hero_cell{width:var(--cell-h)}
+.pj-hero_card{padding:2rem 1.25rem 2.2rem}
+.pj-hero_card::before{inset:-40% -25%}
+.pj-hero_text{max-width:14.5rem}
+}
+@media (prefers-reduced-motion:reduce){.pj-hero_track{animation:none}}
+</style>

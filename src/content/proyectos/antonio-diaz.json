@@ -1,0 +1,93 @@
+{
+ "title": "Antonio Díaz",
+ "year": "2023",
+ "location": "José Ignacio, Uruguay.",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Exclusive Real Estate",
+ "description": [
+  "La inmobiliaria Antonio Díaz, fundada en 1990 y siendo la primer inmobiliaria de Jose Ignacio, buscaba a partir de un nuevo desarrollo de identidad consolidar sus lazos con su lugar de origen, re-posicionarse en su mercado y escalar con una impronta internacional a liderar el sector del real estate exclusivo. Desde Rowen® Brand Agency hemos estado a cargo de este apasionante proyecto el cual nos enorgullece presentar a continuación.",
+  "La propuesta de identidad planteada parte de la relación ineludible que existe entre Antonio Diaz y el pueblo de Jose Ignacio. Un vínculo que denota su conexión, conocimiento y experiencia, que resaltan en cada servicio que brindan. Desde esa base, hemos desarrollado un sistema visual de alto vuelo, que retoma sus raíces, reforma su presente y los prepara para mercados exclusivos e internacionales.",
+  ""
+ ],
+ "seoTitle": "Antonio Díaz | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad y diseño y desarrollo web para Antonio Díaz, la primera inmobiliaria de José Ignacio, Uruguay, en el real estate exclusivo.",
+ "cover": {
+  "src": "/media/6669f42e31e6db4d5f3c2355_01-1600.webp",
+  "src800": "/media/6669f42e31e6db4d5f3c2355_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Antonio Díaz"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6669f4366454df1aacfb4ff4_02-1600.webp",
+    "src800": "/media/6669f4366454df1aacfb4ff4_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6669f436c71ac341adfdec24_03-1600.webp",
+    "src800": "/media/6669f436c71ac341adfdec24_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6669f436a2c70dba2e3dc47e_04-1600.webp",
+    "src800": "/media/6669f436a2c70dba2e3dc47e_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6669f46a5c6deab1ff48b2b7_05-1600.webp",
+    "src800": "/media/6669f46a5c6deab1ff48b2b7_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6669f469c71ac341adfe2f1b_06-1600.webp",
+    "src800": "/media/6669f469c71ac341adfe2f1b_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6669f46ae912dcc1da3487bf_08-1600.webp",
+    "src800": "/media/6669f46ae912dcc1da3487bf_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6669f469a9ce5ef3fcb8dd87_09-1600.webp",
+    "src800": "/media/6669f469a9ce5ef3fcb8dd87_09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6669f46a4e26a54b84a33517_10-1600.webp",
+    "src800": "/media/6669f46a4e26a54b84a33517_10-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "arrillaga-parola",
+  "balconada"
+ ],
+ "order": 19
+}

@@ -1,0 +1,92 @@
+{
+ "title": "Alem Park",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Panoramic Residences.",
+ "description": [
+  "Alem Park es una promoción inmobiliaria de la ciudad de Santa Fe, Argentina. El emprendimiento consta de dos torres en altura, un desarrollo premium sin presedentes para la ciudad. Desde Rowen® hemos realizado el naming, identidad de producto, diseño de brochure y su sitio web.",
+  "El desafío del proyecto era poder comunicar la gran envergadura del desarrollo y su carácter premium. Para eso debíamos sumergirnos en el proyecto, entender su arquitectura, su publico objetivo, emplazamiento y características diferenciales. Con un panorama claro del producto hemos trabajado en la definición de un ecosistema de alto estándar, transmitiendo una atmósfera de sofisticación y calidad en cada uno de sus puntos de contacto desde una identidad refinada y reconocible.",
+  ""
+ ],
+ "seoTitle": "Alem Park | Branding y diseño web · Rowen",
+ "seoDescription": "Naming, identidad, brochure y web para Alem Park, desarrollo inmobiliario premium de dos torres en Santa Fe, Argentina.",
+ "cover": {
+  "src": "/media/6561c4133126fd9108dd95a6_Alem-park00-1600.webp",
+  "src800": "/media/6561c4133126fd9108dd95a6_Alem-park00-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Alem Park"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6561c4657afd3fab9670cd21_Alem-park01-1600.webp",
+    "src800": "/media/6561c4657afd3fab9670cd21_Alem-park01-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561c46582205c3cfa3c649e_Alem-park02-1600.webp",
+    "src800": "/media/6561c46582205c3cfa3c649e_Alem-park02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561c465219bc18c699072f5_Alem-park03-1600.webp",
+    "src800": "/media/6561c465219bc18c699072f5_Alem-park03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561c46522887e2ad5d34e26_Alem-park10-1600.webp",
+    "src800": "/media/6561c46522887e2ad5d34e26_Alem-park10-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6561c4aa1a1a17e71f5f5517_Alem-park05-1600.webp",
+    "src800": "/media/6561c4aa1a1a17e71f5f5517_Alem-park05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561c4aa9e1b874c0fcecbc3_Alem-park07-1600.webp",
+    "src800": "/media/6561c4aa9e1b874c0fcecbc3_Alem-park07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561c4aa82205c3cfa3c8d72_Alem-park11-1600.webp",
+    "src800": "/media/6561c4aa82205c3cfa3c8d72_Alem-park11-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561c4aa493dd3ca90c1f437_Alem-park09-1600.webp",
+    "src800": "/media/6561c4aa493dd3ca90c1f437_Alem-park09-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "balconada",
+  "gran-tortola"
+ ],
+ "order": 21
+}

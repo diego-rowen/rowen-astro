@@ -1,0 +1,93 @@
+{
+ "title": "Anesfe",
+ "year": "2022",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web",
+  "Desarrollo Web"
+ ],
+ "subtitle": "Lo bueno de pertenecer.",
+ "description": [
+  "La Asociación de Anestesia, Analgesia y Reanimación de la ciudad de Santa Fe en Argentina nos ha encargado un trabajo de Rebranding en vistas de un nuevo cambio.",
+  "Este cambio impulsado desde su nueva comitiva pretendía mostrar una nueva asociación de un accionar más integral, que no sólo centre sus energías en la lucha de salarios, sino también atender a las necesidades de sus afiliados, entender sus realidades desde la cercanía y desde donde generar espacios para el desarrollo, la capacitación y el apoyo constante al sector.",
+  "Desde Rowen™ los hemos acompañado en este camino de renovación, generando una idea de comunicación clara y desarrollando una identidad de marca más reconocible y alineada a sus valores."
+ ],
+ "seoTitle": "Anesfe | Branding y diseño web · Rowen",
+ "seoDescription": "Rebranding y desarrollo web para Anesfe, la Asociación de Anestesia, Analgesia y Reanimación de Santa Fe, Argentina.",
+ "cover": {
+  "src": "/media/656a1621c43657145b18a83c_0-1600.webp",
+  "src800": "/media/656a1621c43657145b18a83c_0-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Anesfe"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/656a162d578cfd2f3e1b6a9a_1-1600.webp",
+    "src800": "/media/656a162d578cfd2f3e1b6a9a_1-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a162d1e2eb63cf8895c76_2-1600.webp",
+    "src800": "/media/656a162d1e2eb63cf8895c76_2-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a162d0604934376181cfd_3-1600.webp",
+    "src800": "/media/656a162d0604934376181cfd_3-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a162d21d073401d785072_4-1600.webp",
+    "src800": "/media/656a162d21d073401d785072_4-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/656a1631bc5a581f01603414_5-1600.webp",
+    "src800": "/media/656a1631bc5a581f01603414_5-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1631ec3f99329fd0f99a_6-1600.webp",
+    "src800": "/media/656a1631ec3f99329fd0f99a_6-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a16317709d9dbcd5c01d8_7-1600.webp",
+    "src800": "/media/656a16317709d9dbcd5c01d8_7-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/656a1631bcac76bf07c35058_8-1600.webp",
+    "src800": "/media/656a1631bcac76bf07c35058_8-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "rejuvenation",
+  "dimasa"
+ ],
+ "order": 36
+}

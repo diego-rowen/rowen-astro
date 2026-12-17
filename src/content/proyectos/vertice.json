@@ -1,0 +1,92 @@
+{
+ "title": "Vertice",
+ "year": "2021",
+ "location": "Argentina.",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Donde todo converge.",
+ "description": [
+  "Vértice es un estudio de arquitectura de la ciudad de Santa Fe, Argentina. Desde Rowen® los hemos acompañado en la creación de su nueva imagen de marca en donde la pasión, el compromiso y su gran capacidad tecnológica convergen en esta propuesta tan disruptiva como actual.",
+  "La propuesta de identidad para vértice busca aglutinar una serie de cuestiones: Por una lado el concepto de unión, de punto de encuentro y convergencia donde se encuentran la dedicación, el profesionalismo y la energía de un equipo joven, un concepto que a su vez se relaciona con la arquitectura. Por otro lado el sistema de identidad busca transmitir estos valores anteriormente nombrados desde una visual energética y con gran relación hacia la tecnología considerando este factor clave como un diferencial.",
+  ""
+ ],
+ "seoTitle": "Vertice | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad de marca y diseño web para Vértice, estudio de arquitectura de Santa Fe, Argentina.",
+ "cover": {
+  "src": "/media/6560baeffbb07020b47708f4_634981a2cd3770f5965c8a6a_Vertice-portada-1600.webp",
+  "src800": "/media/6560baeffbb07020b47708f4_634981a2cd3770f5965c8a6a_Vertice-portada-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Vertice"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6561cd7021a7fc0d07dc845a_Slide_16_9_-_107-1600.webp",
+    "src800": "/media/6561cd7021a7fc0d07dc845a_Slide_16_9_-_107-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561cd7032f14dce9ef106ec_Slide_16_9_-_108-1600.webp",
+    "src800": "/media/6561cd7032f14dce9ef106ec_Slide_16_9_-_108-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561cd705b0b4c28c24b0fad_Slide_16_9_-_110-1600.webp",
+    "src800": "/media/6561cd705b0b4c28c24b0fad_Slide_16_9_-_110-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561cd702e529075a4c99fd7_Slide_16_9_-_111-1600.webp",
+    "src800": "/media/6561cd702e529075a4c99fd7_Slide_16_9_-_111-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6561cd7d5b0b4c28c24b1f12_Slide_16_9_-_112-1600.webp",
+    "src800": "/media/6561cd7d5b0b4c28c24b1f12_Slide_16_9_-_112-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561cd7dcce936d0d7cb4af5_Slide_16_9_-_113-1600.webp",
+    "src800": "/media/6561cd7dcce936d0d7cb4af5_Slide_16_9_-_113-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561cd7d27902a3236cd64b4_Slide_16_9_-_114-1600.webp",
+    "src800": "/media/6561cd7d27902a3236cd64b4_Slide_16_9_-_114-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6561cd7ed82f550932b1ba5a_Slide_16_9_-_116-1600.webp",
+    "src800": "/media/6561cd7ed82f550932b1ba5a_Slide_16_9_-_116-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "alem-park",
+  "arrillaga-parola"
+ ],
+ "order": 22
+}

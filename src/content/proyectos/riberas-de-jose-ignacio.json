@@ -1,0 +1,85 @@
+{
+ "title": "Riberas de José Ignacio",
+ "year": "2023",
+ "location": "Jose Ignacio, Uruguay",
+ "tags": [
+  "Identidad",
+  "Diseño Web"
+ ],
+ "subtitle": "Eco-Village Barrio Privado",
+ "description": [
+  "Riberas de José Ignacio es una aldea ecológica ubicada en una zona protegida a pocos kilómetros de José Ignacio, Uruguay. Situado junto al mar y rodeado de la vegetación local, es un pueblo exclusivo de alta gama construido de la manera más ecológica posible para proteger la flora y fauna y brindar un estilo de vida sereno y exclusivo.",
+  "Nuestra agencia ha trabajado en su identidad de marca, transmitiendo su esencia a lo largo de su sistema visual. Para lograr una identidad única que transmita su concepto innovador y distintivo, hemos encontrado un punto de equilibrio entre exclusividad y naturaleza. Partiendo de las características arquitectónicas utilizadas en su construcción, las texturas y tonos del entorno y las formas de la vegetación autóctona, hemos desarrollado una marca de alto nivel que se extiende en un sistema visual sobrio y natural.",
+  ""
+ ],
+ "seoTitle": "Riberas de José Ignacio | Branding y diseño web · Rowen",
+ "seoDescription": "Identidad y diseño web para Riberas de José Ignacio, eco-village de alta gama junto al mar en José Ignacio, Uruguay.",
+ "cover": {
+  "src": "/media/666b49d77dc21155f9b74f6e_01-1600.webp",
+  "src800": "/media/666b49d77dc21155f9b74f6e_01-800.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Riberas de José Ignacio"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/666b49ebc74149cd12c28183_02-1600.webp",
+    "src800": "/media/666b49ebc74149cd12c28183_02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b49eb271306d4d6c5df66_03-1600.webp",
+    "src800": "/media/666b49eb271306d4d6c5df66_03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b49eb6e3e16ca5ec1ab22_04-1600.webp",
+    "src800": "/media/666b49eb6e3e16ca5ec1ab22_04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/666b49f11f68434eec1968e2_05-1600.webp",
+    "src800": "/media/666b49f11f68434eec1968e2_05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b49f116dec5bccc77a7c1_06-1600.webp",
+    "src800": "/media/666b49f116dec5bccc77a7c1_06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b49f116dec5bccc77a744_07-1600.webp",
+    "src800": "/media/666b49f116dec5bccc77a744_07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/666b49f116dec5bccc77a763_08-1600.webp",
+    "src800": "/media/666b49f116dec5bccc77a763_08-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "antonio-diaz",
+  "balconada"
+ ],
+ "order": 17
+}

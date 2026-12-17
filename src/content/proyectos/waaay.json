@@ -1,0 +1,78 @@
+{
+ "title": "Waaay",
+ "year": "",
+ "location": "",
+ "tags": [
+  "Naming",
+  "Identidad"
+ ],
+ "subtitle": "Agencia Digital de Marketing",
+ "description": [
+  "Waaay™ es la nueva etapa de una agencia digital que, tras una década operando como Moka, decidió redefinir su rumbo con una visión más amplia y un modelo de negocio más enfocado. Este proceso de evolución requería una identidad capaz de expresar crecimiento, exploración y una perspectiva renovada dentro del entorno creativo. Desde Rowen® Brand Agency acompañamos esta transición creando un naming que conecta con la idea de camino y descubrimiento, estableciendo la base conceptual de la nueva marca.",
+  "A partir de este enfoque desarrollamos un sistema visual maleable, tridimensional y dinámico, pensado para trascender lo figurativo y expresar el espíritu joven, distintivo y versátil de Waaay. El universo gráfico se adapta con fluidez a diferentes contextos, proyectando una marca sólida y preparada para afrontar nuevos desafíos dentro del panorama digital y creativo.",
+  ""
+ ],
+ "seoTitle": "Waaay | Branding y diseño web · Rowen",
+ "seoDescription": "Naming e identidad visual de Waaay, la nueva etapa de una agencia de marketing digital que durante una década operó como Moka.",
+ "cover": {
+  "src": "/media/6ada61108b3c366a948cba64_6ada60ec8c36958702038194_waaay-portada-1200-800.webp",
+  "src800": "/media/6ada61108b3c366a948cba64_6ada60ec8c36958702038194_waaay-portada-1200-800.webp",
+  "width": 1200,
+  "height": 675,
+  "alt": "Waaay"
+ },
+ "gallery": [
+  [
+   {
+    "src": "/media/6ada6abdbd4d6bfd9cddd2c9_6ada6a891f524b9accc306f1_waaay-galeria-02-1600.webp",
+    "src800": "/media/6ada6abdbd4d6bfd9cddd2c9_6ada6a891f524b9accc306f1_waaay-galeria-02-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6abdbd4d6bfd9cddd2d2_6ada6a8942fd04582b982439_waaay-galeria-03-1600.webp",
+    "src800": "/media/6ada6abdbd4d6bfd9cddd2d2_6ada6a8942fd04582b982439_waaay-galeria-03-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6abdbd4d6bfd9cddd2d5_6ada6a89f87f4900d21b5eec_waaay-galeria-04-1600.webp",
+    "src800": "/media/6ada6abdbd4d6bfd9cddd2d5_6ada6a89f87f4900d21b5eec_waaay-galeria-04-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ],
+  [
+   {
+    "src": "/media/6ada6abdbd4d6bfd9cddd2c6_6ada6a89fac5e91d7a536c14_waaay-galeria-05-1600.webp",
+    "src800": "/media/6ada6abdbd4d6bfd9cddd2c6_6ada6a89fac5e91d7a536c14_waaay-galeria-05-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6abdbd4d6bfd9cddd2d9_6ada6a89da2ef56947836cf6_waaay-galeria-06-1600.webp",
+    "src800": "/media/6ada6abdbd4d6bfd9cddd2d9_6ada6a89da2ef56947836cf6_waaay-galeria-06-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "src": "/media/6ada6abdbd4d6bfd9cddd2cf_6ada6a89c07554ae541f10b2_waaay-galeria-07-1600.webp",
+    "src800": "/media/6ada6abdbd4d6bfd9cddd2cf_6ada6a89c07554ae541f10b2_waaay-galeria-07-800.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ ],
+ "testimonial": null,
+ "related": [
+  "brokian",
+  "q-for-media"
+ ],
+ "order": 4
+}

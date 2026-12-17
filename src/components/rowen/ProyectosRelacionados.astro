@@ -1,0 +1,34 @@
+---
+import { getCollection } from "astro:content";
+import ProyectoCard from "./ProyectoCard.astro";
+interface Props { slugs: string[]; heading: string; sub: string; id?: string; compact?: boolean }
+const { slugs, heading, sub, id = "relacionados", compact = false } = Astro.props;
+const all = await getCollection("proyectos");
+const items = slugs.map((s) => all.find((p) => p.id === s)).filter(Boolean);
+---
+
+<section class:list={["related_wrap", { "is-compact": compact }]} aria-labelledby={id}>
+  <div class="site-padding"><div class="container-wide"><div class="section-pad-l">
+    <div class="related_head text-center mx-auto" data-reveal>
+      <h2 class:list={["related_title", { "is-compact": compact }]} id={id}>{heading}</h2>
+      <p class="related_sub">{sub}</p>
+    </div>
+    <div class="related_list">
+      {items.map((p) => <ProyectoCard slug={p!.id} title={p!.data.title} tags={p!.data.tags} image={p!.data.cover} />)}
+    </div>
+    <div class="related_more text-center"><slot /></div>
+  </div></div></div>
+</section>
+
+<style is:global>
+.related_head{max-width:48rem;margin-bottom:5rem}
+.related_title{margin:0 0 1.5rem;font-family:Suisseintl,sans-serif;font-size:3.5rem;font-weight:600;line-height:1.2;letter-spacing:-.1rem}
+.related_sub{margin:0;font-family:Suisseintl,sans-serif;font-size:1.125rem;color:var(--gray-2)}
+.related_wrap.is-compact .section-pad-l{padding-top:0;padding-bottom:6rem}
+.related_title.is-compact{font-size:3rem;letter-spacing:-.06rem}
+.related_more:not(:empty){margin-top:4rem}
+.related_list{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media screen and (max-width:991px){.related_title.is-compact{font-size:2.75rem}.related_title{font-size:3.25rem}.related_head{margin-bottom:var(--space-xxl)}}
+@media screen and (max-width:767px){.related_title.is-compact{font-size:2.25rem}.related_title{font-size:2.5rem}.related_list{grid-template-columns:1fr;row-gap:3rem}.related_sub{font-size:1rem}}
+@media screen and (max-width:479px){.related_title.is-compact{font-size:2rem}.related_title{font-size:2.25rem;line-height:1.1}.related_list{row-gap:2.75rem}}
+</style>
