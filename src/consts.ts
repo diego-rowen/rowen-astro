@@ -9,7 +9,7 @@ export const SITE_URL = (typeof process !== "undefined" ? process.env.PUBLIC_SIT
 /** BCP 47 locale tag used to format dates and numbers. */
 export const SITE_LOCALE = "es-ES";
 /** Routes excluded from search and the sitemap. */
-export const NOINDEX_ROUTES: string[] = ["/404"];
+export const NOINDEX_ROUTES: string[] = ["/404", "/gracias", "/politicas-legales", "/landing-constructoras", "/paquete-de-entrega-website"];
 /** Base path of the deployment ("/" on a root domain, "/rowen-astro/" on GitHub Pages). */
 export const BASE = import.meta.env.BASE_URL;
 /** Prefix an internal path with the deployment base. */

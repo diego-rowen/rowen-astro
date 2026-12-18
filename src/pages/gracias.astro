@@ -1,0 +1,21 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+import { withBase } from "@/consts.ts";
+---
+<Layout bodyClass="" title="Gracias | Rowen Brand Agency" description="Ya hemos recibido tu solicitud, pronto nos pondremos en contacto contigo." noindex={true}>
+  <header class="thanks_wrap bg-black text-white"><div class="site-padding"><div class="container-large"><div class="thanks_pad text-center"><div class="thanks_box">
+    <img class="thanks_check" src={withBase("/media/check.svg")} width="64" height="64" alt="" />
+    <h1 class="thanks_title">Solicitud enviada</h1>
+    <p class="thanks_text">Ya hemos recibido tu consulta, nuestro equipo estará analizando la información y se pondrá en contacto contigo a la brevedad.<br />Gracias por contactarnos!</p>
+    <a class="btn is-secondary is-small btn-base" href={withBase("/")}>Volver al inicio</a>
+  </div></div></div></div></header>
+</Layout>
+<style is:global>
+.thanks_wrap{min-height:100svh;display:flex;align-items:center}
+.thanks_wrap>.site-padding{width:100%}
+.thanks_pad{padding:10rem 0 6rem}
+.thanks_box{max-width:36rem;margin:0 auto}
+.thanks_check{display:block;margin:0 auto 1.5rem}
+.thanks_title{margin:0 0 1.25rem;font-family:Suisseintl,sans-serif;font-size:3rem;font-weight:600;line-height:1.1;letter-spacing:-.1rem}
+.thanks_text{margin:0 0 2rem;line-height:1.6;color:var(--gray-4)}
+</style>

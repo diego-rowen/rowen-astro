@@ -1,0 +1,39 @@
+---
+// Envío de formularios: POST a la función /api/contacto (Cloudflare Pages + Resend) y redirección a /gracias.
+// Turnstile (antispam) se activa solo si existe PUBLIC_TURNSTILE_SITEKEY.
+import { withBase } from "@/consts.ts";
+interface Props { selector?: string; kind: string }
+const { selector = ".contact-form_wrap", kind } = Astro.props;
+const sitekey = import.meta.env.PUBLIC_TURNSTILE_SITEKEY || "";
+const cfg = { selector, kind, endpoint: withBase("/api/contacto"), thanks: withBase("/gracias"), sitekey };
+---
+<script is:inline define:vars={{ cfg }}>
+(function () {
+  var f = document.querySelector(cfg.selector);
+  if (!f) return;
+  f.setAttribute("method", "post");
+  f.setAttribute("action", cfg.endpoint);
+  var add = function (n, v, hidden) { var i = document.createElement("input"); i.type = hidden ? "hidden" : "text"; i.name = n; i.value = v || ""; if (!hidden) { i.tabIndex = -1; i.autocomplete = "off"; i.setAttribute("aria-hidden", "true"); i.style.cssText = "position:absolute;left:-9999px;opacity:0;height:0"; } f.appendChild(i); };
+  add("form", cfg.kind, true);
+  add("website_url", "", false); // honeypot
+  if (cfg.sitekey) {
+    var w = document.createElement("div"); w.className = "cf-turnstile"; w.setAttribute("data-sitekey", cfg.sitekey); f.insertBefore(w, f.querySelector("[type=submit]"));
+    var s = document.createElement("script"); s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js"; s.async = true; document.head.appendChild(s);
+  }
+  var wrap = f.parentElement, ok = wrap.querySelector(".contact-form_done"), ko = wrap.querySelector(".contact-form_fail"), btn = f.querySelector("[type=submit]");
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (ko) ko.style.display = "none";
+    var label = btn.value; btn.disabled = true; btn.value = btn.getAttribute("data-wait") || "Enviando...";
+    fetch(cfg.endpoint, { method: "POST", body: new FormData(f) })
+      .then(function (r) { return r.json().then(function (j) { return j.ok; }).catch(function () { return false; }); })
+      .then(function (good) {
+        if (good) {
+          try { (window.dataLayer = window.dataLayer || []).push({ event: "form_submit", form: cfg.kind }); } catch (_) {}
+          location.href = cfg.thanks;
+        } else throw new Error("fail");
+      })
+      .catch(function () { btn.disabled = false; btn.value = label; if (ko) ko.style.display = "block"; });
+  });
+})();
+</script>

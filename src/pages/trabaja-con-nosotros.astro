@@ -1,0 +1,19 @@
+---
+import Layout from "@/layouts/RowenLayout.astro";
+---
+<Layout bodyClass="" title="Trabaja con nosotros | Rowen Brand Agency" description="¿Querés colaborar con Rowen? Envianos tu currículum y tu portfolio y exploremos nuevas oportunidades juntos." breadcrumbs={[{ name: "Trabaja con nosotros", path: "/trabaja-con-nosotros" }]}>
+  <section class="join_wrap"><div class="site-padding"><div class="container-small"><div class="join_pad text-center"><div class="join_box">
+    <h1 class="join_title">Join Us</h1>
+    <p class="join_text">¿Interesado en colaborar con nosotros?</p>
+    <p class="join_text">Valoramos el talento y la pasión por la innovación. Si estás buscando oportunidades para colaborar y contribuir con tu experiencia, te invitamos a enviar tu currículum vitae y dejarnos tu portfolio a <a href="mailto:work@rowen.es">work@rowen.es</a></p>
+    <p class="join_text">¡Esperamos conocerte y explorar nuevas oportunidades juntos!</p>
+  </div></div></div></div></section>
+</Layout>
+<style is:global>
+.join_pad{padding:12rem 0 9rem}
+.join_box{max-width:44rem;margin:0 auto}
+.join_title{margin:0 0 2rem;font-family:Suisseintl,sans-serif;font-size:7rem;font-weight:600;line-height:1;letter-spacing:-.4rem}
+.join_text{margin:0 0 1.5rem;font-size:1.125rem;line-height:1.5;color:#555}
+.join_text a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:767px){.join_pad{padding:8rem 0 5rem}.join_title{font-size:3.5rem;letter-spacing:-.18rem}}
+</style>

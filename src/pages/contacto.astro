@@ -2,6 +2,7 @@
 import Layout from "@/layouts/RowenLayout.astro";
 import Contacto from "@/components/rowen/contacto/Contacto.astro";
 import ContactoScripts from "@/components/rowen/contacto/ContactoScripts.astro";
+import FormEnvio from "@/components/rowen/FormEnvio.astro";
 ---
 
 <Layout bodyClass=""
@@ -11,4 +12,5 @@ import ContactoScripts from "@/components/rowen/contacto/ContactoScripts.astro";
 >
   <Contacto />
   <ContactoScripts slot="after" />
+  <FormEnvio kind="contacto" />
 </Layout>

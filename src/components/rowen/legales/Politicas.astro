@@ -1,0 +1,42 @@
+---
+import data from "@/data/legales.json";
+---
+<section class="legal_wrap"><div class="site-padding"><div class="container-wide"><div class="section-pad-l">
+  <div class="legal_head text-center">
+    <h1 class="legal_title">Políticas Legales</h1>
+    <p class="legal_intro" set:html={data.intro} />
+  </div>
+  <div class="legal_tabs">
+    <div class="legal_menu" role="tablist" aria-label="Políticas">
+      {data.tabs.map((t, i) => <button type="button" role="tab" class:list={["legal_tab", { "is-active": i === 0 }]} id={`legal-tab-${i}`} aria-controls={`legal-pane-${i}`} aria-selected={i === 0}>{t.label}</button>)}
+    </div>
+    {data.tabs.map((t, i) => (
+      <div class="legal_pane" role="tabpanel" id={`legal-pane-${i}`} aria-labelledby={`legal-tab-${i}`} hidden={i !== 0}>
+        <div class="legal_prose" set:html={t.html} />
+      </div>
+    ))}
+  </div>
+</div></div></div></section>
+<style is:global>
+.legal_head{max-width:48rem;margin:0 auto 4rem}
+.legal_title{margin:0 0 1.5rem;font-family:Suisseintl,sans-serif;font-size:5rem;font-weight:600;line-height:1;letter-spacing:-.25rem}
+.legal_intro{margin:0;font-size:1.125rem;line-height:1.5;color:#555}
+.legal_intro a,.legal_prose a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.legal_menu{display:flex;gap:.5rem;margin-bottom:2rem;overflow-x:auto;scrollbar-width:none;justify-content:center}
+.legal_menu::-webkit-scrollbar{display:none}
+.legal_tab{flex:none;padding:.75rem 1.5rem;border:1px solid #0000002e;border-radius:100vw;background:transparent;font:inherit;font-size:1rem;color:inherit;cursor:pointer;transition:background-color .3s,color .3s}
+.legal_tab.is-active{background:#000;color:#fff;border-color:#000}
+.legal_pane{max-width:56rem;margin:0 auto;padding:3rem;border-radius:1rem;background:#f2f2f2}
+.legal_prose h3{margin:2rem 0 .75rem;font-size:1.25rem;font-weight:600;line-height:1.3}
+.legal_prose h3:first-child{margin-top:0}
+.legal_prose p,.legal_prose li{font-size:1rem;line-height:1.6}
+.legal_prose p{margin:0 0 1rem}
+.legal_prose ul{margin:0 0 1rem;padding-left:1.25rem}
+@media (max-width:767px){.legal_title{font-size:3rem;letter-spacing:-.12rem}.legal_pane{padding:1.5rem}.legal_menu{justify-content:flex-start}}
+</style>
+<script>
+const tabs = [...document.querySelectorAll<HTMLButtonElement>(".legal_tab")];
+const panes = [...document.querySelectorAll<HTMLElement>(".legal_pane")];
+const show = (n: number) => tabs.forEach((t, i) => { t.classList.toggle("is-active", i === n); t.setAttribute("aria-selected", String(i === n)); panes[i].hidden = i !== n; });
+tabs.forEach((t, i) => t.addEventListener("click", () => show(i)));
+</script>
